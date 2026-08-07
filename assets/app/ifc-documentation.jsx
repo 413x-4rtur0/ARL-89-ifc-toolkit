@@ -177,7 +177,7 @@
     return <div style={{ margin: '24px 0 10px' }}>{eyebrow && <div style={{ font: '600 10px/1 var(--font-mono)', color: 'var(--amber-600)', letterSpacing: '.07em', textTransform: 'uppercase' }}>{eyebrow}</div>}<h3 style={{ margin: eyebrow ? '6px 0 0' : 0, font: '700 var(--text-lg)/1.2 var(--font-display)', color: 'var(--text-strong)' }}>{children}</h3></div>;
   }
 
-  function RuntimeSvgView({ projection, view, sectionPosition, sectionPositionY, es, keynotes = [], extraKeynotes = [], keynotePositions = {}, selectedExpressID = '', elementTypeFilter = 'ALL', onSelectElement, onStartKeynoteDrag, onNudgeKeynote }) {
+  function RuntimeSvgView({ projection, view, sectionPosition, sectionPositionY, sectionDepth = 0.25, es, keynotes = [], extraKeynotes = [], keynotePositions = {}, selectedExpressID = '', elementTypeFilter = 'ALL', onSelectElement, onStartKeynoteDrag, onNudgeKeynote }) {
     const all = (projection && projection.objects) || [];
     const overall = projection && projection.bounds ? projection.bounds : { min: [0, 0, 0], max: [1, 1, 1] };
     const cutToleranceX = Math.max(0.01, (overall.max[0] - overall.min[0]) * 0.005);

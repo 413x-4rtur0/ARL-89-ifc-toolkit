@@ -694,6 +694,211 @@
     return doc;
   }
 
+  function slugOf(model) {
+    return projectNameOf(model).toLowerCase().replace(/[^a-z0-9áéíóúñü]+/gi, '-').replace(/^-|-$/g, '') || 'ifc-project';
+  }
+
+  /**
+   * Build a self-contained `.openbimlayout` payload for a composed layout.
+   * Every sheet is pre-rendered into plain data (projection objects, keynote
+   * annotations, table columns/rows) so the file renders standalone — no
+   * portal, no React, no jsPDF needed to view it on a device.
+   */
+  function buildOpenBimPayload(model, layout, lang) {
+    const es = lang === 'es';
+    const normalized = normalizeLayout(layout, model, lang);
+    const libraryMap = Object.fromEntries(createLibrary(model, lang).map(item => [item.id, item]));
+    const notes = safeArray((model && model.activeKeynotes) || documentationOf(model).keynotes);
+    const sheets = normalized.sheets.map(sheet => {
+      const page = getPageDimensions(sheet.size, sheet.orientation);
+      const cards = safeArray(sheet.items).map(item => {
+        const content = libraryMap[item.contentId];
+        if (!content) return null;
+        const width = item.width === 'half' ? 'half' : 'full';
+        if (content.kind === 'drawing') {
+          const setup = projectionSetup(content, model);
+          const bounds = boundsFor(setup.objects, setup.horizontal, setup.vertical);
+          const objects = setup.objects.map(object => ({
+            name: textValue(object.name),
+            ifcType: textValue(object.ifcType),
+            objectType: textValue(object.objectType),
+            expressID: textValue(object.expressID),
+            bounds: object.bounds && Array.isArray(object.bounds.min) && Array.isArray(object.bounds.max)
+              ? { min: object.bounds.min.map(Number), max: object.bounds.max.map(Number) }
+              : null,
+          })).filter(object => object.bounds);
+          const annotations = KEYNOTE_PATTERNS.map(([id, pattern]) => {
+            const note = notes.find(row => textValue(row.id).toUpperCase() === id);
+            const item = objects.find(candidate => pattern.test(`${candidate.name} ${candidate.ifcType}`));
+            return note && item ? { id, bounds: item.bounds } : null;
+          }).filter(Boolean).slice(0, 8);
+          return {
+            width,
+            kind: 'drawing',
+            sourceId: textValue(content.sourceId),
+            title: textValue(content.title),
+            projection: bounds ? {
+              objects,
+              horizontal: setup.horizontal,
+              vertical: setup.vertical,
+              axisLabels: setup.axisLabels,
+              minH: bounds.minH, maxH: bounds.maxH, minV: bounds.minV, maxV: bounds.maxV,
+              rangeH: bounds.rangeH, rangeV: bounds.rangeV,
+            } : null,
+            annotations,
+          };
+        }
+        const table = tableDefinition(model, content.id, es);
+        return { width, kind: 'table', sourceId: textValue(content.sourceId), title: textValue(content.title), columns: table.columns, weights: table.weights, rows: table.rows };
+      }).filter(Boolean);
+      return {
+        number: textValue(sheet.number),
+        title: textValue(sheet.title),
+        size: textValue(sheet.size),
+        orientation: sheet.orientation === 'portrait' ? 'portrait' : 'landscape',
+        revision: textValue(sheet.revision == null ? '0' : sheet.revision),
+        pageLabel: pageLabel(sheet, es),
+        pageWidth: page.width,
+        pageHeight: page.height,
+        cards,
+      };
+    });
+    return {
+      format: 'ARL89-OPENBIM-LAYOUT',
+      version: 1,
+      exportedAt: new Date().toISOString(),
+      project: { name: projectNameOf(model), ifcSha256: ifcHashOf(model), modelId: textValue((model && model.id) || '') },
+      layout: normalized,
+      sheets,
+    };
+  }
+
+  function triggerDownload(blob, filename) {
+    const url = URL.createObjectURL(blob);
+    const anchor = document.createElement('a');
+    anchor.href = url;
+    anchor.download = filename;
+    document.body.appendChild(anchor);
+    anchor.click();
+    setTimeout(() => { document.body.removeChild(anchor); URL.revokeObjectURL(url); }, 300);
+  }
+
+  function downloadOpenBimLayoutFile(model, layout, lang) {
+    const payload = buildOpenBimPayload(model, layout, lang);
+    triggerDownload(new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' }), `${slugOf(model)}.openbimlayout`);
+    return payload;
+  }
+
+  function parseOpenBimLayout(text, model, lang) {
+    const data = JSON.parse(text);
+    if (!data || data.format !== 'ARL89-OPENBIM-LAYOUT') throw new Error(lang === 'es' ? 'El archivo no es una composición OpenBIM válida.' : 'The file is not a valid OpenBIM layout.');
+    return normalizeLayout(data.layout, model, lang);
+  }
+
+  /**
+   * Standalone, offline viewer for a `.openbimlayout` payload: one self-contained
+   * HTML file that renders every sheet (projection + tables + title block) with
+   * inline CSS/SVG — no portal, no network. Opens on any device browser.
+   */
+  function buildOpenBimHtml(payload) {
+    const dataJson = JSON.stringify(payload).replace(/</g, '\\u003c');
+    const lang = /^es/i.test((navigator && navigator.language) || '') ? 'es' : 'en';
+    const es = lang === 'es';
+    const title = `${payload.project.name} · OpenBIM layout`;
+    const colors = {
+      ink: '#183042', muted: '#64748b', border: '#94a3b8', paper: '#ffffff',
+      amber: '#c97a20', amberLight: '#fff4df', concrete: '#c8d0d5', cmu: '#d8cbb6',
+      steel: '#984151', soil: '#8b6848', fill: '#bd9569', grass: '#6f9d58',
+      slab: '#d9e8f0', green: '#2f7653',
+    };
+    const css = [
+      '*{box-sizing:border-box}',
+      'body{margin:0;background:#e8edf0;color:' + colors.ink + ';font:14px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}',
+      'header{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;padding:12px 18px;background:' + colors.ink + ';color:#fff}',
+      'header h1{margin:0;font-size:16px;font-weight:700}',
+      'header .meta{font-size:11px;opacity:.85}',
+      'main{padding:16px 14px 60px}',
+      '.sheet{max-width:1180px;margin:0 auto 26px;background:' + colors.paper + ';box-shadow:0 12px 28px rgba(15,23,42,.16)}',
+      '.sheet-inner{position:relative;width:100%;height:100%;padding:14px 16px 58px;overflow:hidden}',
+      '.sheet-head{display:flex;justify-content:space-between;gap:12px;align-items:baseline;border-bottom:2px solid ' + colors.ink + ';padding-bottom:6px;margin-bottom:10px}',
+      '.sheet-head strong{font-size:13px;color:' + colors.ink + '}',
+      '.sheet-head span{font-size:11px;color:' + colors.muted + '}',
+      '.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;align-content:start;height:calc(100% - 34px);overflow:hidden}',
+      '.card{border:1.5px solid #aab7c2;border-radius:2px;background:#fff;min-width:0;overflow:hidden}',
+      '.card.full{grid-column:1/-1}',
+      '.card header{position:static;display:block;padding:5px 8px;background:#f3f6f8;border-bottom:1px solid #ccd5dc;font-size:11px;font-weight:700;color:' + colors.ink + '}',
+      '.card .body{min-height:120px}',
+      '.card svg{display:block;width:100%;height:auto}',
+      '.card table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:10px;color:#2c3e4b}',
+      '.card th{text-align:left;padding:4px 6px;border:1px solid #aab7c2;background:#e7edf1;color:' + colors.ink + ';font-weight:700;overflow-wrap:anywhere}',
+      '.card td{padding:3px 6px;border:1px solid #cbd5dc;vertical-align:top;overflow:hidden;text-overflow:ellipsis}',
+      '.card .more{padding:3px 8px;color:' + colors.muted + ';font-size:9px}',
+      '.empty{padding:20px 10px;text-align:center;color:' + colors.muted + ';font-size:11px}',
+      '.title-block{position:absolute;left:16px;right:16px;bottom:12px;height:38px;display:grid;grid-template-columns:minmax(0,1.8fr) minmax(150px,.9fr) 84px;border:1.5px solid ' + colors.ink + ';color:' + colors.ink + ';font-size:9px}',
+      '.title-block>div{min-width:0;padding:4px 7px;border-right:1px solid ' + colors.ink + '}',
+      '.title-block strong{display:block;font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}',
+      '.title-block .number{display:grid;place-items:center;border-right:0;background:' + colors.ink + ';color:#fff;font-size:15px;font-weight:700}',
+      '.legend{max-width:1180px;margin:-14px auto 0;padding:8px 14px;font-size:11px;color:' + colors.muted + '}',
+      '.legend b{color:' + colors.ink + '}',
+      '@media(max-width:720px){.cards{grid-template-columns:1fr}.card.half{grid-column:auto}}',
+      '@media print{body{background:#fff}header,.legend{display:none}main{padding:0}.sheet{box-shadow:none;margin:0;max-width:none;page-break-after:always}html,body{font-size:12px}}',
+    ].join('\n');
+    const renderer = [
+      '(function(){',
+      '"use strict";',
+      'var data = JSON.parse(document.getElementById("openbim-layout-data").textContent);',
+      'var app = document.getElementById("app");',
+      'var C = ' + JSON.stringify(colors) + ';',
+      'function el(tag, cls, text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.appendChild(document.createTextNode(text));return e;}',
+      'function fill(item){var name=item.name||"";var type=item.ifcType||"";if(/grass/i.test(name))return C.grass;if(/foundation backfill|backfill/i.test(name))return C.fill;if(/natural soil/i.test(name))return C.soil;if(/subbase/i.test(name))return "#a67c52";if(/REINFORC/i.test(type)||/rebar|stirrup|dowel|mesh/i.test(name))return C.steel;if(/WALL|BUILDINGELEMENTPART/i.test(type))return C.cmu;if(/SLAB|PLATE/i.test(type))return C.slab;return C.concrete;}',
+      'function isSteel(item){var name=item.name||"";var type=item.ifcType||"";return /REINFORC/i.test(type)||/rebar|stirrup|dowel|mesh/i.test(name);}',
+      'function fmt(v){var n=Number(v);if(!isFinite(n))return "\u2013";return n<10?n.toFixed(2)+" m":n.toFixed(1)+" m";}',
+      'function svg(tag, attrs){var e=document.createElementNS("http://www.w3.org/2000/svg",tag);for(var k in attrs)e.setAttribute(k,attrs[k]);return e;}',
+      'function text(tag, x, y, str, size, weight, fill, anchor){var t=svg(tag,{x:x,y:y});if(anchor)t.setAttribute("text-anchor",anchor);if(weight)t.setAttribute("font-weight",weight);t.setAttribute("font-size",size);t.setAttribute("fill",fill);t.appendChild(document.createTextNode(str));return t;}',
+      'function renderDrawing(card){var body=el("div","body");var p=card.projection;if(!p){body.appendChild(el("div","empty","' + (es ? 'Vista pendiente: sin geometr\u00eda IFC proyectable.' : 'Pending view: no projectable IFC geometry.') + '"));return body;}',
+      'var frame={x:20,y:22,width:520,height:210};',
+      'var scale=Math.min(frame.width/p.rangeH,frame.height/p.rangeV);',
+      'var ox=frame.x+(frame.width-p.rangeH*scale)/2;',
+      'var oy=frame.y+(frame.height-p.rangeV*scale)/2;',
+      'var s=svg("svg",{viewBox:"0 0 560 270",role:"img"});',
+      's.appendChild(svg("rect",{x:18,y:20,width:524,height:214,fill:"#fbfdfe",stroke:C.border}));',
+      'var objects=p.objects.slice().sort(function(a,b){var x=/soil|backfill|grass|subbase/i.test(a.name)?0:1;var y=/soil|backfill|grass|subbase/i.test(b.name)?0:1;return x-y;});',
+      'objects.forEach(function(item,i){var x=ox+(Number(item.bounds.min[p.horizontal])-p.minH)*scale;var y=oy+(p.maxV-Number(item.bounds.max[p.vertical]))*scale;var w=Math.max(0.7,(Number(item.bounds.max[p.horizontal])-Number(item.bounds.min[p.horizontal]))*scale);var h=Math.max(0.7,(Number(item.bounds.max[p.vertical])-Number(item.bounds.min[p.vertical]))*scale);var steel=isSteel(item);var r=svg("rect",{x:x,y:y,width:w,height:h,fill:fill(item),"fill-opacity":steel?1:0.82,stroke:steel?C.steel:C.ink,"stroke-width":steel?0.9:0.45});var t=svg("title");t.appendChild(document.createTextNode((item.ifcType||"")+" \u00b7 "+(item.name||"")+" #"+(item.expressID||"")));r.appendChild(t);s.appendChild(r);});',
+      'if(p.vertical===2&&p.minV<=0&&p.maxV>=0){var dy=oy+p.maxV*scale;s.appendChild(svg("line",{x1:18,y1:dy,x2:542,y2:dy,stroke:C.green,"stroke-dasharray":"7 3"}));s.appendChild(text("text",24,dy-4,"NSN \u00b10.00",8,700,C.green));}',
+      'card.annotations.forEach(function(a,i){var ax=ox+(((Number(a.bounds.min[p.horizontal])+Number(a.bounds.max[p.horizontal]))/2)-p.minH)*scale;var ay=oy+(p.maxV-((Number(a.bounds.min[p.vertical])+Number(a.bounds.max[p.vertical]))/2))*scale;var right=i%2===1;var tx=right?525:35;var ty=36+Math.floor(i/2)*47;s.appendChild(svg("line",{x1:ax,y1:ay,x2:tx,y2:ty,stroke:C.steel,"stroke-width":0.7}));var circle=svg("circle",{cx:tx,cy:ty,r:10,fill:"#fff",stroke:C.steel});s.appendChild(circle);s.appendChild(text("text",tx,ty+2.8,a.id,7,700,C.ink,"middle"));});',
+      'var dimY=Math.min(oy+p.rangeV*scale+14,240);var dimStart=ox;var dimEnd=ox+p.rangeH*scale;',
+      's.appendChild(svg("line",{x1:dimStart,y1:dimY,x2:dimEnd,y2:dimY,stroke:C.ink,"stroke-width":0.5}));',
+      's.appendChild(svg("line",{x1:dimStart,y1:dimY-4,x2:dimStart,y2:dimY+4,stroke:C.ink,"stroke-width":0.5}));',
+      's.appendChild(svg("line",{x1:dimEnd,y1:dimY-4,x2:dimEnd,y2:dimY+4,stroke:C.ink,"stroke-width":0.5}));',
+      's.appendChild(text("text",(dimStart+dimEnd)/2,dimY-4,fmt(p.rangeH),7,700,C.ink,"middle"));',
+      's.appendChild(text("text",20,251,p.axisLabels.join(" / ")+" \u00b7 "+objects.length+" ' + (es ? 'elementos' : 'elements') + ' \u00b7 "+fmt(p.rangeH)+" \u00d7 "+fmt(p.rangeV),8,null,C.muted));',
+      's.appendChild(text("text",540,251,"' + (es ? 'DERIVADO DEL MODELO \u00b7 DIMENSIONAL' : 'MODEL-DERIVED \u00b7 DIMENSIONED') + '",8,700,C.ink,"end"));',
+      'body.appendChild(s);return body;}',
+      'function renderTable(card){var body=el("div","body");if(!card.columns.length){body.appendChild(el("div","empty","' + (es ? 'Sin datos en el modelo activo.' : 'No data in the active model.') + '"));return body;}',
+      'var total=card.weights.reduce(function(a,b){return a+b;},0);',
+      'var table=el("table");var head=document.createElement("thead");var hr=document.createElement("tr");card.columns.forEach(function(col,i){var th=el("th",null,col);th.style.width=(card.weights[i]/total*100)+"%";hr.appendChild(th);});head.appendChild(hr);table.appendChild(head);',
+      'var shown=card.rows.slice(0,25);var tbody=document.createElement("tbody");shown.forEach(function(row){var tr=document.createElement("tr");card.columns.forEach(function(col,i){tr.appendChild(el("td",null,String(row[i]==null?"":row[i])));});tbody.appendChild(tr);});table.appendChild(tbody);body.appendChild(table);',
+      'if(card.rows.length>shown.length){body.appendChild(el("div","more","+"+(card.rows.length-shown.length)+" ' + (es ? 'filas adicionales' : 'additional rows') + '"));}',
+      'if(!card.rows.length){body.appendChild(el("div","empty","' + (es ? 'Sin datos en el modelo activo.' : 'No data in the active model.') + '"));}',
+      'return body;}',
+      'function renderCard(card){var wrapper=el("article","card "+(card.width==="half"?"half":"full"));var head=el("header");head.appendChild(el("strong",null,(card.sourceId?card.sourceId+" \u00b7 ":"")+card.title));wrapper.appendChild(head);wrapper.appendChild(card.kind==="drawing"?renderDrawing(card):renderTable(card));return wrapper;}',
+      'data.sheets.forEach(function(sheet){var sec=el("section","sheet");sec.style.aspectRatio=sheet.pageWidth+" / "+sheet.pageHeight;var inner=el("div","sheet-inner");',
+      'var head=el("div","sheet-head");head.appendChild(el("strong",null,sheet.number+" \u00b7 "+sheet.title));head.appendChild(el("span",null,sheet.pageLabel));inner.appendChild(head);',
+      'var cards=el("div","cards");sheet.cards.forEach(function(card){cards.appendChild(renderCard(card));});inner.appendChild(cards);',
+      'var tb=el("div","title-block");var a=el("div");a.appendChild(el("strong",null,data.project.name));a.appendChild(document.createTextNode("' + (es ? 'DERIVADO DEL MODELO \u00b7 CONCEPTO \u00b7 NO APTO PARA CONSTRUCCI\u00d3N' : 'MODEL-DERIVED \u00b7 CONCEPT \u00b7 NOT FOR CONSTRUCTION') + '"));var b=el("div");b.appendChild(el("strong",null,sheet.title));b.appendChild(document.createTextNode("NTS \u00b7 Rev. "+(sheet.revision||"0")));var c=el("div","number");c.appendChild(document.createTextNode(sheet.number));tb.appendChild(a);tb.appendChild(b);tb.appendChild(c);inner.appendChild(tb);',
+      'sec.appendChild(inner);app.appendChild(sec);});',
+      'var legend=el("p","legend");legend.appendChild(document.createTextNode("IFC SHA-256 "+data.project.ifcSha256.slice(0,16)+" \u00b7 "+(data.exportedAt||"").slice(0,10)+" \u00b7 "));var b=el("b");b.appendChild(document.createTextNode("' + (es ? 'DERIVADO DEL MODELO \u00b7 CONCEPTO \u00b7 NO APTO PARA CONSTRUCCI\u00d3N' : 'MODEL-DERIVED \u00b7 CONCEPT \u00b7 NOT FOR CONSTRUCTION') + '"));legend.appendChild(b);document.body.insertBefore(legend,document.body.lastChild);',
+      '})();',
+    ].join('\n');
+    return '<!doctype html>\n<html lang="' + lang + '">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>' + title + '</title>\n<style>\n' + css + '\n</style>\n</head>\n<body>\n<header><h1>' + title + '</h1><span class="meta">OpenBIM layout</span></header>\n<script type="application/json" id="openbim-layout-data">' + dataJson + '</scr' + 'ipt>\n<main id="app"></main>\n<script>\n' + renderer + '\n</scr' + 'ipt>\n</body>\n</html>\n';
+  }
+
+  function downloadOpenBimLayoutHtml(model, layout, lang) {
+    const payload = buildOpenBimPayload(model, layout, lang);
+    triggerDownload(new Blob([buildOpenBimHtml(payload)], { type: 'text/html;charset=utf-8' }), `${slugOf(model)}-openbim-layout.html`);
+    return payload;
+  }
+
   function IfcOpenBimLayout({ model, lang }) {
     const es = lang === 'es';
     const storageKey = useMemo(() => storageKeyFor(model), [model && model.id, ifcHashOf(model)]);
@@ -829,6 +1034,38 @@
       try { downloadLayoutPdf(model, layout, lang); setMessage(T(es, 'PDF de hojas generado.', 'Sheet PDF generated.')); }
       catch (error) { setMessage(error.message || String(error)); }
     };
+    const downloadOpenBim = () => {
+      if (issues.length) {
+        setMessage(`${T(es, 'Corrija la composición antes de exportar:', 'Fix the composition before exporting:')} ${issues[0].message}`);
+        return;
+      }
+      try { downloadOpenBimLayoutFile(model, layout, lang); setMessage(T(es, 'Archivo .openbimlayout descargado.', '.openbimlayout file downloaded.')); }
+      catch (error) { setMessage(error.message || String(error)); }
+    };
+    const downloadHtml = () => {
+      if (issues.length) {
+        setMessage(`${T(es, 'Corrija la composición antes de exportar:', 'Fix the composition before exporting:')} ${issues[0].message}`);
+        return;
+      }
+      try { downloadOpenBimLayoutHtml(model, layout, lang); setMessage(T(es, 'Visor HTML descargado — ábralo en cualquier dispositivo.', 'HTML viewer downloaded — open it on any device.')); }
+      catch (error) { setMessage(error.message || String(error)); }
+    };
+    const onOpenFile = event => {
+      const file = event.target.files && event.target.files[0];
+      event.target.value = '';
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const next = parseOpenBimLayout(String(reader.result || ''), model, lang);
+          setLayout(next);
+          setActiveSheetId(next.sheets[0] ? next.sheets[0].id : '');
+          setSelectedItemId('');
+          setMessage(T(es, 'Composición abierta desde el archivo.', 'Composition opened from file.'));
+        } catch (error) { setMessage(error.message || String(error)); }
+      };
+      reader.readAsText(file);
+    };
 
     if (!activeSheet) return null;
     const physical = getPageDimensions(activeSheet.size, activeSheet.orientation);
@@ -846,7 +1083,7 @@
       <style>{`.hp-ifc-layout-workspace{display:grid;grid-template-columns:minmax(205px,245px) minmax(410px,1fr) minmax(220px,265px);gap:12px;align-items:start}.hp-ifc-layout-library-list{display:grid;gap:6px;max-height:680px;overflow:auto;padding-right:2px}.hp-ifc-layout-sheet-list{display:grid;gap:6px;max-height:260px;overflow:auto}.hp-ifc-layout-sheet-preview *{box-sizing:border-box}@media(max-width:1120px){.hp-ifc-layout-workspace{grid-template-columns:minmax(195px,230px) minmax(390px,1fr)}.hp-ifc-layout-properties{grid-column:1/-1}}`}</style>
       <div style={{ display: 'flex', justifyContent: 'space-between', gap: 12, alignItems: 'flex-start', flexWrap: 'wrap', marginBottom: 12, padding: 12, border: '1px solid var(--border-subtle)', borderRadius: 'var(--radius-sm)', background: 'var(--bg-sunken)' }}>
         <div style={{ maxWidth: 720 }}><h3 style={{ margin: 0, color: 'var(--text-strong)', font: '700 var(--text-lg)/1.2 var(--font-display)' }}>{T(es, 'Composición OpenBIM de hojas', 'OpenBIM sheet composition')}</h3><p style={{ margin: '5px 0 0', color: 'var(--text-muted)', font: '500 11px/1.45 var(--font-sans)' }}>{T(es, 'Ordene vistas derivadas del IFC, leyendas y cuadros. La composición se guarda por proyecto y huella IFC; al cambiar el modelo, el contenido se regenera desde el modelo activo.', 'Arrange IFC-derived views, legends, and schedules. The composition is saved by project and IFC fingerprint; when the model changes, its content regenerates from the active model.')}</p></div>
-        <div style={{ display: 'flex', gap: 7, flexWrap: 'wrap' }}><button type="button" onClick={reset} style={outlineButtonStyle}>{T(es, 'Restablecer', 'Reset')}</button><button type="button" onClick={download} disabled={issues.length > 0} aria-disabled={issues.length > 0} title={issues.length ? issues[0].message : ''} style={{ ...primaryButtonStyle, opacity: issues.length ? .5 : 1, cursor: issues.length ? 'not-allowed' : 'pointer' }}>{T(es, 'Descargar hojas PDF', 'Download sheet PDF')}</button></div>
+        <div style={{ display: 'flex', gap: 7, flexWrap: 'wrap' }}><button type="button" onClick={reset} style={outlineButtonStyle}>{T(es, 'Restablecer', 'Reset')}</button><button type="button" onClick={() => document.getElementById('hp-ifc-layout-open-file').click()} style={outlineButtonStyle}>{T(es, 'Abrir archivo', 'Open file')}</button><input id="hp-ifc-layout-open-file" type="file" accept=".openbimlayout,.json,application/json" onChange={onOpenFile} style={{ display: 'none' }} /><button type="button" onClick={downloadOpenBim} disabled={issues.length > 0} aria-disabled={issues.length > 0} title={issues.length ? issues[0].message : ''} style={{ ...outlineButtonStyle, opacity: issues.length ? .5 : 1, cursor: issues.length ? 'not-allowed' : 'pointer' }}>{T(es, 'Descargar .openbimlayout', 'Download .openbimlayout')}</button><button type="button" onClick={downloadHtml} disabled={issues.length > 0} aria-disabled={issues.length > 0} title={issues.length ? issues[0].message : ''} style={{ ...outlineButtonStyle, opacity: issues.length ? .5 : 1, cursor: issues.length ? 'not-allowed' : 'pointer' }}>{T(es, 'Descargar visor HTML', 'Download HTML viewer')}</button><button type="button" onClick={download} disabled={issues.length > 0} aria-disabled={issues.length > 0} title={issues.length ? issues[0].message : ''} style={{ ...primaryButtonStyle, opacity: issues.length ? .5 : 1, cursor: issues.length ? 'not-allowed' : 'pointer' }}>{T(es, 'Descargar hojas PDF', 'Download sheet PDF')}</button></div>
         <div aria-live="polite" style={{ flexBasis: '100%', minHeight: 15, color: message && /no|error|unavailable|debe|corrija|fix|ajuste/i.test(message) ? 'var(--status-danger)' : 'var(--status-success)', font: '600 10px/1.3 var(--font-sans)' }}>{message}</div>
       </div>
       {!!issues.length && <div role="alert" style={{ margin: '-4px 0 12px', padding: '9px 11px', border: '1px solid var(--status-danger)', borderRadius: 'var(--radius-sm)', background: 'color-mix(in srgb, var(--status-danger) 7%, var(--bg-surface))', color: 'var(--text-body)', font: '600 10px/1.45 var(--font-sans)' }}><strong>{T(es, 'Preflight de impresión:', 'Print preflight:')}</strong><ul style={{ margin: '5px 0 0', paddingLeft: 18 }}>{issues.slice(0, 6).map((issue, index) => <li key={`${issue.sheetId}-${issue.code}-${index}`}>{issue.message}</li>)}</ul>{issues.length > 6 && <div>+{issues.length - 6} {T(es, 'observaciones adicionales', 'additional issues')}</div>}</div>}
@@ -894,6 +1131,11 @@
     validate: validateLayout,
     build: buildLayoutPdf,
     download: downloadLayoutPdf,
+    buildOpenBimPayload,
+    parseOpenBimLayout,
+    downloadOpenBim: downloadOpenBimLayoutFile,
+    downloadHtml: downloadOpenBimLayoutHtml,
+    buildHtml: buildOpenBimHtml,
   };
   window.IfcOpenBimLayout = IfcOpenBimLayout;
 })();

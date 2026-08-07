@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 /** Absolute path of the labor module's versioned config JSON. */
 function arl89_labor_config_path() {
-	return get_template_directory() . '/config/capac-labor.json';
+	return __DIR__ . '/../config/capac-labor.json';
 }
 
 /**

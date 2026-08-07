@@ -111,8 +111,8 @@ function arl89_ifc_seed_foundation_project() {
 			'fields'         => 'ids',
 		)
 	);
-	$source = get_template_directory() . '/seed-ifc/foundation-3x3-reinforced.ifc';
-	$manifest_source = get_template_directory() . '/seed-ifc/foundation-3x3-model-manifest.json';
+	$source = __DIR__ . '/../seed-ifc/foundation-3x3-reinforced.ifc';
+	$manifest_source = __DIR__ . '/../seed-ifc/foundation-3x3-model-manifest.json';
 	if ( ! is_readable( $source ) || ! arl89_ifc_file_looks_valid( $source ) ) {
 		return;
 	}

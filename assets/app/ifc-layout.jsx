@@ -48,6 +48,8 @@
   const textValue = value => value == null ? '' : String(value);
   const clamp = (value, minimum, maximum) => Math.max(minimum, Math.min(maximum, value));
   const uid = prefix => `${prefix}-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
+  const fmtMetric = value => { const n = Number(value); if (!Number.isFinite(n)) return '–'; return n < 10 ? `${n.toFixed(2)} m` : `${n.toFixed(1)} m`; };
+  const fmtScaleName = value => { const n = Number(value); if (!Number.isFinite(n) || n <= 0) return 'NTS'; const rounded = Math.max(1, Math.round(n)); return `1:${rounded >= 1000 ? `${Math.round(rounded / 100) * 100}` : rounded}`; };
   const manifestOf = model => (model && model.modelManifest) || {};
   const documentationOf = model => (model && model.documentation) || {};
   const projectionOf = model => manifestOf(model).runtimeProjection || (model && model.runtimeProjection) || null;
@@ -332,8 +334,14 @@
         const tagY = 36 + Math.floor(index / 2) * 47;
         return <g key={annotation.id}><line x1={anchorX} y1={anchorY} x2={tagX} y2={tagY} stroke={COLORS.steel} strokeWidth="0.7" /><circle cx={tagX} cy={tagY} r="10" fill="#fff" stroke={COLORS.steel} /><text x={tagX} y={tagY + 2.8} textAnchor="middle" fontSize="7" fontWeight="700" fill={COLORS.ink}>{annotation.id}</text></g>;
       })}
-      <text x="20" y="251" fontSize="8" fill={COLORS.muted}>{setup.axisLabels.join(' / ')} · {objects.length} {T(es, 'elementos proyectados', 'projected elements')}</text>
-      <text x="540" y="251" textAnchor="end" fontSize="8" fontWeight="700" fill={COLORS.ink}>{T(es, 'DERIVADO DEL MODELO · NTS', 'MODEL-DERIVED · NTS')}</text>
+      <g stroke={COLORS.ink} strokeWidth="0.5" fill="none">
+        <line x1={offsetX} y1={Math.min(offsetY + bounds.rangeV * scale + 14, 240)} x2={offsetX + bounds.rangeH * scale} y2={Math.min(offsetY + bounds.rangeV * scale + 14, 240)} />
+        <line x1={offsetX} y1={Math.min(offsetY + bounds.rangeV * scale + 10, 236)} x2={offsetX} y2={Math.min(offsetY + bounds.rangeV * scale + 18, 244)} />
+        <line x1={offsetX + bounds.rangeH * scale} y1={Math.min(offsetY + bounds.rangeV * scale + 10, 236)} x2={offsetX + bounds.rangeH * scale} y2={Math.min(offsetY + bounds.rangeV * scale + 18, 244)} />
+      </g>
+      <text x={(offsetX + bounds.rangeH * scale) / 2} y={Math.min(offsetY + bounds.rangeV * scale + 9, 234)} textAnchor="middle" fontSize="7" fontWeight="700" fill={COLORS.ink}>{fmtMetric(bounds.rangeH)}</text>
+      <text x="20" y="251" fontSize="8" fill={COLORS.muted}>{setup.axisLabels.join(' / ')} · {objects.length} {T(es, 'elementos proyectados', 'projected elements')} · {fmtMetric(bounds.rangeH)} × {fmtMetric(bounds.rangeV)}</text>
+      <text x="540" y="251" textAnchor="end" fontSize="8" fontWeight="700" fill={COLORS.ink}>{T(es, 'DERIVADO DEL MODELO · DIMENSIONAL', 'MODEL-DERIVED · DIMENSIONED')}</text>
     </svg>;
   }
 
@@ -514,8 +522,12 @@
       setPdfColor(doc, 'setDrawColor', COLORS.steel); doc.setLineWidth(0.4); doc.line(anchorX, anchorY, tagX, tagY); doc.setFillColor(255, 255, 255); doc.circle(tagX, tagY, 7, 'FD');
       doc.setFont('helvetica', 'bold'); doc.setFontSize(7.5); doc.setTextColor(24, 48, 66); doc.text(annotation.id, tagX, tagY + 2.4, { align: 'center' });
     });
+    setPdfColor(doc, 'setDrawColor', COLORS.ink); doc.setLineWidth(0.5); const dimY = Math.min(offsetY + bounds.rangeV * scale + 12, y + height - 8);
+    doc.line(offsetX, dimY, offsetX + bounds.rangeH * scale, dimY); doc.line(offsetX, dimY - 4, offsetX, dimY + 4); doc.line(offsetX + bounds.rangeH * scale, dimY - 4, offsetX + bounds.rangeH * scale, dimY + 4);
+    doc.setFont('helvetica', 'bold'); doc.setFontSize(6.5); doc.setTextColor(24, 48, 66);
+    doc.text(fmtMetric(bounds.rangeH), offsetX + bounds.rangeH * scale / 2, dimY - 4, { align: 'center' });
     doc.setFont('helvetica', 'bold'); doc.setFontSize(7); doc.setTextColor(100, 116, 139);
-    doc.text(`${setup.axisLabels.join(' / ')} · ${objects.length} ${pdfText(T(es, 'elementos', 'elements'))} · NTS`, x + pad, y + height - 5);
+    doc.text(`${setup.axisLabels.join(' / ')} · ${objects.length} ${pdfText(T(es, 'elementos', 'elements'))} · ${fmtMetric(bounds.rangeH)} × ${fmtMetric(bounds.rangeV)}`, x + pad, y + height - 5);
   }
 
   function packRows(items) {

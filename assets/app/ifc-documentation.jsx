@@ -875,7 +875,26 @@ const adjustedSchedule = useMemo(() => {
 
         {section === 'audit' && <React.Fragment>
           <div style={{ padding: '9px 11px', marginTop: 12, marginBottom: 9, border: '1px solid var(--border-subtle)', borderRadius: 'var(--radius-sm)', background: 'var(--bg-sunken)', font: '500 10px/1.45 var(--font-sans)', color: 'var(--text-muted)' }}>{es ? 'Registro coordinado de revisión del modelo, documentación, cantidades, planificación, presupuesto y controles. Cada hallazgo conserva su evidencia y la acción requerida; un estado abierto no constituye aprobación para construcción.' : 'Coordinated review register for the model, documentation, quantities, planning, budget, and controls. Each finding retains its evidence and required action; an open status is not approval for construction.'}</div>
-          <DataTable minWidth={1280} headers={['ID', es ? 'Alcance' : 'Scope', es ? 'Hallazgo' : 'Finding', es ? 'Evidencia' : 'Evidence', es ? 'Estado' : 'Status', es ? 'Acción requerida' : 'Required action']} rows={(doc.audit || []).map(row => [row.id, row.scope, row.finding, row.evidence, <strong style={{ color: statusColor(row.status) }}>{row.status}</strong>, row.action])} />
+          {(() => {
+            const sv = value => value == null ? '–' : String(value);
+            const rows = Array.isArray(doc.audit) ? doc.audit : [];
+            const isOpen = s => /OPEN|ABIER|REVISE|REVISAR|BLOCKED|BLOQUE/i.test(s);
+            const isReview = s => /review|revisi|clarify|aclar/i.test(s) && !isOpen(s);
+            const open = rows.filter(row => isOpen(sv(row.status)));
+            const review = rows.filter(row => !isOpen(sv(row.status)) && isReview(sv(row.status)));
+            const ok = rows.filter(row => !isOpen(sv(row.status)) && !isReview(sv(row.status)));
+            const scopes = rows.reduce((acc, row) => { const key = sv(row.scope); acc[key] = Number(acc[key] || 0) + 1; return acc; }, {});
+            const stat = (label, value, color) => <div style={{ padding: '10px 12px', border: `1px solid ${color}`, borderRadius: 'var(--radius-sm)', background: 'var(--bg-sunken)' }}><span style={{ font: '800 22px/1 var(--font-display)', color }}>{value}</span><span style={{ display: 'block', marginTop: 6, font: '700 9px/1.2 var(--font-sans)', color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '.06em' }}>{label}</span></div>;
+            const table = (label, statusLabel, list) => list.length ? <React.Fragment><SectionTitle eyebrow={statusLabel}>{label} · {list.length}</SectionTitle><DataTable minWidth={1280} headers={['ID', es ? 'Alcance' : 'Scope', es ? 'Hallazgo' : 'Finding', es ? 'Evidencia' : 'Evidence', es ? 'Estado' : 'Status', es ? 'Acción requerida' : 'Required action']} rows={list.map(row2 => [row2.id, row2.scope, row2.finding, row2.evidence, <strong style={{ color: statusColor(row2.status) }}>{row2.status}</strong>, row2.action])} /></React.Fragment> : null;
+            return <React.Fragment>
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, minmax(0, 1fr))', gap: 8, marginBottom: 10 }}>{stat(es ? 'Abiertos' : 'Open', open.length, colors.red)}{stat(es ? 'En revisión' : 'In review', review.length, colors.amber)}{stat(es ? 'Cerrados' : 'Closed', ok.length, colors.green)}</div>
+              {Object.keys(scopes).length > 1 && <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, marginBottom: 10 }}>{Object.entries(scopes).sort((a, b) => b[1] - a[1]).map(([scope, count]) => <span key={scope} style={{ padding: '4px 9px', border: '1px solid var(--border-default)', borderRadius: 999, background: 'var(--bg-surface)', font: '600 9px/1 var(--font-sans)', color: 'var(--text-body)' }}>{scope} · {count}</span>)}</div>}
+              {table(es ? 'Hallazgos abiertos' : 'Open findings', es ? 'Bloqueo' : 'Blocking', open)}
+              {table(es ? 'En revisión' : 'In review', es ? 'En proceso' : 'In progress', review)}
+              {table(es ? 'Cerrados' : 'Closed', es ? 'Resuelto' : 'Resolved', ok)}
+              {!rows.length && <p style={{ margin: '12px 0 0', font: '500 10px/1.4 var(--font-sans)', color: 'var(--text-faint)' }}>{es ? 'Sin hallazgos registrados en el modelo activo.' : 'No findings recorded in the active model.'}</p>}
+            </React.Fragment>;
+          })()}
         </React.Fragment>}
 
         {section === 'wbs' && <React.Fragment>

@@ -646,7 +646,7 @@
       setIndirectPercent(0); setContingencyPercent(0); setTaxPercent(0);
     }, [model.id]);
 const adjustedSchedule = useMemo(() => {
-      const tasks = doc.schedule || [];
+      const tasks = (doc.schedule || []).filter(t => t && typeof t === 'object' && t.id != null);
       const isMultiLike = id => id === 'multi' || id === 'multihelper';
       const multiRole = laborRoles.find(r => r.id === 'multi');
       const multiRatio = Number(multiRole && multiRole.versatility ? multiRole.versatility : 0.80);
@@ -724,19 +724,22 @@ const adjustedSchedule = useMemo(() => {
       const cachedStart = {};
       const cachedEnd = {};
       const visiting = {};
-      const depIds = item => String(item.dependency || '').split(/[\s,;]+/).map(s => s.trim()).filter(s => s && s !== '-');
+      const depIds = item => (item ? String(item.dependency || '') : '').split(/[\s,;]+/).map(s => s.trim()).filter(s => s && s !== '-');
       const startOf = (index) => {
+        const c = computed[index];
+        if (index === undefined || !c) return 0;
         if (typeof cachedStart[index] === 'number') return cachedStart[index];
-        if (visiting[index]) { cachedStart[index] = 0; cachedEnd[index] = computed[index].duration; return 0; } // cycle guard
+        if (visiting[index]) { cachedStart[index] = 0; cachedEnd[index] = c.duration; return 0; } // cycle guard
         visiting[index] = true;
         let s = 0;
-        depIds(computed[index]).forEach(dep => {
+        depIds(c).forEach(dep => {
           const depIndex = byId[dep];
           if (depIndex === undefined) return;
-          s = Math.max(s, cachedEnd[depIndex] ?? endOf(depIndex));
+          const prior = cachedEnd[depIndex] ?? endOf(depIndex) ?? 0;
+          if (typeof prior === 'number') s = Math.max(s, prior);
         });
         cachedStart[index] = s;
-        cachedEnd[index] = s + computed[index].duration;
+        cachedEnd[index] = s + c.duration;
         visiting[index] = false;
         return s;
       };

@@ -1,0 +1,9 @@
+[
+  { "match": { "ifcClass": "IfcFooting" }, "wbs": "4.0", "task": "Reinforce and cast foundation", "quantityFrom": "volume", "unit": "m3", "productivityTask": "concrete_placement", "alsoQueue": ["rebar_full_cycle"], "repRules": ["REP-7.3.1.2-a", "REP-7.3.1.2-b", "REP-7.3.1.2-c"] },
+  { "match": { "ifcClass": "IfcReinforcingBar" }, "wbs": "4.1", "task": "Cut, bend and place reinforcement", "quantityFrom": "mass", "unit": "lb", "productivityTask": "rebar_full_cycle", "repRules": ["REP-7.6.1.2"] },
+  { "match": { "ifcClass": "IfcWall", "pset": "Pset_TrackAndStudWallSystem" }, "wbs": "5.0", "task": "Lightweight steel framing erection", "quantityFrom": "area", "unit": "m2", "productivityTask": null, "note": "no Anexo IA row — company rate" },
+  { "match": { "ifcClass": "IfcWall" }, "wbs": "5.1", "task": "CMU masonry erection", "quantityFrom": "area", "unit": "m2", "productivityTask": "cmu_6in_filled_reinforced", "repRules": ["REP-7.3.3", "REP-7.3.10"] },
+  { "match": { "ifcClass": "IfcSlab" }, "wbs": "6.0", "task": "Place slab and finish", "quantityFrom": "volume", "unit": "m3", "productivityTask": "concrete_placement" },
+  { "match": { "ifcClass": "IfcRoof" }, "wbs": "8.0", "task": "Roofing sheets", "quantityFrom": "area", "unit": "m2", "productivityTask": "roofing_corrugated_zinc" },
+  { "match": { "ifcClass": "IfcColumn" }, "wbs": "5.2", "task": "Columns and confinement", "quantityFrom": "length", "unit": "m", "productivityTask": null, "repRules": ["REP-7.3.3.2"] }
+]

@@ -746,14 +746,31 @@
     const normalized = normalizeLayout(layout, model, lang);
     const libraryMap = Object.fromEntries(createLibrary(model, lang).map(item => [item.id, item]));
     const notes = safeArray((model && model.activeKeynotes) || documentationOf(model).keynotes);
-    const autoViews = createLibrary(model, lang)
-      .filter(item => item.kind === 'drawing')
+    const projection = projectionOf(model);
+    const hasGeometry = Boolean(projection && Array.isArray(projection.objects) && projection.objects.length);
+    const libraryDrawings = createLibrary(model, lang).filter(item => item.kind === 'drawing');
+    const autoViews = libraryDrawings
       .map(content => {
         const record = drawingRecord(content, model, notes);
         if (!record.projection) return null;
         return { id: textValue(content.sourceId), title: textValue(content.title), subtitle: textValue(content.subtitle), projection: record.projection, annotations: record.annotations };
       })
       .filter(Boolean);
+    if (hasGeometry) {
+      const synthDefs = [
+        { id: 'A-P', sourceId: 'A-P', title: T(es, 'Planta automática del modelo', 'Automatic plan of the model'), subtitle: 'XY' },
+        { id: 'A-SEC-YZ', sourceId: 'A-SEC-YZ', title: T(es, 'Sección transversal automática', 'Automatic transverse section'), subtitle: 'YZ' },
+        { id: 'A-SEC-XZ', sourceId: 'A-SEC-XZ', title: T(es, 'Sección longitudinal automática', 'Automatic longitudinal section'), subtitle: 'XZ' },
+      ];
+      const existing = new Set(autoViews.map(view => String(view.id).toLowerCase()));
+      synthDefs.forEach(definition => {
+        const content = { id: definition.id, sourceId: definition.sourceId, title: definition.title, subtitle: definition.subtitle };
+        const record = drawingRecord(content, model, notes);
+        if (!record.projection) return;
+        autoViews.push({ id: definition.id, title: definition.title, subtitle: definition.subtitle, projection: record.projection, annotations: record.annotations });
+        existing.add(definition.id.toLowerCase());
+      });
+    }
     const sheets = normalized.sheets.map(sheet => {
       const page = getPageDimensions(sheet.size, sheet.orientation);
       const cards = safeArray(sheet.items).map(item => {

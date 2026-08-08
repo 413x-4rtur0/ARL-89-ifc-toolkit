@@ -864,8 +864,26 @@
   }
 
   function parseOpenBimLayout(text, model, lang) {
-    const data = JSON.parse(text);
-    if (!data || data.format !== 'ARL89-OPENBIM-LAYOUT') throw new Error(lang === 'es' ? 'El archivo no es una composición OpenBIM válida.' : 'The file is not a valid OpenBIM layout.');
+    const es = lang === 'es';
+    const cleaned = String(text || '').replace(/^\uFEFF/, '');
+    const trimmed = cleaned.replace(/^\s+/, '');
+    let data = null;
+    try {
+      data = JSON.parse(cleaned);
+    } catch (error) {
+      const head = (trimmed || '').slice(0, 64);
+      if (!/^[[{]/.test(trimmed) && /EJPE-2021|EJPE|CYPE|\.obl_dat|gltf_bim_model|BIMserver/i.test(head)) {
+        throw new Error(es
+          ? 'El archivo es un OpenBIM Layout nativo de CYPE (contenedor EJPE-2021, binario), que no se puede leer como un .obl ARL-89. Este visor abre composiciones JSON .obl del IFC activo; los modelos nativos se recomponen importando el IFC y descargando el .obl desde aquí.'
+          : 'That is a native CYPE Open BIM Layout (binary EJPE-2021 container), which this tool cannot read as an ARL-89 .obl. This viewer opens the JSON .obl exported from the active IFC; to review a CYPE model, import its IFC and download the .obl from here.');
+      }
+      throw new Error(es
+        ? `El archivo no es un .obl válido de ARL-89. Se esperaba un documento JSON (composición de hojas y vistas derivadas del IFC). ${error && error.message || ''}`.trim()
+        : `That file is not a valid ARL-89 .obl. Expected a JSON document (sheet composition + IFC-derived views). ${error && error.message || ''}`.trim());
+    }
+    if (!data || data.format !== 'ARL89-OPENBIM-LAYOUT') throw new Error(es
+      ? 'El archivo no es una composición OpenBIM de ARL-89 (falta la marca de formato).'
+      : 'The file is not an ARL-89 OpenBIM composition (format marker missing).');
     return normalizeLayout(data.layout, model, lang);
   }
 

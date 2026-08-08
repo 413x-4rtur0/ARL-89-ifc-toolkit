@@ -699,16 +699,61 @@
   }
 
   /**
-   * Build a self-contained `.openbimlayout` payload for a composed layout.
-   * Every sheet is pre-rendered into plain data (projection objects, keynote
-   * annotations, table columns/rows) so the file renders standalone — no
-   * portal, no React, no jsPDF needed to view it on a device.
+   * Pre-render a drawing content item into plain projection data (objects,
+   * dimension bounds, keynote annotations) so it can travel standalone.
+   */
+  function drawingRecord(content, model, notes) {
+    const setup = projectionSetup(content, model);
+    const bounds = boundsFor(setup.objects, setup.horizontal, setup.vertical);
+    const objects = setup.objects.map(object => ({
+      name: textValue(object.name),
+      ifcType: textValue(object.ifcType),
+      objectType: textValue(object.objectType),
+      expressID: textValue(object.expressID),
+      bounds: object.bounds && Array.isArray(object.bounds.min) && Array.isArray(object.bounds.max)
+        ? { min: object.bounds.min.map(Number), max: object.bounds.max.map(Number) }
+        : null,
+    })).filter(object => object.bounds);
+    const annotations = KEYNOTE_PATTERNS.map(([id, pattern]) => {
+      const note = notes.find(row => textValue(row.id).toUpperCase() === id);
+      const item = objects.find(object => pattern.test(`${object.name} ${object.ifcType}`));
+      return note && item ? { id, bounds: item.bounds } : null;
+    }).filter(Boolean).slice(0, 8);
+    return {
+      setup,
+      objects,
+      annotations,
+      projection: bounds ? {
+        objects,
+        horizontal: setup.horizontal,
+        vertical: setup.vertical,
+        axisLabels: setup.axisLabels,
+        minH: bounds.minH, maxH: bounds.maxH, minV: bounds.minV, maxV: bounds.maxV,
+        rangeH: bounds.rangeH, rangeV: bounds.rangeV,
+      } : null,
+    };
+  }
+
+  /**
+   * Build a self-contained `.obl` payload for a composed layout plus every
+   * automatic view the active model can generate. Every sheet and each
+   * automatic view is pre-rendered into plain data (projection objects,
+   * keynote annotations, table columns/rows) so the file renders standalone —
+   * no portal, no React, no jsPDF needed to view it on a device.
    */
   function buildOpenBimPayload(model, layout, lang) {
     const es = lang === 'es';
     const normalized = normalizeLayout(layout, model, lang);
     const libraryMap = Object.fromEntries(createLibrary(model, lang).map(item => [item.id, item]));
     const notes = safeArray((model && model.activeKeynotes) || documentationOf(model).keynotes);
+    const autoViews = createLibrary(model, lang)
+      .filter(item => item.kind === 'drawing')
+      .map(content => {
+        const record = drawingRecord(content, model, notes);
+        if (!record.projection) return null;
+        return { id: textValue(content.sourceId), title: textValue(content.title), subtitle: textValue(content.subtitle), projection: record.projection, annotations: record.annotations };
+      })
+      .filter(Boolean);
     const sheets = normalized.sheets.map(sheet => {
       const page = getPageDimensions(sheet.size, sheet.orientation);
       const cards = safeArray(sheet.items).map(item => {
@@ -716,37 +761,8 @@
         if (!content) return null;
         const width = item.width === 'half' ? 'half' : 'full';
         if (content.kind === 'drawing') {
-          const setup = projectionSetup(content, model);
-          const bounds = boundsFor(setup.objects, setup.horizontal, setup.vertical);
-          const objects = setup.objects.map(object => ({
-            name: textValue(object.name),
-            ifcType: textValue(object.ifcType),
-            objectType: textValue(object.objectType),
-            expressID: textValue(object.expressID),
-            bounds: object.bounds && Array.isArray(object.bounds.min) && Array.isArray(object.bounds.max)
-              ? { min: object.bounds.min.map(Number), max: object.bounds.max.map(Number) }
-              : null,
-          })).filter(object => object.bounds);
-          const annotations = KEYNOTE_PATTERNS.map(([id, pattern]) => {
-            const note = notes.find(row => textValue(row.id).toUpperCase() === id);
-            const item = objects.find(candidate => pattern.test(`${candidate.name} ${candidate.ifcType}`));
-            return note && item ? { id, bounds: item.bounds } : null;
-          }).filter(Boolean).slice(0, 8);
-          return {
-            width,
-            kind: 'drawing',
-            sourceId: textValue(content.sourceId),
-            title: textValue(content.title),
-            projection: bounds ? {
-              objects,
-              horizontal: setup.horizontal,
-              vertical: setup.vertical,
-              axisLabels: setup.axisLabels,
-              minH: bounds.minH, maxH: bounds.maxH, minV: bounds.minV, maxV: bounds.maxV,
-              rangeH: bounds.rangeH, rangeV: bounds.rangeV,
-            } : null,
-            annotations,
-          };
+          const record = drawingRecord(content, model, notes);
+          return { width, kind: 'drawing', sourceId: textValue(content.sourceId), title: textValue(content.title), projection: record.projection, annotations: record.annotations };
         }
         const table = tableDefinition(model, content.id, es);
         return { width, kind: 'table', sourceId: textValue(content.sourceId), title: textValue(content.title), columns: table.columns, weights: table.weights, rows: table.rows };
@@ -765,9 +781,11 @@
     });
     return {
       format: 'ARL89-OPENBIM-LAYOUT',
-      version: 1,
+      version: 2,
+      extension: 'obl',
       exportedAt: new Date().toISOString(),
       project: { name: projectNameOf(model), ifcSha256: ifcHashOf(model), modelId: textValue((model && model.id) || '') },
+      views: autoViews,
       layout: normalized,
       sheets,
     };
@@ -785,7 +803,7 @@
 
   function downloadOpenBimLayoutFile(model, layout, lang) {
     const payload = buildOpenBimPayload(model, layout, lang);
-    triggerDownload(new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' }), `${slugOf(model)}.openbimlayout`);
+    triggerDownload(new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' }), `${slugOf(model)}.obl`);
     return payload;
   }
 
@@ -796,9 +814,10 @@
   }
 
   /**
-   * Standalone, offline viewer for a `.openbimlayout` payload: one self-contained
-   * HTML file that renders every sheet (projection + tables + title block) with
-   * inline CSS/SVG — no portal, no network. Opens on any device browser.
+   * Standalone, offline viewer for a `.obl` payload: one self-contained
+   * HTML file that renders every automatic view plus every composed sheet
+   * (projection + tables + title block) with inline CSS/SVG — no portal, no
+   * network. Opens on any device browser.
    */
   function buildOpenBimHtml(payload) {
     const dataJson = JSON.stringify(payload).replace(/</g, '\\u003c');
@@ -882,6 +901,7 @@
       'if(!card.rows.length){body.appendChild(el("div","empty","' + (es ? 'Sin datos en el modelo activo.' : 'No data in the active model.') + '"));}',
       'return body;}',
       'function renderCard(card){var wrapper=el("article","card "+(card.width==="half"?"half":"full"));var head=el("header");head.appendChild(el("strong",null,(card.sourceId?card.sourceId+" \u00b7 ":"")+card.title));wrapper.appendChild(head);wrapper.appendChild(card.kind==="drawing"?renderDrawing(card):renderTable(card));return wrapper;}',
+      'if(data.views&&data.views.length){var vs=el("section","sheet");vs.style.maxWidth="1180px";var vi=el("div","sheet-inner");vi.style.padding="14px 16px 20px";var vh=el("div","sheet-head");vh.appendChild(el("strong",null,"' + (es ? 'VISTAS AUTOMÁTICAS DEL MODELO' : 'AUTOMATIC MODEL VIEWS') + '"));vh.appendChild(el("span",null,data.views.length+" ' + (es ? 'vistas derivadas del IFC' : 'IFC-derived views') + '"));vi.appendChild(vh);var vc=el("div","cards");data.views.forEach(function(view){var vcard=el("article","card full");var vhead=el("header");vhead.appendChild(el("strong",null,view.id+" \u00b7 "+view.title));vcard.appendChild(vhead);vcard.appendChild(renderDrawing({projection:view.projection,annotations:view.annotations,title:view.title}));vc.appendChild(vcard);});vi.appendChild(vc);vs.appendChild(vi);app.appendChild(vs);}',
       'data.sheets.forEach(function(sheet){var sec=el("section","sheet");sec.style.aspectRatio=sheet.pageWidth+" / "+sheet.pageHeight;var inner=el("div","sheet-inner");',
       'var head=el("div","sheet-head");head.appendChild(el("strong",null,sheet.number+" \u00b7 "+sheet.title));head.appendChild(el("span",null,sheet.pageLabel));inner.appendChild(head);',
       'var cards=el("div","cards");sheet.cards.forEach(function(card){cards.appendChild(renderCard(card));});inner.appendChild(cards);',
@@ -1039,7 +1059,7 @@
         setMessage(`${T(es, 'Corrija la composición antes de exportar:', 'Fix the composition before exporting:')} ${issues[0].message}`);
         return;
       }
-      try { downloadOpenBimLayoutFile(model, layout, lang); setMessage(T(es, 'Archivo .openbimlayout descargado.', '.openbimlayout file downloaded.')); }
+      try { downloadOpenBimLayoutFile(model, layout, lang); setMessage(T(es, 'Archivo .obl descargado con todas las vistas automáticas.', '.obl file downloaded with all automatic views.')); }
       catch (error) { setMessage(error.message || String(error)); }
     };
     const downloadHtml = () => {
@@ -1083,7 +1103,7 @@
       <style>{`.hp-ifc-layout-workspace{display:grid;grid-template-columns:minmax(205px,245px) minmax(410px,1fr) minmax(220px,265px);gap:12px;align-items:start}.hp-ifc-layout-library-list{display:grid;gap:6px;max-height:680px;overflow:auto;padding-right:2px}.hp-ifc-layout-sheet-list{display:grid;gap:6px;max-height:260px;overflow:auto}.hp-ifc-layout-sheet-preview *{box-sizing:border-box}@media(max-width:1120px){.hp-ifc-layout-workspace{grid-template-columns:minmax(195px,230px) minmax(390px,1fr)}.hp-ifc-layout-properties{grid-column:1/-1}}`}</style>
       <div style={{ display: 'flex', justifyContent: 'space-between', gap: 12, alignItems: 'flex-start', flexWrap: 'wrap', marginBottom: 12, padding: 12, border: '1px solid var(--border-subtle)', borderRadius: 'var(--radius-sm)', background: 'var(--bg-sunken)' }}>
         <div style={{ maxWidth: 720 }}><h3 style={{ margin: 0, color: 'var(--text-strong)', font: '700 var(--text-lg)/1.2 var(--font-display)' }}>{T(es, 'Composición OpenBIM de hojas', 'OpenBIM sheet composition')}</h3><p style={{ margin: '5px 0 0', color: 'var(--text-muted)', font: '500 11px/1.45 var(--font-sans)' }}>{T(es, 'Ordene vistas derivadas del IFC, leyendas y cuadros. La composición se guarda por proyecto y huella IFC; al cambiar el modelo, el contenido se regenera desde el modelo activo.', 'Arrange IFC-derived views, legends, and schedules. The composition is saved by project and IFC fingerprint; when the model changes, its content regenerates from the active model.')}</p></div>
-        <div style={{ display: 'flex', gap: 7, flexWrap: 'wrap' }}><button type="button" onClick={reset} style={outlineButtonStyle}>{T(es, 'Restablecer', 'Reset')}</button><button type="button" onClick={() => document.getElementById('hp-ifc-layout-open-file').click()} style={outlineButtonStyle}>{T(es, 'Abrir archivo', 'Open file')}</button><input id="hp-ifc-layout-open-file" type="file" accept=".openbimlayout,.json,application/json" onChange={onOpenFile} style={{ display: 'none' }} /><button type="button" onClick={downloadOpenBim} disabled={issues.length > 0} aria-disabled={issues.length > 0} title={issues.length ? issues[0].message : ''} style={{ ...outlineButtonStyle, opacity: issues.length ? .5 : 1, cursor: issues.length ? 'not-allowed' : 'pointer' }}>{T(es, 'Descargar .openbimlayout', 'Download .openbimlayout')}</button><button type="button" onClick={downloadHtml} disabled={issues.length > 0} aria-disabled={issues.length > 0} title={issues.length ? issues[0].message : ''} style={{ ...outlineButtonStyle, opacity: issues.length ? .5 : 1, cursor: issues.length ? 'not-allowed' : 'pointer' }}>{T(es, 'Descargar visor HTML', 'Download HTML viewer')}</button><button type="button" onClick={download} disabled={issues.length > 0} aria-disabled={issues.length > 0} title={issues.length ? issues[0].message : ''} style={{ ...primaryButtonStyle, opacity: issues.length ? .5 : 1, cursor: issues.length ? 'not-allowed' : 'pointer' }}>{T(es, 'Descargar hojas PDF', 'Download sheet PDF')}</button></div>
+        <div style={{ display: 'flex', gap: 7, flexWrap: 'wrap' }}><button type="button" onClick={reset} style={outlineButtonStyle}>{T(es, 'Restablecer', 'Reset')}</button><button type="button" onClick={() => document.getElementById('hp-ifc-layout-open-file').click()} style={outlineButtonStyle}>{T(es, 'Abrir archivo', 'Open file')}</button><input id="hp-ifc-layout-open-file" type="file" accept=".obl,.openbimlayout,.json,application/json" onChange={onOpenFile} style={{ display: 'none' }} /><button type="button" onClick={downloadOpenBim} disabled={issues.length > 0} aria-disabled={issues.length > 0} title={issues.length ? issues[0].message : ''} style={{ ...outlineButtonStyle, opacity: issues.length ? .5 : 1, cursor: issues.length ? 'not-allowed' : 'pointer' }}>{T(es, 'Descargar .obl', 'Download .obl')}</button><button type="button" onClick={downloadHtml} disabled={issues.length > 0} aria-disabled={issues.length > 0} title={issues.length ? issues[0].message : ''} style={{ ...outlineButtonStyle, opacity: issues.length ? .5 : 1, cursor: issues.length ? 'not-allowed' : 'pointer' }}>{T(es, 'Descargar visor HTML', 'Download HTML viewer')}</button><button type="button" onClick={download} disabled={issues.length > 0} aria-disabled={issues.length > 0} title={issues.length ? issues[0].message : ''} style={{ ...primaryButtonStyle, opacity: issues.length ? .5 : 1, cursor: issues.length ? 'not-allowed' : 'pointer' }}>{T(es, 'Descargar hojas PDF', 'Download sheet PDF')}</button></div>
         <div aria-live="polite" style={{ flexBasis: '100%', minHeight: 15, color: message && /no|error|unavailable|debe|corrija|fix|ajuste/i.test(message) ? 'var(--status-danger)' : 'var(--status-success)', font: '600 10px/1.3 var(--font-sans)' }}>{message}</div>
       </div>
       {!!issues.length && <div role="alert" style={{ margin: '-4px 0 12px', padding: '9px 11px', border: '1px solid var(--status-danger)', borderRadius: 'var(--radius-sm)', background: 'color-mix(in srgb, var(--status-danger) 7%, var(--bg-surface))', color: 'var(--text-body)', font: '600 10px/1.45 var(--font-sans)' }}><strong>{T(es, 'Preflight de impresión:', 'Print preflight:')}</strong><ul style={{ margin: '5px 0 0', paddingLeft: 18 }}>{issues.slice(0, 6).map((issue, index) => <li key={`${issue.sheetId}-${issue.code}-${index}`}>{issue.message}</li>)}</ul>{issues.length > 6 && <div>+{issues.length - 6} {T(es, 'observaciones adicionales', 'additional issues')}</div>}</div>}

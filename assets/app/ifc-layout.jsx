@@ -736,11 +736,23 @@
 
   /**
    * Build a self-contained `.obl` payload for a composed layout plus every
-   * automatic view the active model can generate. Every sheet and each
+   * automatic view the active model can generate. The format mirrors the
+   * native Open BIM Layout family: a single document archive that groups its
+   * views under Plans / Sections / Elevations / Views and records an `source`
+   * block linking the originating IFC (our equivalent of the `.obl_dat`
+   * sidecar the native format keeps beside the `.obl`). Every sheet and each
    * automatic view is pre-rendered into plain data (projection objects,
-   * keynote annotations, table columns/rows) so the file renders standalone —
-   * no portal, no React, no jsPDF needed to view it on a device.
+   * annotation ids, table columns/rows) so the file renders standalone — no
+   * portal, no React, no jsPDF needed to view it on a device.
    */
+  function viewTypeOf(view, es) {
+    const haystack = `${textValue(view.id)} ${textValue(view.title)} ${textValue(view.subtitle)}`.toLowerCase();
+    if (/a-sec|secci|_iforme section|transvers/.test(haystack)) return 'section';
+    if (/a-p\b|planta|plan de/.test(haystack)) return 'plan';
+    if (/elev|alineaci|elevaci/.test(haystack)) return 'elevation';
+    return 'view';
+  }
+
   function buildOpenBimPayload(model, layout, lang) {
     const es = lang === 'es';
     const normalized = normalizeLayout(layout, model, lang);
@@ -753,7 +765,12 @@
       .map(content => {
         const record = drawingRecord(content, model, notes);
         if (!record.projection) return null;
-        return { id: textValue(content.sourceId), title: textValue(content.title), subtitle: textValue(content.subtitle), projection: record.projection, annotations: record.annotations };
+        return {
+          id: textValue(content.sourceId),
+          type: viewTypeOf({ id: content.sourceId, title: content.title, subtitle: content.subtitle }, es),
+          title: textValue(content.title), subtitle: textValue(content.subtitle),
+          projection: record.projection, annotations: record.annotations,
+        };
       })
       .filter(Boolean);
     if (hasGeometry) {
@@ -767,10 +784,15 @@
         const content = { id: definition.id, sourceId: definition.sourceId, title: definition.title, subtitle: definition.subtitle };
         const record = drawingRecord(content, model, notes);
         if (!record.projection) return;
-        autoViews.push({ id: definition.id, title: definition.title, subtitle: definition.subtitle, projection: record.projection, annotations: record.annotations });
+        autoViews.push({ id: definition.id, type: viewTypeOf(definition, es), title: definition.title, subtitle: definition.subtitle, projection: record.projection, annotations: record.annotations });
         existing.add(definition.id.toLowerCase());
       });
     }
+    const documents = { plans: [], sections: [], elevations: [], views: [] };
+    autoViews.forEach(view => {
+      const bucket = view.type === 'plan' ? 'plans' : view.type === 'section' ? 'sections' : view.type === 'elevation' ? 'elevations' : 'views';
+      (documents[bucket] || documents.views).push(textValue(view.id));
+    });
     const sheets = normalized.sheets.map(sheet => {
       const page = getPageDimensions(sheet.size, sheet.orientation);
       const cards = safeArray(sheet.items).map(item => {
@@ -796,13 +818,30 @@
         cards,
       };
     });
+    const sourceFile = textValue((model && model.name) || `${slugOf(model)}.ifc`);
     return {
       format: 'ARL89-OPENBIM-LAYOUT',
       version: 2,
       extension: 'obl',
+      header: {
+        application: 'ARL-89 OpenBIM Layout',
+        container: 'EJ[p]-style sheet archive',
+        documentGroups: ['Plans', 'Sections', 'Elevations', 'Views'],
+      },
       exportedAt: new Date().toISOString(),
-      project: { name: projectNameOf(model), ifcSha256: ifcHashOf(model), modelId: textValue((model && model.id) || '') },
+      project: {
+        name: projectNameOf(model),
+        ifcSha256: ifcHashOf(model),
+        modelId: textValue((model && model.id) || ''),
+      },
+      source: {
+        kind: 'ifc',
+        file: sourceFile,
+        sha256: ifcHashOf(model),
+        modelId: textValue((model && model.id) || ''),
+      },
       views: autoViews,
+      documents,
       layout: normalized,
       sheets,
     };
@@ -918,7 +957,7 @@
       'if(!card.rows.length){body.appendChild(el("div","empty","' + (es ? 'Sin datos en el modelo activo.' : 'No data in the active model.') + '"));}',
       'return body;}',
       'function renderCard(card){var wrapper=el("article","card "+(card.width==="half"?"half":"full"));var head=el("header");head.appendChild(el("strong",null,(card.sourceId?card.sourceId+" \u00b7 ":"")+card.title));wrapper.appendChild(head);wrapper.appendChild(card.kind==="drawing"?renderDrawing(card):renderTable(card));return wrapper;}',
-      'if(data.views&&data.views.length){var vs=el("section","sheet");vs.style.maxWidth="1180px";var vi=el("div","sheet-inner");vi.style.padding="14px 16px 20px";var vh=el("div","sheet-head");vh.appendChild(el("strong",null,"' + (es ? 'VISTAS AUTOMÁTICAS DEL MODELO' : 'AUTOMATIC MODEL VIEWS') + '"));vh.appendChild(el("span",null,data.views.length+" ' + (es ? 'vistas derivadas del IFC' : 'IFC-derived views') + '"));vi.appendChild(vh);var vc=el("div","cards");data.views.forEach(function(view){var vcard=el("article","card full");var vhead=el("header");vhead.appendChild(el("strong",null,view.id+" \u00b7 "+view.title));vcard.appendChild(vhead);vcard.appendChild(renderDrawing({projection:view.projection,annotations:view.annotations,title:view.title}));vc.appendChild(vcard);});vi.appendChild(vc);vs.appendChild(vi);app.appendChild(vs);}',
+      'if(data.views&&data.views.length){var vs=el("section","sheet");vs.style.maxWidth="1180px";var vi=el("div","sheet-inner");vi.style.padding="14px 16px 20px";var vh=el("div","sheet-head");vh.appendChild(el("strong",null,"' + (es ? 'VISTAS AUTOMÁTICAS DEL MODELO' : 'AUTOMATIC MODEL VIEWS') + '"));vh.appendChild(el("span",null,data.views.length+" ' + (es ? 'vistas derivadas del IFC' : 'IFC-derived views') + '"));vi.appendChild(vh);var dg=[["plans","' + (es ? 'PLANOS' : 'PLANS') + '"],["sections","' + (es ? 'SECCIONES' : 'SECTIONS') + '"],["elevations","' + (es ? 'ELEVACIONES' : 'ELEVATIONS') + '"],["views","' + (es ? 'VISTAS' : 'VIEWS') + '"]];var byId={};data.views.forEach(function(view){byId[view.id]=view;});var groupCount=0;var dataDocs=data.documents||{};function renderVCard(view){var vcard=el("article","card full");var vhead=el("header");vhead.appendChild(el("strong",null,view.id+" \u00b7 "+view.title));vcard.appendChild(vhead);vcard.appendChild(renderDrawing({projection:view.projection,annotations:view.annotations,title:view.title}));return vcard;}dg.forEach(function(g){var ids=Array.isArray(dataDocs[g[0]])?dataDocs[g[0]]:[],bucket=[],i;for(i=0;i<ids.length;i+=1){if(byId[ids[i]])bucket.push(byId[ids[i]]);}if(bucket.length){groupCount+=bucket.length;var gh=el("div","sheet-head");gh.style.marginTop="14px";gh.appendChild(el("strong",null,g[1]));gh.appendChild(el("span",null,bucket.length+" ' + (es ? 'vistas' : 'views') + '"));vi.appendChild(gh);var gc=el("div","cards");bucket.forEach(function(view){gc.appendChild(renderVCard(view));});vi.appendChild(gc);}});if(!groupCount){var fc=el("div","cards");data.forEach(function(view){fc.appendChild(renderVCard(view));});vi.appendChild(fc);}vs.appendChild(vi);app.appendChild(vs);}',
       'data.sheets.forEach(function(sheet){var sec=el("section","sheet");sec.style.aspectRatio=sheet.pageWidth+" / "+sheet.pageHeight;var inner=el("div","sheet-inner");',
       'var head=el("div","sheet-head");head.appendChild(el("strong",null,sheet.number+" \u00b7 "+sheet.title));head.appendChild(el("span",null,sheet.pageLabel));inner.appendChild(head);',
       'var cards=el("div","cards");sheet.cards.forEach(function(card){cards.appendChild(renderCard(card));});inner.appendChild(cards);',

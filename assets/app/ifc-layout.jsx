@@ -288,12 +288,118 @@
 
   function boundsFor(objects, horizontal, vertical) {
     if (!objects.length) return null;
-    const minH = Math.min(...objects.map(item => Number(item.bounds.min[horizontal])));
-    const maxH = Math.max(...objects.map(item => Number(item.bounds.max[horizontal])));
-    const minV = Math.min(...objects.map(item => Number(item.bounds.min[vertical])));
-    const maxV = Math.max(...objects.map(item => Number(item.bounds.max[vertical])));
+    const minH = Math.min(...objects.map(o => Number(o.bounds.min[horizontal])));
+    const maxH = Math.max(...objects.map(o => Number(o.bounds.max[horizontal])));
+    const minV = Math.min(...objects.map(o => Number(o.bounds.min[vertical])));
+    const maxV = Math.max(...objects.map(o => Number(o.bounds.max[vertical])));
     if (![minH, maxH, minV, maxV].every(Number.isFinite)) return null;
     return { minH, maxH, minV, maxV, rangeH: Math.max(0.001, maxH - minH), rangeV: Math.max(0.001, maxV - minV) };
+  }
+
+  /**
+   * Bibliographic-driven annotation engine (Phase 2 + Phase 3 of the
+   * procedural framework): classify every projected IFC object into a
+   * tag family with a stable identifier (doors D101, windows W205, wall
+   * types WT-01, rooms RM 204...), map each to a CAD layer (ISO 13567 /
+   * AIA scheme, e.g. A-ANNO-DIMS, A-DOOR, S-REBAR), derive dimension
+   * chains (overall + subdivision for plans, datum baseline for
+   * sections) and validate Neufert benchmarks (corridor, door and stair
+   * minimums) producing a QC report.
+   */
+  function annotationMeta(value) {
+    const hay = String(value || '').toLowerCase();
+    if (/ifcdoor|\bdoor\b|puerta/i.test(hay)) return { family: 'door', code: 'D', layer: 'A-DOOR' };
+    if (/ifcwindow|window|ventana|glazing|acristalamiento/i.test(hay)) return { family: 'window', code: 'W', layer: 'A-GLAZ' };
+    if (/ifcspace|room|habitaci|local|space/i.test(hay)) return { family: 'room', code: 'RM', layer: 'A-SPCE' };
+    if (/ifcstair|stair|escalera|ramp/i.test(hay)) return { family: 'stair', code: 'ST', layer: 'A-STRS' };
+    if (/ifcwall|wall|\bmuro\b|glass partition/i.test(hay)) return { family: 'wall', code: 'WT', layer: 'A-WALL' };
+    if (/ifccolumn|column|pilota|columna/i.test(hay)) return { family: 'column', code: 'C', layer: 'A-COL' };
+    if (/ifcbeam|beam|viga|joist/i.test(hay)) return { family: 'beam', code: 'B', layer: 'A-BEAM' };
+    if (/ifcslab|slab|losa|floor|plate|deck/i.test(hay)) return { family: 'slab', code: 'FL', layer: 'A-FLOR' };
+    if (/ifcfoot|footing|foundation|zapata|cimentaci/i.test(hay)) return { family: 'footing', code: 'F', layer: 'S-FNDN' };
+    if (/rebar|reinforc|stirrup|estribo|dowel|espiga|mesa|reinforcing/i.test(hay)) return { family: 'rebar', code: 'RB', layer: 'S-REB' };
+    if (/soil|suelo|backfill|relleno|grass|grama|subbase/i.test(hay)) return { family: 'subgrade', code: 'SG', layer: 'A-SUBG' };
+    return { family: 'element', code: 'EL', layer: 'A-GENR' };
+  }
+
+  function annotateProjection(objects, es) {
+    const counters = {};
+    return objects.map(object => {
+      const meta = annotationMeta(`${textValue(object.name)} ${textValue(object.ifcType)} ${textValue(object.objectType)}`);
+      const sequence = (counters[meta.family] = (counters[meta.family] || 0) + 1);
+      const tag = meta.family === 'room' ? `${meta.code} ${sequence}` : `${meta.code}${String(sequence).padStart(3, '0')}`;
+      return { ...meta, display: textValue(object.name || object.ifcType || tag), tag, expressID: textValue(object.expressID) };
+    });
+  }
+
+  function dimensionChains(objects, setup, bounds, es) {
+    if (!bounds) return [];
+    const chains = [];
+    const parts = objects.map(object => [Number(object.bounds.min[setup.horizontal]), Number(object.bounds.max[setup.horizontal])]).filter(pair => pair.every(Number.isFinite));
+    const overall = bounds.minH === bounds.maxH ? 0 : bounds.rangeH;
+    chains.push({ id: 'OVERALL', axis: 'H', layer: 'A-ANNO-DIMS', from: bounds.minH, to: bounds.maxH, value: overall, label: T(es, 'Total', 'Overall') });
+    if (parts.length) {
+      const positions = Array.from(new Set(parts.flat())).filter(value => Number.isFinite(value) && value > bounds.minH + 0.001 && value < bounds.maxH - 0.001).sort((a, b) => a - b).slice(0, 8);
+      let last = bounds.minH;
+      const segments = [];
+      positions.forEach(position => {
+        const run = position - last;
+        if (run > 0.001) segments.push({ from: last, to: position, value: run });
+        last = position;
+      });
+      const closing = bounds.maxH - last;
+      if (closing > 0.001) segments.push({ from: last, to: bounds.maxH, value: closing });
+      chains.push({ id: 'CHAIN', axis: 'H', layer: 'A-ANNO-DIMS', from: bounds.minH, to: bounds.maxH, value: overall, segments, label: T(es, 'Cadena', 'Chain') });
+    }
+    if (setup.vertical === 2) {
+      const levels = Array.from(new Set(objects.map(object => Number(object.bounds.max[setup.vertical])))).filter(Number.isFinite).sort((a, b) => a - b).slice(0, 6);
+      if (levels.length) chains.push({ id: 'BASELINE', axis: 'V', layer: 'A-ANNO-ELEV', levels, label: T(es, 'Niveles', 'Baseline datums') });
+    }
+    return chains;
+  }
+
+  function neufertChecks(objects, setup, bounds, es) {
+    const findings = [];
+    const walls = objects.filter(object => annotationMeta(`${textValue(object.name)} ${textValue(object.ifcType)} ${textValue(object.objectType)}`).family === 'wall');
+    const doors = objects.filter(object => annotationMeta(`${textValue(object.name)} ${textValue(object.ifcType)} ${textValue(object.objectType)}`).family === 'door');
+    const stairs = objects.filter(object => annotationMeta(`${textValue(object.name)} ${textValue(object.ifcType)} ${textValue(object.objectType)}`).family === 'stair');
+    const plan = setup.vertical !== 2;
+    if (plan && walls.length >= 2) {
+      const intervals = walls.map(object => [Number(object.bounds.min[setup.horizontal]), Number(object.bounds.max[setup.horizontal])]).sort((a, b) => a[0] - b[0]);
+      let gap = 0;
+      let found = false;
+      for (let index = 1; index < intervals.length; index += 1) {
+        const candidate = intervals[index][0] - intervals[index - 1][1];
+        if (candidate > 0.005) { found = true; gap = index === 1 ? candidate : Math.min(gap, candidate); }
+      }
+      if (found && gap < 1.2) findings.push({
+        code: 'NEU-COR-D',
+        layer: 'A-ANNO-DIMS',
+        category: T(es, 'Circulación', 'Circulation'),
+        message: T(es, `Corredor/espacio de ${fmtMetric(gap)} menor al mínimo de 1.20 m (Neufert).`, `Corridor/spacing of ${fmtMetric(gap)} below the 1.20 m Neufert minimum.`),
+      });
+    }
+    doors.forEach(door => {
+      const width = Math.abs(Number(door.bounds.max[setup.horizontal]) - Number(door.bounds.min[setup.horizontal]));
+      if (!Number.isFinite(width)) return;
+      findings.push({
+        code: width < 0.8 ? 'NEU-DOOR-FAIL' : 'NEU-DOOR-OK',
+        layer: 'A-DOOR',
+        category: T(es, 'Puerta', 'Door'),
+        message: `${textValue(door.name || door.ifcType)} · ${fmtMetric(width)} ${width < 0.8 ? T(es, '< 0.80 m mínimo (Neufert).', '< 0.80 m Neufert minimum.') : T(es, '≥ 0.80 m (Neufert).', '≥ 0.80 m (Neufert).')}`,
+      });
+    });
+    stairs.forEach(stair => {
+      const width = Math.abs(Number(stair.bounds.max[setup.horizontal]) - Number(stair.bounds.min[setup.horizontal]));
+      if (!Number.isFinite(width)) return;
+      if (width < 0.9) findings.push({
+        code: 'NEU-STAIR',
+        layer: 'A-STRS',
+        category: T(es, 'Escalera', 'Stair'),
+        message: `${textValue(stair.name || stair.ifcType)} · ${fmtMetric(width)} ${T(es, '< 0.90 m de anchura mínima.', '< 0.90 m minimum width.')}`,
+      });
+    });
+    return findings;
   }
 
   function DrawingPreview({ content, model, es }) {
@@ -311,8 +417,19 @@
       const item = objects.find(candidate => pattern.test(`${textValue(candidate.name)} ${textValue(candidate.ifcType)}`));
       return note && item ? { id, item } : null;
     }).filter(Boolean).slice(0, 8);
+    const meta = annotateProjection(objects, es);
+    const chains = dimensionChains(objects, setup, bounds, es);
+    const qc = neufertChecks(objects, setup, bounds, es);
+    const tagOf = index => meta[index] || {};
+    const tagCenter = object => {
+      const anchorX = offsetX + ((((Number(object.bounds.min[setup.horizontal]) + Number(object.bounds.max[setup.horizontal])) / 2) - bounds.minH) * scale);
+      const anchorY = offsetY + ((bounds.maxV - ((Number(object.bounds.min[setup.vertical]) + Number(object.bounds.max[setup.vertical])) / 2)) * scale);
+      return { anchorX, anchorY };
+    };
     const datumVisible = setup.vertical === 2 && bounds.minV <= 0 && bounds.maxV >= 0;
     const datumY = offsetY + (bounds.maxV * scale);
+    const chain = chains.find(item => item.id === 'CHAIN');
+    const segments = (chain && chain.segments) || [];
     return <svg viewBox="0 0 560 270" role="img" aria-label={`${content.title}; ${objects.length} ${T(es, 'elementos IFC', 'IFC elements')}`} style={{ display: 'block', width: '100%', minHeight: 145 }}>
       <title>{content.title}</title>
       <desc>{T(es, 'Proyección vectorial regenerada del IFC activo.', 'Vector projection regenerated from the active IFC.')}</desc>
@@ -323,7 +440,13 @@
         const width = Math.max(0.7, (Number(item.bounds.max[setup.horizontal]) - Number(item.bounds.min[setup.horizontal])) * scale);
         const height = Math.max(0.7, (Number(item.bounds.max[setup.vertical]) - Number(item.bounds.min[setup.vertical])) * scale);
         const steel = /REINFORC/i.test(textValue(item.ifcType)) || /rebar|stirrup|dowel|mesh/i.test(textValue(item.name));
-        return <rect key={`${textValue(item.expressID)}-${index}`} x={x} y={y} width={width} height={height} fill={objectFill(item)} fillOpacity={steel ? 1 : 0.82} stroke={steel ? COLORS.steel : COLORS.ink} strokeWidth={steel ? 0.9 : 0.45}><title>{textValue(item.ifcType)} · {textValue(item.name)} · #{textValue(item.expressID)}</title></rect>;
+        return <g key={`${textValue(item.expressID)}-${index}`}><rect x={x} y={y} width={width} height={height} fill={objectFill(item)} fillOpacity={steel ? 1 : 0.82} stroke={steel ? COLORS.steel : COLORS.ink} strokeWidth={steel ? 0.9 : 0.45}><title>{textValue(item.ifcType)} · {textValue(item.name)} · #{textValue(item.expressID)} · {meta[index] && meta[index].tag}</title></rect></g>;
+      })}
+      {objects.map((item, index) => {
+        const { tag, family } = tagOf(index);
+        if (!tag || family === 'subgrade') return null;
+        const centre = tagCenter(item);
+        return <text key={`tag-${textValue(item.expressID)}`} x={centre.anchorX} y={Math.max(centre.anchorY - 3, 24)} textAnchor="middle" fontSize="5.5" fontWeight="700" fill={COLORS.green}>{tag}</text>;
       })}
       {datumVisible && <g><line x1="18" y1={datumY} x2="542" y2={datumY} stroke={COLORS.green} strokeDasharray="7 3" /><text x="24" y={datumY - 4} fontSize="8" fontWeight="700" fill={COLORS.green}>NSN ±0.00</text></g>}
       {annotations.map((annotation, index) => {
@@ -340,8 +463,14 @@
         <line x1={offsetX + bounds.rangeH * scale} y1={Math.min(offsetY + bounds.rangeV * scale + 10, 236)} x2={offsetX + bounds.rangeH * scale} y2={Math.min(offsetY + bounds.rangeV * scale + 18, 244)} />
       </g>
       <text x={(offsetX + bounds.rangeH * scale) / 2} y={Math.min(offsetY + bounds.rangeV * scale + 9, 234)} textAnchor="middle" fontSize="7" fontWeight="700" fill={COLORS.ink}>{fmtMetric(bounds.rangeH)}</text>
+      {segments.slice(0, 8).map((segment, index) => {
+        const midX = offsetX + ((segment.from + (segment.to - segment.from) / 2) - bounds.minH) * scale;
+        const lineY = Math.min(offsetY + bounds.rangeV * scale + 30, 250);
+        return <g key={`chain-${index}`}><line x1={offsetX + (segment.from - bounds.minH) * scale} y1={lineY} x2={offsetX + (segment.to - bounds.minH) * scale} y2={lineY} stroke={COLORS.amber} strokeWidth="0.4" /><text x={midX} y={lineY - 2} textAnchor="middle" fontSize="5" fill={COLORS.amber} fontWeight="700">{fmtMetric(segment.value)}</text></g>;
+      })}
       <text x="20" y="251" fontSize="8" fill={COLORS.muted}>{setup.axisLabels.join(' / ')} · {objects.length} {T(es, 'elementos proyectados', 'projected elements')} · {fmtMetric(bounds.rangeH)} × {fmtMetric(bounds.rangeV)}</text>
       <text x="540" y="251" textAnchor="end" fontSize="8" fontWeight="700" fill={COLORS.ink}>{T(es, 'DERIVADO DEL MODELO · DIMENSIONAL', 'MODEL-DERIVED · DIMENSIONED')}</text>
+      {qc.length > 0 && <text x="280" y="264" textAnchor="middle" fontSize="7" fontWeight="700" fill={COLORS.steel}>{qc.length} {T(es, 'alerta(s) Neufert', 'Neufert alert(s)')}·{qc[0] && qc[0].message}</text>}
     </svg>;
   }
 
@@ -526,6 +655,26 @@
     doc.line(offsetX, dimY, offsetX + bounds.rangeH * scale, dimY); doc.line(offsetX, dimY - 4, offsetX, dimY + 4); doc.line(offsetX + bounds.rangeH * scale, dimY - 4, offsetX + bounds.rangeH * scale, dimY + 4);
     doc.setFont('helvetica', 'bold'); doc.setFontSize(6.5); doc.setTextColor(24, 48, 66);
     doc.text(fmtMetric(bounds.rangeH), offsetX + bounds.rangeH * scale / 2, dimY - 4, { align: 'center' });
+    const pdfChains = dimensionChains(objects, setup, bounds, es);
+    const pdfChain = pdfChains.find(item => item.id === 'CHAIN');
+    if (pdfChain && pdfChain.segments && pdfChain.segments.length) {
+      const chainY = Math.min(offsetY + bounds.rangeV * scale + 26, y + height - 8);
+      setPdfColor(doc, 'setDrawColor', COLORS.amber); doc.setLineWidth(0.3);
+      pdfChain.segments.forEach((segment, index) => {
+        doc.line(offsetX + (segment.from - bounds.minH) * scale, chainY, offsetX + (segment.to - bounds.minH) * scale, chainY);
+        doc.setFont('helvetica', 'bold'); doc.setFontSize(5); doc.setTextColor(201, 122, 32);
+        doc.text(fmtMetric(segment.value), offsetX + ((segment.from + (segment.to - segment.from) / 2) - bounds.minH) * scale, chainY - 2, { align: 'center' });
+      });
+    }
+    const pdfQc = neufertChecks(objects, setup, bounds, es);
+    if (pdfQc.length) {
+      doc.setFont('helvetica', 'bold'); doc.setFontSize(5.5); doc.setTextColor(152, 65, 81);
+      doc.text(`${pdfQc.length} ${pdfText(T(es, 'alerta(s) Neufert', 'Neufert alert(s)'))}`, offsetX, dimY - 8);
+doc.setFontSize(5); doc.setTextColor(100, 116, 139);
+      pdfQc.slice(0, 3).forEach((finding, index) => {
+        doc.text(truncatePdf(doc, finding.message, width - pad * 2), offsetX, dimY - 8 + (index + 1) * 6);
+      });
+    }
     doc.setFont('helvetica', 'bold'); doc.setFontSize(7); doc.setTextColor(100, 116, 139);
     doc.text(`${setup.axisLabels.join(' / ')} · ${objects.length} ${pdfText(T(es, 'elementos', 'elements'))} · ${fmtMetric(bounds.rangeH)} × ${fmtMetric(bounds.rangeV)}`, x + pad, y + height - 5);
   }
@@ -702,7 +851,8 @@
    * Pre-render a drawing content item into plain projection data (objects,
    * dimension bounds, keynote annotations) so it can travel standalone.
    */
-  function drawingRecord(content, model, notes) {
+  function drawingRecord(content, model, notes, lang) {
+    const es = lang === 'es';
     const setup = projectionSetup(content, model);
     const bounds = boundsFor(setup.objects, setup.horizontal, setup.vertical);
     const objects = setup.objects.map(object => ({
@@ -714,17 +864,26 @@
         ? { min: object.bounds.min.map(Number), max: object.bounds.max.map(Number) }
         : null,
     })).filter(object => object.bounds);
+    const annotated = annotateProjection(objects, es);
+    const objectsWithTags = objects.map((object, index) => {
+      const annotation = annotated[index] || annotationMeta(`${object.name} ${object.ifcType} ${object.objectType}`);
+      return { ...object, family: annotation.family, layer: annotation.layer, tag: annotation.tag, display: annotation.display };
+    });
     const annotations = KEYNOTE_PATTERNS.map(([id, pattern]) => {
       const note = notes.find(row => textValue(row.id).toUpperCase() === id);
-      const item = objects.find(object => pattern.test(`${object.name} ${object.ifcType}`));
+      const item = objectsWithTags.find(object => pattern.test(`${object.name} ${object.ifcType}`));
       return note && item ? { id, bounds: item.bounds } : null;
     }).filter(Boolean).slice(0, 8);
+    const chains = dimensionChains(objectsWithTags, setup, bounds, es);
+    const qc = neufertChecks(objectsWithTags, setup, bounds, es);
     return {
       setup,
-      objects,
+      objects: objectsWithTags,
       annotations,
+      chains,
+      qc,
       projection: bounds ? {
-        objects,
+        objects: objectsWithTags,
         horizontal: setup.horizontal,
         vertical: setup.vertical,
         axisLabels: setup.axisLabels,
@@ -763,13 +922,14 @@
     const libraryDrawings = createLibrary(model, lang).filter(item => item.kind === 'drawing');
     const autoViews = libraryDrawings
       .map(content => {
-        const record = drawingRecord(content, model, notes);
+        const record = drawingRecord(content, model, notes, es);
         if (!record.projection) return null;
+        const tags = record.objects.map(object => ({ id: object.tag, family: object.family, layer: object.layer, expressID: object.expressID, bounds: object.bounds }));
         return {
           id: textValue(content.sourceId),
           type: viewTypeOf({ id: content.sourceId, title: content.title, subtitle: content.subtitle }, es),
           title: textValue(content.title), subtitle: textValue(content.subtitle),
-          projection: record.projection, annotations: record.annotations,
+          projection: record.projection, annotations: record.annotations, chains: record.chains, qc: record.qc, tags,
         };
       })
       .filter(Boolean);
@@ -782,9 +942,9 @@
       const existing = new Set(autoViews.map(view => String(view.id).toLowerCase()));
       synthDefs.forEach(definition => {
         const content = { id: definition.id, sourceId: definition.sourceId, title: definition.title, subtitle: definition.subtitle };
-        const record = drawingRecord(content, model, notes);
+        const record = drawingRecord(content, model, notes, es);
         if (!record.projection) return;
-        autoViews.push({ id: definition.id, type: viewTypeOf(definition, es), title: definition.title, subtitle: definition.subtitle, projection: record.projection, annotations: record.annotations });
+        autoViews.push({ id: definition.id, type: viewTypeOf(definition, es), title: definition.title, subtitle: definition.subtitle, projection: record.projection, annotations: record.annotations, chains: record.chains, qc: record.qc, tags: record.objects.map(object => ({ id: object.tag, family: object.family, layer: object.layer, expressID: object.expressID, bounds: object.bounds })) });
         existing.add(definition.id.toLowerCase());
       });
     }
@@ -800,8 +960,8 @@
         if (!content) return null;
         const width = item.width === 'half' ? 'half' : 'full';
         if (content.kind === 'drawing') {
-          const record = drawingRecord(content, model, notes);
-          return { width, kind: 'drawing', sourceId: textValue(content.sourceId), title: textValue(content.title), projection: record.projection, annotations: record.annotations };
+          const record = drawingRecord(content, model, notes, es);
+          return { width, kind: 'drawing', sourceId: textValue(content.sourceId), title: textValue(content.title), projection: record.projection, annotations: record.annotations, chains: record.chains, qc: record.qc, tags: record.objects.map(object => ({ id: object.tag, family: object.family, layer: object.layer, expressID: object.expressID, bounds: object.bounds })) };
         }
         const table = tableDefinition(model, content.id, es);
         return { width, kind: 'table', sourceId: textValue(content.sourceId), title: textValue(content.title), columns: table.columns, weights: table.weights, rows: table.rows };
@@ -964,6 +1124,9 @@
       's.appendChild(svg("line",{x1:dimStart,y1:dimY-4,x2:dimStart,y2:dimY+4,stroke:C.ink,"stroke-width":0.5}));',
       's.appendChild(svg("line",{x1:dimEnd,y1:dimY-4,x2:dimEnd,y2:dimY+4,stroke:C.ink,"stroke-width":0.5}));',
       's.appendChild(text("text",(dimStart+dimEnd)/2,dimY-4,fmt(p.rangeH),7,700,C.ink,"middle"));',
+      'var chainObj=null,segments=[];if(card.chains){chainObj=card.chains.filter(function(c){return c.id==="CHAIN";})[0];segments=(chainObj&&chainObj.segments)||[];}segments.slice(0,8).forEach(function(segment,i){var midX=ox+((segment.from+(segment.to-segment.from)/2)-p.minH)*scale;var midY=Math.min(oy+p.rangeV*scale+30,250);s.appendChild(svg("line",{x1:ox+(segment.from-p.minH)*scale,y1:midY,x2:ox+(segment.to-p.minH)*scale,y2:midY,stroke:C.amber,"stroke-width":0.4}));s.appendChild(text("text",midX,midY-2,fmt(segment.value),5,700,C.amber,"middle"));});',
+      '(card.tags||[]).forEach(function(tag){if(!tag||!/WALL|DOOR|WINDOW|COL|BEAM|RM|ST/.test(tag.family||""))return;var found=null,i;for(i=0;i<p.objects.length;i+=1){if(String(p.objects[i].expressID)===String(tag.expressID)){found=p.objects[i];break;}}if(!found)return;var ax=ox+(((Number(found.bounds.min[p.horizontal])+Number(found.bounds.max[p.horizontal]))/2)-p.minH)*scale;var ay=oy+(p.maxV-((Number(found.bounds.min[p.vertical])+Number(found.bounds.max[p.vertical]))/2))*scale;s.appendChild(text("text",ax,Math.max(ay-3,24),tag.id,5.5,700,C.green,"middle"));});',
+      'if(card.qc&&card.qc.length){var qy=Math.min(oy+p.rangeV*scale+38,258);s.appendChild(text("text",280,264,"'+ (es ? 'ALERTAS NEUFERT \u00b7 ISO 19650' : 'NEUFERT \u00b7 ISO 19650 QC ALERTS') +' "+card.qc.length,5.5,700,C.steel,"middle"));card.qc.slice(0,3).forEach(function(f,i){s.appendChild(text("text",30,qy+(i+1)*4,f.category+" \u00b7 "+f.message,5,null,C.steel));});}',
       's.appendChild(text("text",20,251,p.axisLabels.join(" / ")+" \u00b7 "+objects.length+" ' + (es ? 'elementos' : 'elements') + ' \u00b7 "+fmt(p.rangeH)+" \u00d7 "+fmt(p.rangeV),8,null,C.muted));',
       's.appendChild(text("text",540,251,"' + (es ? 'DERIVADO DEL MODELO \u00b7 DIMENSIONAL' : 'MODEL-DERIVED \u00b7 DIMENSIONED') + '",8,700,C.ink,"end"));',
       'body.appendChild(s);return body;}',
@@ -975,7 +1138,7 @@
       'if(!card.rows.length){body.appendChild(el("div","empty","' + (es ? 'Sin datos en el modelo activo.' : 'No data in the active model.') + '"));}',
       'return body;}',
       'function renderCard(card){var wrapper=el("article","card "+(card.width==="half"?"half":"full"));var head=el("header");head.appendChild(el("strong",null,(card.sourceId?card.sourceId+" \u00b7 ":"")+card.title));wrapper.appendChild(head);wrapper.appendChild(card.kind==="drawing"?renderDrawing(card):renderTable(card));return wrapper;}',
-      'if(data.views&&data.views.length){var vs=el("section","sheet");vs.style.maxWidth="1180px";var vi=el("div","sheet-inner");vi.style.padding="14px 16px 20px";var vh=el("div","sheet-head");vh.appendChild(el("strong",null,"' + (es ? 'VISTAS AUTOMÁTICAS DEL MODELO' : 'AUTOMATIC MODEL VIEWS') + '"));vh.appendChild(el("span",null,data.views.length+" ' + (es ? 'vistas derivadas del IFC' : 'IFC-derived views') + '"));vi.appendChild(vh);var dg=[["plans","' + (es ? 'PLANOS' : 'PLANS') + '"],["sections","' + (es ? 'SECCIONES' : 'SECTIONS') + '"],["elevations","' + (es ? 'ELEVACIONES' : 'ELEVATIONS') + '"],["views","' + (es ? 'VISTAS' : 'VIEWS') + '"]];var byId={};data.views.forEach(function(view){byId[view.id]=view;});var groupCount=0;var dataDocs=data.documents||{};function renderVCard(view){var vcard=el("article","card full");var vhead=el("header");vhead.appendChild(el("strong",null,view.id+" \u00b7 "+view.title));vcard.appendChild(vhead);vcard.appendChild(renderDrawing({projection:view.projection,annotations:view.annotations,title:view.title}));return vcard;}dg.forEach(function(g){var ids=Array.isArray(dataDocs[g[0]])?dataDocs[g[0]]:[],bucket=[],i;for(i=0;i<ids.length;i+=1){if(byId[ids[i]])bucket.push(byId[ids[i]]);}if(bucket.length){groupCount+=bucket.length;var gh=el("div","sheet-head");gh.style.marginTop="14px";gh.appendChild(el("strong",null,g[1]));gh.appendChild(el("span",null,bucket.length+" ' + (es ? 'vistas' : 'views') + '"));vi.appendChild(gh);var gc=el("div","cards");bucket.forEach(function(view){gc.appendChild(renderVCard(view));});vi.appendChild(gc);}});if(!groupCount){var fc=el("div","cards");data.forEach(function(view){fc.appendChild(renderVCard(view));});vi.appendChild(fc);}vs.appendChild(vi);app.appendChild(vs);}',
+      'if(data.views&&data.views.length){var vs=el("section","sheet");vs.style.maxWidth="1180px";var vi=el("div","sheet-inner");vi.style.padding="14px 16px 20px";var vh=el("div","sheet-head");vh.appendChild(el("strong",null,"' + (es ? 'VISTAS AUTOMÁTICAS DEL MODELO' : 'AUTOMATIC MODEL VIEWS') + '"));vh.appendChild(el("span",null,data.views.length+" ' + (es ? 'vistas derivadas del IFC' : 'IFC-derived views') + '"));vi.appendChild(vh);var dg=[["plans","' + (es ? 'PLANOS' : 'PLANS') + '"],["sections","' + (es ? 'SECCIONES' : 'SECTIONS') + '"],["elevations","' + (es ? 'ELEVACIONES' : 'ELEVATIONS') + '"],["views","' + (es ? 'VISTAS' : 'VIEWS') + '"]];var byId={};data.views.forEach(function(view){byId[view.id]=view;});var groupCount=0;var dataDocs=data.documents||{};function renderVCard(view){var vcard=el("article","card full");var vhead=el("header");vhead.appendChild(el("strong",null,view.id+" \u00b7 "+view.title));vcard.appendChild(vhead);vcard.appendChild(renderDrawing({projection:view.projection,annotations:view.annotations,chains:view.chains,tags:view.tags,qc:view.qc,title:view.title}));return vcard;}dg.forEach(function(g){var ids=Array.isArray(dataDocs[g[0]])?dataDocs[g[0]]:[],bucket=[],i;for(i=0;i<ids.length;i+=1){if(byId[ids[i]])bucket.push(byId[ids[i]]);}if(bucket.length){groupCount+=bucket.length;var gh=el("div","sheet-head");gh.style.marginTop="14px";gh.appendChild(el("strong",null,g[1]));gh.appendChild(el("span",null,bucket.length+" ' + (es ? 'vistas' : 'views') + '"));vi.appendChild(gh);var gc=el("div","cards");bucket.forEach(function(view){gc.appendChild(renderVCard(view));});vi.appendChild(gc);}});if(!groupCount){var fc=el("div","cards");data.forEach(function(view){fc.appendChild(renderVCard(view));});vi.appendChild(fc);}vs.appendChild(vi);app.appendChild(vs);}',
       'data.sheets.forEach(function(sheet){var sec=el("section","sheet");sec.style.aspectRatio=sheet.pageWidth+" / "+sheet.pageHeight;var inner=el("div","sheet-inner");',
       'var head=el("div","sheet-head");head.appendChild(el("strong",null,sheet.number+" \u00b7 "+sheet.title));head.appendChild(el("span",null,sheet.pageLabel));inner.appendChild(head);',
       'var cards=el("div","cards");sheet.cards.forEach(function(card){cards.appendChild(renderCard(card));});inner.appendChild(cards);',

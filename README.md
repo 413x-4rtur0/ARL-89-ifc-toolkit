@@ -107,7 +107,8 @@ php -l inc/ifc-labor.php
 2. Copy `assets/app/*.jsx`, `assets/ifc-bridge.js` into `wp-content/themes/arl89-portal/`.
 3. Copy `inc/ifc-visor.php`, `inc/ifc-labor.php` into `.../arl89-portal/inc/`.
 4. Copy `config/*.json` into `.../arl89-portal/config/`.
-5. `php -l`, then re-run the REST/UI smoke tests with a staff bearer token.
+5. Copy `scripts/ifc_extract.py` into `.../arl89-portal/scripts/`.
+6. `php -l`, then re-run the REST/UI smoke tests with a staff bearer token.
 
 No auto-sync is configured; container/file sync is explicit (`docker cp` or git
 clone in the container).
@@ -116,13 +117,11 @@ clone in the container).
 
 ## Roadmap
 
-- **Phase A** (done) — labor DB + REST backend.
-- **Phase B** (done) — reactive WBS/schedule + supervision cost.
+- **Phase A** (done) — labor DB + REST backend (`inc/ifc-labor.php`, `config/capac-labor.json`).
+- **Phase B** (done) — reactive WBS/schedule + supervision cost (`ifc-documentation.jsx`).
+- **Phase C** (implemented) — real IFC parse via `ifcopenshell 0.8.5` (`scripts/ifc_extract.py`), invoked by `POST /ifc-projects/{id}/reprocess` to extract spatial bounds, element counts, and properties.
 - **Drafting/annotations** (in progress) — real viewport scale, string dimensions,
   notes/leaders, scale bar (SketchUp Layout / Revit-style), in `ifc-layout.jsx`.
-- **Phase C** (pending) — real IFC parse via `ifcopenshell` (`reprocess` is, for
-  now, a stub that returns byte-identical true). Requires a venv with `ifcopenshell`
-  on the host.
 
 ---
 

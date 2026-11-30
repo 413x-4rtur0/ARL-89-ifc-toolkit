@@ -93,6 +93,7 @@ function arl89_ifc_model_to_array( WP_Post $post ) {
 		'sources'     => is_array( $sources ) ? $sources : array(),
 		'documentation' => is_array( $documentation ) ? $documentation : array(),
 		'modelManifest' => is_array( $model_manifest ) ? $model_manifest : array(),
+		'seed'        => (bool) get_post_meta( $post->ID, '_arl89_ifc_seed_key', true ),
 		'time'        => get_post_time( 'c', true, $post ),
 	);
 }
@@ -616,6 +617,25 @@ function arl89_ifc_rest_upload( WP_REST_Request $request ) {
 		wp_delete_file( $moved['file'] );
 		return new WP_Error( 'arl89_ifc_save_failed', 'Could not save the IFC record.', array( 'status' => 500 ) );
 	}
+
+	// Procedural extraction pipeline execution on upload
+	$extractor = __DIR__ . '/../scripts/ifc_extract.py';
+	if ( is_readable( $extractor ) && function_exists( 'exec' ) ) {
+		$cmd = 'python3 ' . escapeshellarg( $extractor ) . ' ' . escapeshellarg( $moved['file'] ) . ' 2>/dev/null';
+		$output = array();
+		$exit_code = 0;
+		exec( $cmd, $output, $exit_code );
+		if ( 0 === $exit_code && ! empty( $output ) ) {
+			$extracted = json_decode( implode( "\n", $output ), true );
+			if ( is_array( $extracted ) && ! empty( $extracted['counts'] ) ) {
+				update_post_meta( $post_id, '_arl89_ifc_model_manifest', arl89_ifc_json_meta( $extracted ) );
+				if ( ! empty( $extracted['elements'] ) ) {
+					update_post_meta( $post_id, '_arl89_ifc_elements', arl89_ifc_json_meta( $extracted['elements'] ) );
+				}
+			}
+		}
+	}
+
 	return new WP_REST_Response( array( 'ok' => true, 'item' => arl89_ifc_model_to_array( get_post( $post_id ) ) ), 201 );
 }
 
@@ -697,6 +717,26 @@ function arl89_ifc_rest_reprocess( WP_REST_Request $request ) {
 		$result['manifestVersion'] = is_array( $manifest ) ? ( $manifest['version'] ?? null ) : null;
 		$result['byteIdentical']   = is_array( $manifest ) && isset( $manifest['ifcSha256'] ) && $result['sha256'] === $manifest['ifcSha256'];
 		$result['parsed']          = true;
+		$result['notice']          = 'Seed template validated against canonical manifest.';
+	} else {
+		$extractor = __DIR__ . '/../scripts/ifc_extract.py';
+		if ( is_readable( $extractor ) && function_exists( 'exec' ) ) {
+			$cmd = 'python3 ' . escapeshellarg( $extractor ) . ' ' . escapeshellarg( $path ) . ' 2>/dev/null';
+			$output = array();
+			$exit_code = 0;
+			exec( $cmd, $output, $exit_code );
+			if ( 0 === $exit_code && ! empty( $output ) ) {
+				$extracted = json_decode( implode( "\n", $output ), true );
+				if ( is_array( $extracted ) && ! empty( $extracted['counts'] ) ) {
+					update_post_meta( $post->ID, '_arl89_ifc_model_manifest', arl89_ifc_json_meta( $extracted ) );
+					if ( ! empty( $extracted['elements'] ) ) {
+						update_post_meta( $post->ID, '_arl89_ifc_elements', arl89_ifc_json_meta( $extracted['elements'] ) );
+					}
+					$result['parsed'] = true;
+					$result['notice'] = 'Model manifest successfully extracted via IfcOpenShell pipeline.';
+				}
+			}
+		}
 	}
 	update_post_meta( $post->ID, '_arl89_ifc_size', $result['manualSize'] );
 	update_post_meta( $post->ID, '_arl89_ifc_last_reprocessed', time() );

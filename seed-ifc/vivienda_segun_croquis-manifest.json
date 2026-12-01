@@ -1,0 +1,1354 @@
+{
+  "schemaVersion": 3,
+  "source": "IfcOpenShell 0.8.5 procedural extraction",
+  "ifcSchema": "IFC4",
+  "ifcSha256": "5f5c31cd2c719e0c64416ba8938566db54dff263f96ee8b70b3f90c859501ddd",
+  "fileSize": 26853,
+  "project": {
+    "name": "Vivienda segun croquis",
+    "totalProducts": 39,
+    "inventoriedElements": 36
+  },
+  "dimensions": {
+    "footprint": [
+      11.95,
+      21.45
+    ],
+    "height": 2.8,
+    "modelBounds": {
+      "min": [
+        -0.075,
+        -0.075,
+        0.0
+      ],
+      "max": [
+        11.875,
+        21.375,
+        2.8
+      ],
+      "size": [
+        11.95,
+        21.45,
+        2.8
+      ]
+    }
+  },
+  "counts": {
+    "IfcSlab": 1,
+    "IfcWall": 19,
+    "IfcBuilding": 1,
+    "IfcBuildingStorey": 1,
+    "IfcSite": 1,
+    "IfcSpace": 16
+  },
+  "elements": [
+    {
+      "type": "IfcSlab",
+      "name": "Losa de planta baja",
+      "count": 1,
+      "specification": "IfcSlab"
+    },
+    {
+      "type": "IfcSpace",
+      "name": "Bao de visitas",
+      "count": 1,
+      "specification": "IfcSpace"
+    },
+    {
+      "type": "IfcSpace",
+      "name": "Bao principal",
+      "count": 1,
+      "specification": "IfcSpace"
+    },
+    {
+      "type": "IfcSpace",
+      "name": "Bao recmara 2",
+      "count": 1,
+      "specification": "IfcSpace"
+    },
+    {
+      "type": "IfcSpace",
+      "name": "Clset principal",
+      "count": 1,
+      "specification": "IfcSpace"
+    },
+    {
+      "type": "IfcSpace",
+      "name": "Cocina",
+      "count": 1,
+      "specification": "IfcSpace"
+    },
+    {
+      "type": "IfcSpace",
+      "name": "Comedor",
+      "count": 1,
+      "specification": "IfcSpace"
+    },
+    {
+      "type": "IfcSpace",
+      "name": "Depsito",
+      "count": 1,
+      "specification": "IfcSpace"
+    },
+    {
+      "type": "IfcSpace",
+      "name": "Distribuidor",
+      "count": 1,
+      "specification": "IfcSpace"
+    },
+    {
+      "type": "IfcSpace",
+      "name": "Estacionamiento",
+      "count": 1,
+      "specification": "IfcSpace"
+    },
+    {
+      "type": "IfcSpace",
+      "name": "Lavandera",
+      "count": 1,
+      "specification": "IfcSpace"
+    },
+    {
+      "type": "IfcSpace",
+      "name": "Portal",
+      "count": 1,
+      "specification": "IfcSpace"
+    },
+    {
+      "type": "IfcSpace",
+      "name": "Recmara 2",
+      "count": 1,
+      "specification": "IfcSpace"
+    },
+    {
+      "type": "IfcSpace",
+      "name": "Recmara principal",
+      "count": 1,
+      "specification": "IfcSpace"
+    },
+    {
+      "type": "IfcSpace",
+      "name": "Sala",
+      "count": 1,
+      "specification": "IfcSpace"
+    },
+    {
+      "type": "IfcSpace",
+      "name": "Terraza / paso",
+      "count": 1,
+      "specification": "IfcSpace"
+    },
+    {
+      "type": "IfcSpace",
+      "name": "Vestbulo",
+      "count": 1,
+      "specification": "IfcSpace"
+    },
+    {
+      "type": "IfcWall",
+      "name": "Muro 01",
+      "count": 1,
+      "specification": "IfcWall"
+    },
+    {
+      "type": "IfcWall",
+      "name": "Muro 02",
+      "count": 1,
+      "specification": "IfcWall"
+    },
+    {
+      "type": "IfcWall",
+      "name": "Muro 03",
+      "count": 1,
+      "specification": "IfcWall"
+    },
+    {
+      "type": "IfcWall",
+      "name": "Muro 04",
+      "count": 1,
+      "specification": "IfcWall"
+    },
+    {
+      "type": "IfcWall",
+      "name": "Muro 05",
+      "count": 1,
+      "specification": "IfcWall"
+    },
+    {
+      "type": "IfcWall",
+      "name": "Muro 06",
+      "count": 1,
+      "specification": "IfcWall"
+    },
+    {
+      "type": "IfcWall",
+      "name": "Muro 07",
+      "count": 1,
+      "specification": "IfcWall"
+    },
+    {
+      "type": "IfcWall",
+      "name": "Muro 08",
+      "count": 1,
+      "specification": "IfcWall"
+    },
+    {
+      "type": "IfcWall",
+      "name": "Muro 09",
+      "count": 1,
+      "specification": "IfcWall"
+    },
+    {
+      "type": "IfcWall",
+      "name": "Muro 10",
+      "count": 1,
+      "specification": "IfcWall"
+    },
+    {
+      "type": "IfcWall",
+      "name": "Muro 11",
+      "count": 1,
+      "specification": "IfcWall"
+    },
+    {
+      "type": "IfcWall",
+      "name": "Muro 12",
+      "count": 1,
+      "specification": "IfcWall"
+    },
+    {
+      "type": "IfcWall",
+      "name": "Muro 13",
+      "count": 1,
+      "specification": "IfcWall"
+    },
+    {
+      "type": "IfcWall",
+      "name": "Muro 14",
+      "count": 1,
+      "specification": "IfcWall"
+    },
+    {
+      "type": "IfcWall",
+      "name": "Muro 15",
+      "count": 1,
+      "specification": "IfcWall"
+    },
+    {
+      "type": "IfcWall",
+      "name": "Muro 16",
+      "count": 1,
+      "specification": "IfcWall"
+    },
+    {
+      "type": "IfcWall",
+      "name": "Muro 17",
+      "count": 1,
+      "specification": "IfcWall"
+    },
+    {
+      "type": "IfcWall",
+      "name": "Muro 18",
+      "count": 1,
+      "specification": "IfcWall"
+    },
+    {
+      "type": "IfcWall",
+      "name": "Muro 19",
+      "count": 1,
+      "specification": "IfcWall"
+    }
+  ],
+  "geometry": {
+    "modelObjects": [
+      {
+        "expressID": 39,
+        "globalId": "2QYtnjNayo404ZHMU9gyvJ",
+        "name": "Losa de planta baja",
+        "ifcType": "IfcSlab",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "",
+        "description": "",
+        "psets": {},
+        "bounds": {
+          "min": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max": [
+            11.8,
+            21.3,
+            0.1
+          ],
+          "size": [
+            11.8,
+            21.3,
+            0.1
+          ]
+        }
+      },
+      {
+        "expressID": 52,
+        "globalId": "2QYtnjNayo404ZHMU9gywt",
+        "name": "Muro 01",
+        "ifcType": "IfcWall",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "",
+        "description": "",
+        "psets": {},
+        "bounds": {
+          "min": [
+            4.4,
+            -0.075,
+            0.0
+          ],
+          "max": [
+            11.8,
+            0.075,
+            2.8
+          ],
+          "size": [
+            7.4,
+            0.15,
+            2.8
+          ]
+        }
+      },
+      {
+        "expressID": 65,
+        "globalId": "2QYtnjNayo404ZHMU9gywu",
+        "name": "Muro 02",
+        "ifcType": "IfcWall",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "",
+        "description": "",
+        "psets": {},
+        "bounds": {
+          "min": [
+            11.725,
+            0.0,
+            0.0
+          ],
+          "max": [
+            11.875,
+            21.3,
+            2.8
+          ],
+          "size": [
+            0.15,
+            21.3,
+            2.8
+          ]
+        }
+      },
+      {
+        "expressID": 78,
+        "globalId": "2QYtnjNayo404ZHMU9gywv",
+        "name": "Muro 03",
+        "ifcType": "IfcWall",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "",
+        "description": "",
+        "psets": {},
+        "bounds": {
+          "min": [
+            0.0,
+            21.225,
+            0.0
+          ],
+          "max": [
+            11.8,
+            21.375,
+            2.8
+          ],
+          "size": [
+            11.8,
+            0.15,
+            2.8
+          ]
+        }
+      },
+      {
+        "expressID": 91,
+        "globalId": "2QYtnjNayo404ZHMU9gyww",
+        "name": "Muro 04",
+        "ifcType": "IfcWall",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "",
+        "description": "",
+        "psets": {},
+        "bounds": {
+          "min": [
+            -0.075,
+            15.8,
+            0.0
+          ],
+          "max": [
+            0.075,
+            21.3,
+            2.8
+          ],
+          "size": [
+            0.15,
+            5.5,
+            2.8
+          ]
+        }
+      },
+      {
+        "expressID": 104,
+        "globalId": "2QYtnjNayo404ZHMU9gywx",
+        "name": "Muro 05",
+        "ifcType": "IfcWall",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "",
+        "description": "",
+        "psets": {},
+        "bounds": {
+          "min": [
+            0.0,
+            15.725,
+            0.0
+          ],
+          "max": [
+            4.4,
+            15.875,
+            2.8
+          ],
+          "size": [
+            4.4,
+            0.15,
+            2.8
+          ]
+        }
+      },
+      {
+        "expressID": 117,
+        "globalId": "2QYtnjNayo404ZHMU9gywy",
+        "name": "Muro 06",
+        "ifcType": "IfcWall",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "",
+        "description": "",
+        "psets": {},
+        "bounds": {
+          "min": [
+            4.325,
+            0.0,
+            0.0
+          ],
+          "max": [
+            4.475,
+            15.8,
+            2.8
+          ],
+          "size": [
+            0.15,
+            15.8,
+            2.8
+          ]
+        }
+      },
+      {
+        "expressID": 130,
+        "globalId": "2QYtnjNayo404ZHMU9gywz",
+        "name": "Muro 07",
+        "ifcType": "IfcWall",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "",
+        "description": "",
+        "psets": {},
+        "bounds": {
+          "min": [
+            4.4,
+            5.4,
+            0.0
+          ],
+          "max": [
+            9.72,
+            5.5,
+            2.8
+          ],
+          "size": [
+            5.32,
+            0.1,
+            2.8
+          ]
+        }
+      },
+      {
+        "expressID": 143,
+        "globalId": "2QYtnjNayo404ZHMU9gyw_",
+        "name": "Muro 08",
+        "ifcType": "IfcWall",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "",
+        "description": "",
+        "psets": {},
+        "bounds": {
+          "min": [
+            5.6,
+            8.87,
+            0.0
+          ],
+          "max": [
+            9.72,
+            8.97,
+            2.8
+          ],
+          "size": [
+            4.12,
+            0.1,
+            2.8
+          ]
+        }
+      },
+      {
+        "expressID": 156,
+        "globalId": "2QYtnjNayo404ZHMU9gyw$",
+        "name": "Muro 09",
+        "ifcType": "IfcWall",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "",
+        "description": "",
+        "psets": {},
+        "bounds": {
+          "min": [
+            4.4,
+            12.07,
+            0.0
+          ],
+          "max": [
+            9.72,
+            12.17,
+            2.8
+          ],
+          "size": [
+            5.32,
+            0.1,
+            2.8
+          ]
+        }
+      },
+      {
+        "expressID": 169,
+        "globalId": "2QYtnjNayo404ZHMU9gyx0",
+        "name": "Muro 10",
+        "ifcType": "IfcWall",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "",
+        "description": "",
+        "psets": {},
+        "bounds": {
+          "min": [
+            4.4,
+            15.82,
+            0.0
+          ],
+          "max": [
+            11.8,
+            15.92,
+            2.8
+          ],
+          "size": [
+            7.4,
+            0.1,
+            2.8
+          ]
+        }
+      },
+      {
+        "expressID": 182,
+        "globalId": "2QYtnjNayo404ZHMU9gyx1",
+        "name": "Muro 11",
+        "ifcType": "IfcWall",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "",
+        "description": "",
+        "psets": {},
+        "bounds": {
+          "min": [
+            4.4,
+            18.07,
+            0.0
+          ],
+          "max": [
+            11.8,
+            18.17,
+            2.8
+          ],
+          "size": [
+            7.4,
+            0.1,
+            2.8
+          ]
+        }
+      },
+      {
+        "expressID": 195,
+        "globalId": "2QYtnjNayo404ZHMU9gyx2",
+        "name": "Muro 12",
+        "ifcType": "IfcWall",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "",
+        "description": "",
+        "psets": {},
+        "bounds": {
+          "min": [
+            5.57,
+            8.92,
+            0.0
+          ],
+          "max": [
+            5.67,
+            15.87,
+            2.8
+          ],
+          "size": [
+            0.1,
+            6.95,
+            2.8
+          ]
+        }
+      },
+      {
+        "expressID": 208,
+        "globalId": "2QYtnjNayo404ZHMU9gyx3",
+        "name": "Muro 13",
+        "ifcType": "IfcWall",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "",
+        "description": "",
+        "psets": {},
+        "bounds": {
+          "min": [
+            9.67,
+            0.0,
+            0.0
+          ],
+          "max": [
+            9.77,
+            21.3,
+            2.8
+          ],
+          "size": [
+            0.1,
+            21.3,
+            2.8
+          ]
+        }
+      },
+      {
+        "expressID": 221,
+        "globalId": "2QYtnjNayo404ZHMU9gyx4",
+        "name": "Muro 14",
+        "ifcType": "IfcWall",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "",
+        "description": "",
+        "psets": {},
+        "bounds": {
+          "min": [
+            9.72,
+            1.82,
+            0.0
+          ],
+          "max": [
+            11.8,
+            1.92,
+            2.8
+          ],
+          "size": [
+            2.08,
+            0.1,
+            2.8
+          ]
+        }
+      },
+      {
+        "expressID": 234,
+        "globalId": "2QYtnjNayo404ZHMU9gyx5",
+        "name": "Muro 15",
+        "ifcType": "IfcWall",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "",
+        "description": "",
+        "psets": {},
+        "bounds": {
+          "min": [
+            9.72,
+            3.67,
+            0.0
+          ],
+          "max": [
+            11.8,
+            3.77,
+            2.8
+          ],
+          "size": [
+            2.08,
+            0.1,
+            2.8
+          ]
+        }
+      },
+      {
+        "expressID": 247,
+        "globalId": "2QYtnjNayo404ZHMU9gyx6",
+        "name": "Muro 16",
+        "ifcType": "IfcWall",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "",
+        "description": "",
+        "psets": {},
+        "bounds": {
+          "min": [
+            4.3,
+            15.8,
+            0.0
+          ],
+          "max": [
+            4.4,
+            21.3,
+            2.8
+          ],
+          "size": [
+            0.1,
+            5.5,
+            2.8
+          ]
+        }
+      },
+      {
+        "expressID": 260,
+        "globalId": "2QYtnjNayo404ZHMU9gyx7",
+        "name": "Muro 17",
+        "ifcType": "IfcWall",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "",
+        "description": "",
+        "psets": {},
+        "bounds": {
+          "min": [
+            1.45,
+            19.62,
+            0.0
+          ],
+          "max": [
+            1.55,
+            21.3,
+            2.8
+          ],
+          "size": [
+            0.1,
+            1.68,
+            2.8
+          ]
+        }
+      },
+      {
+        "expressID": 273,
+        "globalId": "2QYtnjNayo404ZHMU9gyx8",
+        "name": "Muro 18",
+        "ifcType": "IfcWall",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "",
+        "description": "",
+        "psets": {},
+        "bounds": {
+          "min": [
+            0.0,
+            19.57,
+            0.0
+          ],
+          "max": [
+            4.35,
+            19.67,
+            2.8
+          ],
+          "size": [
+            4.35,
+            0.1,
+            2.8
+          ]
+        }
+      },
+      {
+        "expressID": 286,
+        "globalId": "2QYtnjNayo404ZHMU9gyx9",
+        "name": "Muro 19",
+        "ifcType": "IfcWall",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "",
+        "description": "",
+        "psets": {},
+        "bounds": {
+          "min": [
+            8.25,
+            18.12,
+            0.0
+          ],
+          "max": [
+            8.35,
+            21.3,
+            2.8
+          ],
+          "size": [
+            0.1,
+            3.18,
+            2.8
+          ]
+        }
+      },
+      {
+        "expressID": 299,
+        "globalId": "2QYtnjNayo404ZHMU9gyz$",
+        "name": "Recmara principal",
+        "ifcType": "IfcSpace",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "INTERNAL",
+        "description": "",
+        "psets": {
+          "BaseQuantities": {
+            "NetFloorArea": 14.555,
+            "id": 301
+          }
+        },
+        "bounds": {
+          "min": [
+            0.15,
+            16.0,
+            0.0
+          ],
+          "max": [
+            4.25,
+            19.55,
+            2.7
+          ],
+          "size": [
+            4.1,
+            3.55,
+            2.7
+          ]
+        }
+      },
+      {
+        "expressID": 315,
+        "globalId": "2QYtnjNayo404ZHMU9gy_0",
+        "name": "Clset principal",
+        "ifcType": "IfcSpace",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "INTERNAL",
+        "description": "",
+        "psets": {
+          "BaseQuantities": {
+            "NetFloorArea": 1.885,
+            "id": 317
+          }
+        },
+        "bounds": {
+          "min": [
+            0.15,
+            19.7,
+            0.0
+          ],
+          "max": [
+            1.45,
+            21.15,
+            2.7
+          ],
+          "size": [
+            1.3,
+            1.45,
+            2.7
+          ]
+        }
+      },
+      {
+        "expressID": 331,
+        "globalId": "2QYtnjNayo404ZHMU9gy_1",
+        "name": "Bao principal",
+        "ifcType": "IfcSpace",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "INTERNAL",
+        "description": "",
+        "psets": {
+          "BaseQuantities": {
+            "NetFloorArea": 3.915,
+            "id": 333
+          }
+        },
+        "bounds": {
+          "min": [
+            1.55,
+            19.7,
+            0.0
+          ],
+          "max": [
+            4.25,
+            21.15,
+            2.7
+          ],
+          "size": [
+            2.7,
+            1.45,
+            2.7
+          ]
+        }
+      },
+      {
+        "expressID": 347,
+        "globalId": "2QYtnjNayo404ZHMU9gy_2",
+        "name": "Recmara 2",
+        "ifcType": "IfcSpace",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "INTERNAL",
+        "description": "",
+        "psets": {
+          "BaseQuantities": {
+            "NetFloorArea": 10.915,
+            "id": 349
+          }
+        },
+        "bounds": {
+          "min": [
+            4.55,
+            18.2,
+            0.0
+          ],
+          "max": [
+            8.25,
+            21.15,
+            2.7
+          ],
+          "size": [
+            3.7,
+            2.95,
+            2.7
+          ]
+        }
+      },
+      {
+        "expressID": 363,
+        "globalId": "2QYtnjNayo404ZHMU9gy_3",
+        "name": "Bao recmara 2",
+        "ifcType": "IfcSpace",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "INTERNAL",
+        "description": "",
+        "psets": {
+          "BaseQuantities": {
+            "NetFloorArea": 3.835,
+            "id": 365
+          }
+        },
+        "bounds": {
+          "min": [
+            8.35,
+            18.2,
+            0.0
+          ],
+          "max": [
+            9.65,
+            21.15,
+            2.7
+          ],
+          "size": [
+            1.3,
+            2.95,
+            2.7
+          ]
+        }
+      },
+      {
+        "expressID": 379,
+        "globalId": "2QYtnjNayo404ZHMU9gy_4",
+        "name": "Lavandera",
+        "ifcType": "IfcSpace",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "INTERNAL",
+        "description": "",
+        "psets": {
+          "BaseQuantities": {
+            "NetFloorArea": 5.458,
+            "id": 381
+          }
+        },
+        "bounds": {
+          "min": [
+            9.8,
+            18.2,
+            0.0
+          ],
+          "max": [
+            11.65,
+            21.15,
+            2.7
+          ],
+          "size": [
+            1.85,
+            2.95,
+            2.7
+          ]
+        }
+      },
+      {
+        "expressID": 395,
+        "globalId": "2QYtnjNayo404ZHMU9gy_5",
+        "name": "Distribuidor",
+        "ifcType": "IfcSpace",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "INTERNAL",
+        "description": "",
+        "psets": {
+          "BaseQuantities": {
+            "NetFloorArea": 10.71,
+            "id": 397
+          }
+        },
+        "bounds": {
+          "min": [
+            4.55,
+            15.95,
+            0.0
+          ],
+          "max": [
+            9.65,
+            18.05,
+            2.7
+          ],
+          "size": [
+            5.1,
+            2.1,
+            2.7
+          ]
+        }
+      },
+      {
+        "expressID": 411,
+        "globalId": "2QYtnjNayo404ZHMU9gy_6",
+        "name": "Vestbulo",
+        "ifcType": "IfcSpace",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "INTERNAL",
+        "description": "",
+        "psets": {
+          "BaseQuantities": {
+            "NetFloorArea": 3.6,
+            "id": 413
+          }
+        },
+        "bounds": {
+          "min": [
+            4.55,
+            12.2,
+            0.0
+          ],
+          "max": [
+            5.55,
+            15.8,
+            2.7
+          ],
+          "size": [
+            1.0,
+            3.6,
+            2.7
+          ]
+        }
+      },
+      {
+        "expressID": 427,
+        "globalId": "2QYtnjNayo404ZHMU9gy_7",
+        "name": "Sala",
+        "ifcType": "IfcSpace",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "INTERNAL",
+        "description": "",
+        "psets": {
+          "BaseQuantities": {
+            "NetFloorArea": 14.22,
+            "id": 429
+          }
+        },
+        "bounds": {
+          "min": [
+            5.7,
+            12.2,
+            0.0
+          ],
+          "max": [
+            9.65,
+            15.8,
+            2.7
+          ],
+          "size": [
+            3.95,
+            3.6,
+            2.7
+          ]
+        }
+      },
+      {
+        "expressID": 443,
+        "globalId": "2QYtnjNayo404ZHMU9gy_8",
+        "name": "Portal",
+        "ifcType": "IfcSpace",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "INTERNAL",
+        "description": "",
+        "psets": {
+          "BaseQuantities": {
+            "NetFloorArea": 3.05,
+            "id": 445
+          }
+        },
+        "bounds": {
+          "min": [
+            4.55,
+            9.0,
+            0.0
+          ],
+          "max": [
+            5.55,
+            12.05,
+            2.7
+          ],
+          "size": [
+            1.0,
+            3.05,
+            2.7
+          ]
+        }
+      },
+      {
+        "expressID": 459,
+        "globalId": "2QYtnjNayo404ZHMU9gy_9",
+        "name": "Comedor",
+        "ifcType": "IfcSpace",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "INTERNAL",
+        "description": "",
+        "psets": {
+          "BaseQuantities": {
+            "NetFloorArea": 12.047,
+            "id": 461
+          }
+        },
+        "bounds": {
+          "min": [
+            5.7,
+            9.0,
+            0.0
+          ],
+          "max": [
+            9.65,
+            12.05,
+            2.7
+          ],
+          "size": [
+            3.95,
+            3.05,
+            2.7
+          ]
+        }
+      },
+      {
+        "expressID": 475,
+        "globalId": "2QYtnjNayo404ZHMU9gy_A",
+        "name": "Cocina",
+        "ifcType": "IfcSpace",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "INTERNAL",
+        "description": "",
+        "psets": {
+          "BaseQuantities": {
+            "NetFloorArea": 13.233,
+            "id": 477
+          }
+        },
+        "bounds": {
+          "min": [
+            5.7,
+            5.5,
+            0.0
+          ],
+          "max": [
+            9.65,
+            8.85,
+            2.7
+          ],
+          "size": [
+            3.95,
+            3.35,
+            2.7
+          ]
+        }
+      },
+      {
+        "expressID": 491,
+        "globalId": "2QYtnjNayo404ZHMU9gy_B",
+        "name": "Estacionamiento",
+        "ifcType": "IfcSpace",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "INTERNAL",
+        "description": "",
+        "psets": {
+          "BaseQuantities": {
+            "NetFloorArea": 20.54,
+            "id": 493
+          }
+        },
+        "bounds": {
+          "min": [
+            5.7,
+            0.15,
+            0.0
+          ],
+          "max": [
+            9.65,
+            5.35,
+            2.7
+          ],
+          "size": [
+            3.95,
+            5.2,
+            2.7
+          ]
+        }
+      },
+      {
+        "expressID": 507,
+        "globalId": "2QYtnjNayo404ZHMU9gy_C",
+        "name": "Terraza / paso",
+        "ifcType": "IfcSpace",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "INTERNAL",
+        "description": "",
+        "psets": {
+          "BaseQuantities": {
+            "NetFloorArea": 26.363,
+            "id": 509
+          }
+        },
+        "bounds": {
+          "min": [
+            9.8,
+            3.8,
+            0.0
+          ],
+          "max": [
+            11.65,
+            18.05,
+            2.7
+          ],
+          "size": [
+            1.85,
+            14.25,
+            2.7
+          ]
+        }
+      },
+      {
+        "expressID": 523,
+        "globalId": "2QYtnjNayo404ZHMU9gy_D",
+        "name": "Bao de visitas",
+        "ifcType": "IfcSpace",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "INTERNAL",
+        "description": "",
+        "psets": {
+          "BaseQuantities": {
+            "NetFloorArea": 3.145,
+            "id": 525
+          }
+        },
+        "bounds": {
+          "min": [
+            9.8,
+            1.95,
+            0.0
+          ],
+          "max": [
+            11.65,
+            3.65,
+            2.7
+          ],
+          "size": [
+            1.85,
+            1.7,
+            2.7
+          ]
+        }
+      },
+      {
+        "expressID": 539,
+        "globalId": "2QYtnjNayo404ZHMU9gy_E",
+        "name": "Depsito",
+        "ifcType": "IfcSpace",
+        "objectType": "",
+        "tag": "",
+        "predefinedType": "INTERNAL",
+        "description": "",
+        "psets": {
+          "BaseQuantities": {
+            "NetFloorArea": 3.052,
+            "id": 541
+          }
+        },
+        "bounds": {
+          "min": [
+            9.8,
+            0.15,
+            0.0
+          ],
+          "max": [
+            11.65,
+            1.8,
+            2.7
+          ],
+          "size": [
+            1.85,
+            1.65,
+            2.7
+          ]
+        }
+      }
+    ]
+  }
+}

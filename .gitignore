@@ -1,0 +1,4 @@
+# Local tooling index / caches (not source)
+.codebase-memory/
+__pycache__/
+*.pyc

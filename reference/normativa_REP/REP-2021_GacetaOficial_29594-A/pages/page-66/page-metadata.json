@@ -1,0 +1,147 @@
+{
+  "index": 65,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "66",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 482,
+      "topLeftY": 50,
+      "bottomRightX": 561,
+      "bottomRightY": 129,
+      "content": "![img-42.jpeg](img-42.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-42.jpeg"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 103,
+      "bottomRightX": 212,
+      "bottomRightY": 119,
+      "content": "# 7.2 Definiciones",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 135,
+      "bottomRightX": 254,
+      "bottomRightY": 149,
+      "content": "# 7.2.1 Vivienda unifamiliar",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 168,
+      "bottomRightX": 505,
+      "bottomRightY": 206,
+      "content": "Se define como vivienda unifamiliar la edificación tipo chalet o dúplex de una sola planta que se apoye directamente sobre el suelo.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 223,
+      "bottomRightX": 252,
+      "bottomRightY": 239,
+      "content": "# 7.2.2 Construcción típica",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 255,
+      "bottomRightX": 505,
+      "bottomRightY": 404,
+      "content": "Se define como construcción típica de la vivienda unifamiliar aquella compuesta por paredes de bloques huecos de concreto o arcilla, ventanas de celosías, fundaciones de paredes de concreto reforzado, vigas y columnas de amarre de concreto reforzado, losa de concreto sobre suelo, estructura de techo de carriolas y vigas de madera o de acero formado en frío, cielo raso suspendido de la estructura del techo, y cubierta de techo de metal corrugado.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 419,
+      "bottomRightX": 237,
+      "bottomRightY": 436,
+      "content": "# 7.2.3 Muros o paredes",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 452,
+      "bottomRightX": 507,
+      "bottomRightY": 554,
+      "content": "Cerramiento perimetral o particiones divisorias internas en una vivienda unifamiliar. En este capítulo se utilizan indistintamente los términos muro o pared. Las paredes de mampostería se pueden clasificar como: paredes de mampostería reforzada y paredes de mampostería confinada.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 573,
+      "bottomRightX": 368,
+      "bottomRightY": 588,
+      "content": "# 7.2.3.1 Muros de mampostería reforzada",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 605,
+      "bottomRightX": 507,
+      "bottomRightY": 665,
+      "content": "Son aquellos reforzados con barras corrugadas de acero, horizontales y verticales, colocadas en las celdas de los bloques y en las juntas. El acero de refuerzo, tanto horizontal como vertical, se distribuye a lo largo",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 696,
+      "bottomRightX": 283,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 7 - LA VIVIENDA UNIFAMILIAR",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 483,
+      "topLeftY": 696,
+      "bottomRightX": 497,
+      "bottomRightY": 706,
+      "content": "52",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

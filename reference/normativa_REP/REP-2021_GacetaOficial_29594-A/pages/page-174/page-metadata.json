@@ -1,0 +1,228 @@
+{
+  "index": 173,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "174",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 477,
+      "topLeftY": 53,
+      "bottomRightX": 556,
+      "bottomRightY": 131,
+      "content": "![img-126.jpeg](img-126.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-126.jpeg"
+    },
+    {
+      "topLeftX": 191,
+      "topLeftY": 69,
+      "bottomRightX": 415,
+      "bottomRightY": 81,
+      "content": "Manual de Diseño de Puentes de la República de Panamá",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 98,
+      "bottomRightX": 290,
+      "bottomRightY": 121,
+      "content": "### 4.3. Clasificación en base a la Vida Útil de la Estructura",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 126,
+      "bottomRightX": 232,
+      "bottomRightY": 137,
+      "content": "#### 4.3.1. Criterio de Clasificación",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 143,
+      "bottomRightX": 299,
+      "bottomRightY": 167,
+      "content": "Todas las estructuras deberán clasificarse ya sea como estructuras permanentes o estructuras temporales.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 171,
+      "bottomRightX": 299,
+      "bottomRightY": 217,
+      "content": "Si la estructura (o alguna etapa constructiva de un elemento parcialmente construido) posee una vida útil esperada superior a los cinco años, esta deberá clasificarse como estructura permanente.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 220,
+      "bottomRightX": 299,
+      "bottomRightY": 266,
+      "content": "Si la estructura (o alguna etapa constructiva de un elemento parcialmente construido) posee una vida útil esperada inferior a los cinco años, esta deberá clasificarse como estructura temporal.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 98,
+      "bottomRightX": 330,
+      "bottomRightY": 109,
+      "content": "C4.3",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 126,
+      "bottomRightX": 337,
+      "bottomRightY": 137,
+      "content": "C4.3.1",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 307,
+      "topLeftY": 143,
+      "bottomRightX": 530,
+      "bottomRightY": 201,
+      "content": "La clasificación en base a la vida útil de la estructura es importante ya que, para estructuras temporales, se puede reducir la carga sísmica y de viento, ya que existe una baja probabilidad de que ocurra un evento de diseño durante este periodo.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 305,
+      "bottomRightX": 267,
+      "bottomRightY": 327,
+      "content": "#### 4.3.2. Carga Sísmica para Estructuras Temporales",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 332,
+      "bottomRightX": 299,
+      "bottomRightY": 390,
+      "content": "La magnitud de las aceleraciones espectrales sísmicas para estructuras temporales podrá reducirse por un factor no mayor de 2.0, según lo establecido en el artículo 3.10.10 del AASHTO LRFD Bridge Design Specification.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 305,
+      "bottomRightX": 338,
+      "bottomRightY": 316,
+      "content": "C4.3.2",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 307,
+      "topLeftY": 321,
+      "bottomRightX": 530,
+      "bottomRightY": 411,
+      "content": "La normativa AASHTO establece un límite de 2.0 para el factor de reducción de las aceleraciones espectrales de estructuras temporales. Es importante recalcar que este valor es el límite máximo permitido; el ingeniero diseñador podrá utilizar un coeficiente de reducción más bajo (o obviar el mismo, de ser necesario) cuando las consecuencias de la falla de la estructura temporal ameriten dichas consideraciones.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 443,
+      "bottomRightX": 275,
+      "bottomRightY": 466,
+      "content": "#### 4.3.3. Carga de Viento para Estructuras Temporales",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 472,
+      "bottomRightX": 299,
+      "bottomRightY": 529,
+      "content": "Las cargas de viento para estructuras temporales podrán calcularse utilizando los lineamientos del Guide Specifications or Wind Loads on Bridges During Construction en vez de las cargas establecidas en el AASHTO LRFD Bridge Design Specification.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 443,
+      "bottomRightX": 337,
+      "bottomRightY": 455,
+      "content": "C4.3.3",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 307,
+      "topLeftY": 460,
+      "bottomRightX": 530,
+      "bottomRightY": 563,
+      "content": "Esta especificación permite el uso de velocidades de viento máxima con periodos de recurrencia más cortos, ya que se reconoce que la probabilidad de que una estructura temporal experimente la ráfaga de diseño es baja. Dicho esto, el ingeniero diseñador siempre tendrá la libertad de calcular dichas cargas bajo el AASHTO LRFD Bridge Design Specification cuando él/ella no se desee utilizar los periodos reducidos del Guide Specifications or Wind Loads on Bridges During Construction.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 599,
+      "bottomRightX": 261,
+      "bottomRightY": 623,
+      "content": "### 4.4. Clasificación en base a la Importancia de la Estructura",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 628,
+      "bottomRightX": 299,
+      "bottomRightY": 652,
+      "content": "La clasificación de una estructura por importancia deberá realizarse según el cuadro 4.4-1.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 293,
+      "topLeftY": 710,
+      "bottomRightX": 313,
+      "bottomRightY": 721,
+      "content": "4-17",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

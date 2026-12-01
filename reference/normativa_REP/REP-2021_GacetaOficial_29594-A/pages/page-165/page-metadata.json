@@ -1,0 +1,165 @@
+{
+  "index": 164,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "165",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 191,
+      "topLeftY": 66,
+      "bottomRightX": 417,
+      "bottomRightY": 80,
+      "content": "Manual de Diseño de Puentes de la República de Panamá",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 485,
+      "topLeftY": 50,
+      "bottomRightX": 560,
+      "bottomRightY": 129,
+      "content": "![img-118.jpeg](img-118.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-118.jpeg"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 97,
+      "bottomRightX": 244,
+      "bottomRightY": 109,
+      "content": "### 3.4.3. Mantenimiento Correctivo",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 114,
+      "bottomRightX": 531,
+      "bottomRightY": 149,
+      "content": "Con este programa de mantenimiento se pretende lograr que el puente recupere un nivel de servicio similar al de su condición original, corresponde al estado de un puente que presenta daños que ameritan ser reparados. Se indican a continuación algunas labores frecuentes de mantenimiento correctivo",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 121,
+      "topLeftY": 153,
+      "bottomRightX": 516,
+      "bottomRightY": 337,
+      "content": "- Cambio de todo el sistema de Juntas de Dilatación en el puente.\n- Cambio de apoyos deteriorados.\n- Rehabilitación del concreto degradado por condiciones ambientales o de servicio.\n- Inyección de grietas en subestructura y superestructura.\n- Rehabilitación de Armaduras de Refuerzo Expuestas con gran deterioro por corrosión.\n- Protección contra la socavación, recalzado de fundaciones socavadas.\n- Construcción de losas de acceso que cumplan con las normas constructivas y diseño.\n- Rehabilitación de elementos estructurales de acero corroídos.\n- Mejoras del sistema de drenaje del tablero que permita la rápida evacuación de las aguas.\n- Rehabilitación de conexiones, reposición de pernos en juntas de armaduras metálicas, reposición de elementos estructurales.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 357,
+      "bottomRightX": 266,
+      "bottomRightY": 370,
+      "content": "### 3.4.4. Mantenimiento de Emergencia",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 373,
+      "bottomRightX": 531,
+      "bottomRightY": 410,
+      "content": "Con este programa de mantenimiento se pretende que el puente no colapse, corresponde al estado de un puente que presenta daños graves, que ameritan ser reparados con carácter de urgencia. Se indican a continuación algunas acciones más comunes a emprender en el caso de mantenimiento de emergencia",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 121,
+      "topLeftY": 413,
+      "bottomRightX": 475,
+      "bottomRightY": 481,
+      "content": "- Reforzamiento Pasivo de Vigas (Refuerzo con placas adosadas o fibras de carbono).\n- Reforzamiento Activo de Vigas (Presfuerzo).\n- Refuerzo de pilas mediante encarnizado o muros de relleno.\n- Rehabilitación de la infraestructura afectada por las crecidas extraordinarias de los ríos.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 500,
+      "bottomRightX": 531,
+      "bottomRightY": 537,
+      "content": "El estudio de rutas alternas que permitan mantener la circulación de los vehículos es muy importante, estas rutas permitirán desviar el tráfico en el momento de realizar mantenimiento preventivo, mantenimiento correctivo, o en condiciones de emergencia.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 557,
+      "bottomRightX": 190,
+      "bottomRightY": 570,
+      "content": "## 3.5. Rehabilitación",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 574,
+      "bottomRightX": 179,
+      "bottomRightY": 586,
+      "content": "### 3.5.1. Introducción",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 589,
+      "bottomRightX": 531,
+      "bottomRightY": 637,
+      "content": "Se reconoce hoy día la necesidad de mantener operativas las vías de comunicación, tanto por razones económicas y sociales, como por razones de seguridad ante ocurrencia de eventos extraordinarios o catástrofes. Sin embargo, en las últimas décadas se ha podido observar un alto grudo de deterioro en estructuras de puentes. Las causas de tal degradación estructural son consecuencia de",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 121,
+      "topLeftY": 658,
+      "bottomRightX": 516,
+      "bottomRightY": 693,
+      "content": "- Poco mantenimiento en el transcurso de la vida útil de una estructura, acciones extremas tales como los sismos, crecidas extraordinarias de los ríos, diseños no adecuados para la durabilidad esperada, inexistencia de control de calidad durante la construcción, etc.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 296,
+      "topLeftY": 708,
+      "bottomRightX": 311,
+      "bottomRightY": 719,
+      "content": "3-8",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

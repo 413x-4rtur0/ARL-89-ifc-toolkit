@@ -1,0 +1,274 @@
+{
+  "index": 6,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 39,
+      "topLeftY": 13,
+      "bottomRightX": 80,
+      "bottomRightY": 24,
+      "content": "No. 28002",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 221,
+      "topLeftY": 13,
+      "bottomRightX": 395,
+      "bottomRightY": 25,
+      "content": "Gaceta Oficial Digital, lunes 04 de abril de 2016",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 557,
+      "bottomRightY": 24,
+      "content": "7",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 241,
+      "topLeftY": 92,
+      "bottomRightX": 362,
+      "bottomRightY": 119,
+      "content": "# **RESOLUCION N°12**\n(De 11 de febrero de 2016)",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 131,
+      "topLeftY": 128,
+      "bottomRightX": 466,
+      "bottomRightY": 171,
+      "content": "\"Que modifica la Resolución N°39 de 3 de octubre de 2012 y cambia las nomenclaturas de la Unidad Legal y de la Sección de Bienestar Social y del Empleado de la Dirección de Recursos Humanos del Ministerio Público\"",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 123,
+      "bottomRightX": 539,
+      "bottomRightY": 238,
+      "content": "![img-4.jpeg](img-4.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-4.jpeg"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 192,
+      "bottomRightX": 420,
+      "bottomRightY": 222,
+      "content": "**LA PROCURADORA GENERAL DE LA NACIÓN**\nen uso de sus facultades Constitucionales y Legales,",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 254,
+      "topLeftY": 231,
+      "bottomRightX": 347,
+      "bottomRightY": 246,
+      "content": "# **CONSIDERANDO:**",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 256,
+      "bottomRightX": 541,
+      "bottomRightY": 361,
+      "content": "Que mediante Resolución N°39 de 3 de octubre de 2012, se crearon la Unidad Legal y la Sección de Bienestar Social y del Empleado de la Dirección de Recursos Humanos del Ministerio Público, disponiéndose como funciones a la primera, la de orientar y asesorar legal y administrativamente sobre todos los asuntos de personal que le requiera el (la) Director (a) de Recursos Humanos, de conformidad con lo establecido en la Ley y los procedimientos legalmente establecidos; y a la segunda, la de encargarse exclusivamente de orientar al recurso humano de la institución en sus consultas individuales y/o colectivas, atendiendo situaciones sociales y personales, para contribuir a su bienestar social. Así como ser enlace o vínculo entre la sociedad y la institución, participando en actividades relacionadas con la salud y beneficencia.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 369,
+      "bottomRightX": 541,
+      "bottomRightY": 421,
+      "content": "Que en la técnica de análisis de estructuras organizacionales el término \"Unidad\" se utiliza para identificar todos los segmentos estructurales que componen una institución u organización, por lo que se hace necesario modificar la nomenclatura estructural para denominaciones conforme a sus funciones y su nivel de subordinación.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 434,
+      "bottomRightX": 541,
+      "bottomRightY": 487,
+      "content": "Que conforme a los niveles jerárquicos que componen la estructura organizativa de la Institución, los Departamentos son las Unidades en la cual se divide una Dirección dentro de la entidad, por lo que se hace necesario cambiar la nomenclatura de la Unidad Legal de la Dirección de Recursos Humanos, como corresponde a Departamento Legal.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 497,
+      "bottomRightX": 541,
+      "bottomRightY": 541,
+      "content": "Que igual situación se da con la Sección de Bienestar Social del Empleado, que no siendo identificada como un Departamento, depende por subordinación directa del despacho de la Dirección de Recursos Humanos, lo que hace necesario su cambio de nomenclatura estructural, para que desarrolle el rol correspondiente.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 549,
+      "bottomRightX": 541,
+      "bottomRightY": 590,
+      "content": "Que el artículo 329 del Código Judicial faculta a la Procuradora General de la Nación crear nuevas agencias de instrucción, así como introducir cambios en el número, nomenclatura, organización administrativa y ubicación de las Agencias del Ministerio Público, en consecuencia;",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 265,
+      "topLeftY": 603,
+      "bottomRightX": 329,
+      "bottomRightY": 615,
+      "content": "# **RESUELVE:**",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 624,
+      "bottomRightX": 539,
+      "bottomRightY": 693,
+      "content": "**PRIMERO:** Modificar la Resolución N°39 de 3 de octubre de 2012, por la cual se crea la Unidad Legal y la Sección de Bienestar Social y del Empleado de la Dirección de Recursos Humanos del Ministerio Público, en el sentido de cambiar sus nomenclaturas a Departamento Legal de la Dirección de Recursos Humanos de la Procuraduría General de la Nación y Departamento de Bienestar Social y del Empleado de la Dirección de Recursos Humanos de la Procuraduría General de la Nación.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 702,
+      "bottomRightX": 401,
+      "bottomRightY": 719,
+      "content": "**SEGUNDO:** La presente Resolución entrará a regir a partir de su promulgación.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 727,
+      "bottomRightX": 356,
+      "bottomRightY": 745,
+      "content": "**FUNDAMENTO LEGAL:** Artículos 348 y 329 del Código Judicial.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 753,
+      "bottomRightX": 472,
+      "bottomRightY": 771,
+      "content": "Dada en la ciudad de Panamá, a los once (11) días del mes de febrero de dos mil dieciséis (2016).",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 779,
+      "bottomRightX": 200,
+      "bottomRightY": 793,
+      "content": "# **CUMPLASE Y PÚBLIQUESE**",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 803,
+      "bottomRightX": 219,
+      "bottomRightY": 819,
+      "content": "La Procuradora General de la Nación,",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 842,
+      "bottomRightX": 139,
+      "bottomRightY": 855,
+      "content": "Kenia L Porcell D",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 219,
+      "topLeftY": 766,
+      "bottomRightX": 323,
+      "bottomRightY": 869,
+      "content": "![img-5.jpeg](img-5.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-5.jpeg"
+    },
+    {
+      "topLeftX": 323,
+      "topLeftY": 771,
+      "bottomRightX": 443,
+      "bottomRightY": 787,
+      "content": "PROCURADURÍA GENERAL DE LA NACIÓN",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 310,
+      "topLeftY": 793,
+      "bottomRightX": 453,
+      "bottomRightY": 818,
+      "content": "CERTIFICO QUE LO ANTERIOR ES FIEL COPIA\nDE SU ORIGINAL",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 310,
+      "topLeftY": 823,
+      "bottomRightX": 461,
+      "bottomRightY": 838,
+      "content": "Día 23 de marzo de 2016",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 310,
+      "topLeftY": 842,
+      "bottomRightX": 403,
+      "bottomRightY": 865,
+      "content": "Secretaría General",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 293,
+      "topLeftY": 871,
+      "bottomRightX": 389,
+      "bottomRightY": 885,
+      "content": "El Secretario General,",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 293,
+      "topLeftY": 909,
+      "bottomRightX": 403,
+      "bottomRightY": 923,
+      "content": "Rolando Rodríguez Ochoa",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 30,
+      "topLeftY": 940,
+      "bottomRightX": 41,
+      "bottomRightY": 950,
+      "content": "6.",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

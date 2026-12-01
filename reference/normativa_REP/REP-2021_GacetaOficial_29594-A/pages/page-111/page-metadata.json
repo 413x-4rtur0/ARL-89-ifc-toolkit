@@ -1,0 +1,84 @@
+{
+  "index": 110,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 27,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 407,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 551,
+      "topLeftY": 14,
+      "bottomRightX": 569,
+      "bottomRightY": 27,
+      "content": "111",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 481,
+      "topLeftY": 39,
+      "bottomRightX": 557,
+      "bottomRightY": 118,
+      "content": "![img-84.jpeg](img-84.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-84.jpeg"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 102,
+      "bottomRightX": 508,
+      "bottomRightY": 187,
+      "content": "- Ensayos experimentales que demuestren la capacidad y durabilidad del material\n- Fichas técnicas y manuales de diseño elaborados por el fabricante y/o proveedor",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 201,
+      "bottomRightX": 508,
+      "bottomRightY": 263,
+      "content": "La utilización de materiales no cubiertos por este código deberá someterse a la Junta Técnica de Ingeniería y Arquitectura para su aprobación.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 694,
+      "bottomRightX": 296,
+      "bottomRightY": 709,
+      "content": "CAPÍTULO 13 - MATERIALES COMPUESTOS",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 479,
+      "topLeftY": 696,
+      "bottomRightX": 497,
+      "bottomRightY": 709,
+      "content": "97",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

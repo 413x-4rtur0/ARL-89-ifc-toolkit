@@ -1,0 +1,183 @@
+{
+  "index": 16,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 565,
+      "bottomRightY": 25,
+      "content": "17",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 471,
+      "topLeftY": 71,
+      "bottomRightX": 550,
+      "bottomRightY": 149,
+      "content": "![img-10.jpeg](img-10.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-10.jpeg"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 102,
+      "bottomRightX": 171,
+      "bottomRightY": 118,
+      "content": "### 1.4.6 Suelo",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 135,
+      "bottomRightX": 505,
+      "bottomRightY": 194,
+      "content": "Los efectos del suelo en las estructuras se evaluarán utilizando los principios de la geomecánica presentados en el Capítulo 6 del REP 2021.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 212,
+      "bottomRightX": 279,
+      "bottomRightY": 227,
+      "content": "### 1.4.7 Durante la construcción",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 243,
+      "bottomRightX": 505,
+      "bottomRightY": 305,
+      "content": "Las cargas de diseño serán las que especifica el documento Cargas de diseño en estructuras durante la construcción (Design Loads on Structures during Construction), SEI/ASCE 37-02",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 321,
+      "bottomRightX": 247,
+      "bottomRightY": 337,
+      "content": "### 1.5 Diseño Estructural",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 355,
+      "bottomRightX": 260,
+      "bottomRightY": 369,
+      "content": "#### 1.5.1 Concreto estructural",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 387,
+      "bottomRightX": 499,
+      "bottomRightY": 426,
+      "content": "El diseño de estructuras de concreto estructural se llevará a cabo según lo especifica el Capítulo 8 del REP 2021.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 442,
+      "bottomRightX": 172,
+      "bottomRightY": 456,
+      "content": "#### 1.5.2 Acero",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 474,
+      "bottomRightX": 499,
+      "bottomRightY": 513,
+      "content": "El diseño de estructuras de acero estructural y acero formado en frío se llevará a cabo según lo especifica el Capítulo 9 del REP 2021.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 529,
+      "bottomRightX": 181,
+      "bottomRightY": 544,
+      "content": "#### 1.5.3 Madera",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 561,
+      "bottomRightX": 499,
+      "bottomRightY": 599,
+      "content": "El diseño de estructuras de madera se llevará a cabo según lo especifica el Capítulo 10 del REP 2021.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 617,
+      "bottomRightX": 214,
+      "bottomRightY": 632,
+      "content": "#### 1.5.4 Mampostería",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 649,
+      "bottomRightX": 499,
+      "bottomRightY": 687,
+      "content": "El diseño de estructuras de mampostería se llevará a cabo según lo especifica el Capítulo 11 del REP 2021.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 698,
+      "bottomRightX": 280,
+      "bottomRightY": 710,
+      "content": "CAPÍTULO 1 - REQUISITOS GENERALES",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 489,
+      "topLeftY": 698,
+      "bottomRightX": 497,
+      "bottomRightY": 708,
+      "content": "3",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

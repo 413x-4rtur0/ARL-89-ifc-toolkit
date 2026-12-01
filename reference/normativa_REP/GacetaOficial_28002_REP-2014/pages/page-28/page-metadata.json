@@ -1,0 +1,183 @@
+{
+  "index": 27,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 39,
+      "topLeftY": 13,
+      "bottomRightX": 81,
+      "bottomRightY": 24,
+      "content": "No. 28002",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 221,
+      "topLeftY": 13,
+      "bottomRightX": 397,
+      "bottomRightY": 25,
+      "content": "Gaceta Oficial Digital, lunes 04 de abril de 2016",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 13,
+      "bottomRightX": 564,
+      "bottomRightY": 24,
+      "content": "28",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 53,
+      "bottomRightX": 184,
+      "bottomRightY": 74,
+      "content": "Página 2 de 2\nResolución SBP-0059-2016",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 254,
+      "topLeftY": 109,
+      "bottomRightX": 326,
+      "bottomRightY": 125,
+      "content": "# RESUELVE:",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 146,
+      "bottomRightX": 511,
+      "bottomRightY": 251,
+      "content": "**ARTÍCULO ÚNICO:** Autorizar de manera definitiva a **BANCO DE CRÉDITO DEL PERÚ** y a **ATLANTIC SECURITY BANK**, para compartir las actividades del Departamento de Cumplimiento de conformidad con la estructura organizativa propuesta.\nSe exceptúan de esta autorización, las áreas y personal de atención al público (*front office*).",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 264,
+      "bottomRightX": 511,
+      "bottomRightY": 294,
+      "content": "**FUNDAMENTO DE DERECHO:** Ley Bancaria y Acuerdo No. 7-2010 de 30 de noviembre de 2010.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 307,
+      "bottomRightX": 511,
+      "bottomRightY": 339,
+      "content": "Dada en la ciudad de Panamá, a los tres (3) días del mes de marzo de dos mil dieciséis (2016).",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 350,
+      "bottomRightX": 349,
+      "bottomRightY": 366,
+      "content": "**COMUNÍQUESE, PUBLÍQUESE Y CÚMPLASE.**",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 350,
+      "bottomRightX": 73,
+      "bottomRightY": 389,
+      "content": "4.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 190,
+      "topLeftY": 408,
+      "bottomRightX": 407,
+      "bottomRightY": 426,
+      "content": "**EL SUPERINTENDENTE DE BANCOS,**",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 426,
+      "bottomRightX": 428,
+      "bottomRightY": 545,
+      "content": "Ricardo G. Fernández D.",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 512,
+      "bottomRightX": 112,
+      "bottomRightY": 525,
+      "content": "/revp",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 200,
+      "topLeftY": 598,
+      "bottomRightX": 305,
+      "bottomRightY": 711,
+      "content": "![img-29.jpeg](img-29.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-29.jpeg"
+    },
+    {
+      "topLeftX": 376,
+      "topLeftY": 624,
+      "bottomRightX": 535,
+      "bottomRightY": 650,
+      "content": "**SUPERINTENDENCIA DE BANCOS\nSECRETARÍA DE DESPACHO**",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 393,
+      "topLeftY": 658,
+      "bottomRightX": 519,
+      "bottomRightY": 672,
+      "content": "Es fiel copia de su original",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 376,
+      "topLeftY": 674,
+      "bottomRightX": 531,
+      "bottomRightY": 706,
+      "content": "Secretaría de Despacho",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 375,
+      "topLeftY": 712,
+      "bottomRightX": 531,
+      "bottomRightY": 730,
+      "content": "Panamá, 14 de marzo de 2016",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 47,
+      "topLeftY": 920,
+      "bottomRightX": 68,
+      "bottomRightY": 953,
+      "content": "4.",
+      "confidenceScores": null,
+      "type": "text"
+    }
+  ]
+}

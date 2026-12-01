@@ -1,0 +1,120 @@
+{
+  "index": 137,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 405,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "138",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 70,
+      "bottomRightX": 497,
+      "bottomRightY": 86,
+      "content": "Procedimiento para el Diseño Sísmico de Edificios Basado en Desempeño",
+      "confidenceScores": null,
+      "type": "caption"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 101,
+      "bottomRightX": 495,
+      "bottomRightY": 358,
+      "content": "|  Localización | Ss(43) | S1(43) | Localización | Ss(43) | S1(43)  |\n| --- | --- | --- | --- | --- | --- |\n|  Represa Gatún | 0.22 | 0.11 | Coronado | 0.18 | 0.09  |\n|  Represa Madden | 0.59 | 0.23 | David | 0.7 | 0.16  |\n|  Represa Cocoli Norte | 0.55 | 0.16 | El Real | 0.45 | 0.15  |\n|  Represa Cocoli Sur | 0.51 | 0.18 | El Valle | 0.19 | 0.08  |\n|  Aguadulce | 0.18 | 0.08 | Jaqué | 0.54 | 0.25  |\n|  Ailigandi | 0.33 | 0.12 | La Palma | 0.35 | 0.15  |\n|  Almirante | 0.47 | 0.14 | Las Tablas | 0.24 | 0.1  |\n|  Bocas del Toro | 0.4 | 0.12 | Panamá Paitilla | 0.36 | 0.13  |\n|  Boquete | 0.65 | 0.15 | Penonomé | 0.17 | 0.08  |\n|  Changuinola | 0.46 | 0.13 | Portobelo | 0.36 | 0.12  |\n|  Chepo | 0.31 | 0.14 | Puerto Armuelles | 0.75 | 0.19  |\n|  Chiriqui Grande | 0.37 | 0.12 | Puerto Obaldía | 0.35 | 0.14  |\n|  Chitré | 0.19 | 0.09 | Santiago | 0.2 | 0.08  |\n|  Chorrera | 0.27 | 0.1 | Soná | 0.23 | 0.11  |\n|  Colón | 0.38 | 0.13 | Tonosi | 0.31 | 0.13  |",
+      "confidenceScores": null,
+      "type": "table",
+      "tableId": null
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 359,
+      "bottomRightX": 503,
+      "bottomRightY": 385,
+      "content": "Valores Ss y S1 de para un período de retorno de 43 años y 5% de amortiguamiento crítico.",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 398,
+      "bottomRightX": 300,
+      "bottomRightY": 413,
+      "content": "# 3.3. Registro de aceleraciones",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 425,
+      "bottomRightX": 503,
+      "bottomRightY": 466,
+      "content": "Para el nivel de colapso (MCE), donde se requiere hacer un análisis dinámico no lineal para evaluar el comportamiento sísmico, es necesario definir varios registros de aceleraciones.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 479,
+      "bottomRightX": 503,
+      "bottomRightY": 564,
+      "content": "Cada registro de aceleración consistirá en un par de funciones de aceleración horizontal vs tiempo de un mismo evento, medidas en sismos que tengan magnitud, distancia a la falla y mecanismo de falla similares, con aquellos que definen el riesgo sísmico de la zona en cuestión. El número mínimo de registros de aceleraciones es de 7; sin embargo, se recomienda utilizar 11. En caso de ser necesario, se permite la utilización de sismos sintéticos.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 575,
+      "bottomRightX": 503,
+      "bottomRightY": 674,
+      "content": "Estos registros de aceleraciones deberán escalarse de tal manera que sus espectros de respuesta sean compatibles con el espectro de respuesta determinado en el apartado 2.1 dentro un rango de períodos significativos para la respuesta estructural. El criterio de selección y calibración de los registros sísmicos deberá cumplir el apartado 16.1.3.2 del documento ASCE 7 05. Los factores de calibración deberán ser aprobados por el comité revisor y deberán estar dentro de un rango de 0.25 a 4.5.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 698,
+      "bottomRightX": 182,
+      "bottomRightY": 709,
+      "content": "REP-2021: Anexo 1",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 482,
+      "topLeftY": 699,
+      "bottomRightX": 494,
+      "bottomRightY": 708,
+      "content": "10",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

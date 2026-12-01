@@ -1,0 +1,75 @@
+{
+  "index": 150,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 27,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 407,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 551,
+      "topLeftY": 14,
+      "bottomRightX": 569,
+      "bottomRightY": 27,
+      "content": "151",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 193,
+      "topLeftY": 68,
+      "bottomRightX": 419,
+      "bottomRightY": 82,
+      "content": "# Manual de Diseño de Puentes de la República de Panamá",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 479,
+      "topLeftY": 45,
+      "bottomRightX": 557,
+      "bottomRightY": 122,
+      "content": "![img-106.jpeg](img-106.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-106.jpeg"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 97,
+      "bottomRightX": 533,
+      "bottomRightY": 269,
+      "content": "12.3.3. Socavación por Contracción... 12-5\n12.3.3.1 Velocidad Crítica del Sedimento... 12-5\n12.3.3.2 Socavación de Lecho Móvil... 12-5\n12.3.3.3 Socavación de Agua Clara... 12-6\n12.3.4. Socavación Local... 12-7\n12.3.4.1 Socavación Local de las Pilas... 12-7\n12.3.4.2 Socavación Local de los Estribos... 12-8\n12.4. Medidas contra la Socavación... 12-8\n12.4.1. Medidas Contra la Socavación de los Estribos... 12-8\n12.4.1.1 Escollera (Rip-Rap)... 12-8\n12.4.1.2 Zampeado de Hormigón... 12-9",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 298,
+      "topLeftY": 707,
+      "bottomRightX": 315,
+      "bottomRightY": 721,
+      "content": "VI",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

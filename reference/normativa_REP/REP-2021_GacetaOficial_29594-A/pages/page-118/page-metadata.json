@@ -1,0 +1,102 @@
+{
+  "index": 117,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 407,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 551,
+      "topLeftY": 14,
+      "bottomRightX": 570,
+      "bottomRightY": 26,
+      "content": "118",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 485,
+      "topLeftY": 59,
+      "bottomRightX": 562,
+      "bottomRightY": 137,
+      "content": "![img-90.jpeg](img-90.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-90.jpeg"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 101,
+      "bottomRightX": 508,
+      "bottomRightY": 226,
+      "content": "Cuando un edificio o estructura existente se ve ampliada o alterada de alguna forma, su categoría ocupacional se vea incrementada o se vea sometida a un aumento en la carga viva, deberá ser evaluada estructuralmente y reforzada de ser necesario, para que cumpla con todas las acciones y/o cargas y combinaciones definidas en el REP 2021.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 242,
+      "bottomRightX": 508,
+      "bottomRightY": 348,
+      "content": "Los desplazamientos y derivas (drift), deberán estar dentro de los límites permitidos por esta norma. Todos los componentes estructurales existentes y adicionales y sus uniones, deberán tener la suficiente capacidad o resistencia para soportar las fuerzas internas producidas por las cargas y si es necesario deberán ser rehabilitados.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 363,
+      "bottomRightX": 508,
+      "bottomRightY": 489,
+      "content": "Cuando se demuestre que una adición es estructuralmente independiente, la estructura existente no requiere ser evaluada. Las uniones entre ambas estructuras no pueden transmitir cargas entre sí y deberán cumplir con las separaciones mínimas establecidas para las acciones sísmicas. La adición independiente deberá diseñarse y construirse para que cumpla con el REP 2021.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 505,
+      "bottomRightX": 508,
+      "bottomRightY": 609,
+      "content": "En los casos en los que la adición no sea estructuralmente independiente, dichas adiciones a la estructura existente deberán ser diseñadas y construidas tal que la estructura completa, tanto la existente, como la parte adicionada cumplen con los requisitos del REP 2021.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 695,
+      "bottomRightX": 390,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 15 - REMODELACIÓN DE ESTRUCTURAS EXISTENTES",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 478,
+      "topLeftY": 695,
+      "bottomRightX": 498,
+      "bottomRightY": 708,
+      "content": "104",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

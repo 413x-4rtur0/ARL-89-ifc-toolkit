@@ -1,0 +1,84 @@
+{
+  "index": 160,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 27,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 407,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 569,
+      "bottomRightY": 27,
+      "content": "161",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 191,
+      "topLeftY": 68,
+      "bottomRightX": 419,
+      "bottomRightY": 83,
+      "content": "Manual de Diseño de Puentes de la República de Panamá",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 477,
+      "topLeftY": 59,
+      "bottomRightX": 554,
+      "bottomRightY": 137,
+      "content": "![img-113.jpeg](img-113.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-113.jpeg"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 97,
+      "bottomRightX": 136,
+      "bottomRightY": 110,
+      "content": "# Referencias",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 131,
+      "bottomRightX": 527,
+      "bottomRightY": 241,
+      "content": "1 AASHTO. AASHTO LRFD Bridge Design Specification. 8a ed. American Association of Highway and Transportation Officials. 2017. ISBN 978-1-56051-654-2.\n2 Finley A. Charney y col. NEHRP Recommended Provisions for New Buildings and Other Structures - Training and Instructional Materials. Federal Emergency Management Agency. 2006.\n3 J. Michael Duncan, Stephen. Wright y Thomas L. Brandon. Soil Strength and Slope Stability. 2a ed. 2014. ISBN 978-1-11865-165-0.\n4 Erik J. Loehr y col. Geotechnical Engineering Circular No.5 - Geotechnical Site Characterization. Federal Highway Administration. 2017.",
+      "confidenceScores": null,
+      "type": "references"
+    },
+    {
+      "topLeftX": 300,
+      "topLeftY": 709,
+      "bottomRightX": 310,
+      "bottomRightY": 721,
+      "content": "4",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

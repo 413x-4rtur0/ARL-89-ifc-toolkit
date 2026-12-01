@@ -1,0 +1,129 @@
+{
+  "index": 106,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 407,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 551,
+      "topLeftY": 14,
+      "bottomRightX": 570,
+      "bottomRightY": 26,
+      "content": "107",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 187,
+      "topLeftY": 101,
+      "bottomRightX": 422,
+      "bottomRightY": 120,
+      "content": "## CAPÍTULO 11 - MAMPOSTERÍA",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 467,
+      "topLeftY": 59,
+      "bottomRightX": 544,
+      "bottomRightY": 138,
+      "content": "![img-81.jpeg](img-81.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-81.jpeg"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 138,
+      "bottomRightX": 250,
+      "bottomRightY": 154,
+      "content": "### 11.1 Diseño estructural",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 170,
+      "bottomRightX": 456,
+      "bottomRightY": 186,
+      "content": "El diseño estructural se llevará a cabo con la siguiente norma:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 135,
+      "topLeftY": 203,
+      "bottomRightX": 508,
+      "bottomRightY": 285,
+      "content": "*Requerimientos de Normas de Edificación para Estructuras de Mampostería y Especificaciones para Estructuras de Mampostería (Building Code Requirements and Specification for Masonry Structures), TMS 402/602-16.*",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 302,
+      "bottomRightX": 349,
+      "bottomRightY": 319,
+      "content": "### 11.2 Protección estructural contra fuego",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 334,
+      "bottomRightX": 508,
+      "bottomRightY": 373,
+      "content": "La resistencia al fuego de estructuras de mampostería se hará según la siguiente norma:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 135,
+      "topLeftY": 389,
+      "bottomRightX": 508,
+      "bottomRightY": 450,
+      "content": "*Métodos estándar de cálculo para protección estructural contra el fuego (Standard Calculation Methods for Structural Fire Protection), ASCE/SEI 29-05*",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 694,
+      "bottomRightX": 241,
+      "bottomRightY": 708,
+      "content": "---^{}[] CAPÍTULO 11 - MAMPOSTERÍA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 482,
+      "topLeftY": 694,
+      "bottomRightX": 499,
+      "bottomRightY": 707,
+      "content": "93",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

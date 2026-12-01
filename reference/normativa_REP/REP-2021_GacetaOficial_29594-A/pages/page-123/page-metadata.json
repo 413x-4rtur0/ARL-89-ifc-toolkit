@@ -1,0 +1,111 @@
+{
+  "index": 122,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "123",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 483,
+      "topLeftY": 50,
+      "bottomRightX": 562,
+      "bottomRightY": 129,
+      "content": "![img-94.jpeg](img-94.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-94.jpeg"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 103,
+      "bottomRightX": 507,
+      "bottomRightY": 206,
+      "content": "Cambio de uso. Cuando un cambio de uso da como resultado que una estructura se reclasifique a una categoría de riesgo más alta según se define en la Tabla 1.1 del ASCE 7-05 la estructura deberá cumplir con los requisitos sísmicos del REP 2021 para nuevas construcciones. Excepciones:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 223,
+      "bottomRightX": 507,
+      "bottomRightY": 501,
+      "content": "1. Cuando un cambio de uso da lugar a la reclasificacion de una estructura de Categoria de occupacion I o II a Categoria de occupacion III y la estructura está ubicada en un area del mapa sismicoonde Sds \\(<  0.33\\) ,no se requiere complir con los requisitos sismicos del REP 2021 para edificios nuevos.\n2. No se requiere cumplir con los requisitos especialicos de detailles sismicos del REP 2021 para edificios nuevos, si se pueda demostrar que el nivel de responsa y seguridad sismica son equivalentes a los de una estructura nuevo. Dicho analisis debe considerar las irregularidades, sobre resistencia, redundancia y ductilidad de la estructura existente bajo elcontexto de los detailles existentes de la estructura y los detailles de rehabilitacion estructural si se aplican.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 518,
+      "bottomRightX": 476,
+      "bottomRightY": 534,
+      "content": "# 15.4 Diseño de la rehabilitación para una estructura existente",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 550,
+      "bottomRightX": 507,
+      "bottomRightY": 631,
+      "content": "Cuando sea necesario rehabilitar un elemento de la estructura existente, deberá hacerse cumpliendo con los principios de la mecánica estructural y mediante la implementación de normas y las buenas prácticas establecidas.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 648,
+      "bottomRightX": 507,
+      "bottomRightY": 686,
+      "content": "Los sistemas de refuerzos utilizados deberán estar respaldados por evidencia experimental, casos desarrollados anteriormente y manuales",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 696,
+      "bottomRightX": 390,
+      "bottomRightY": 709,
+      "content": "CAPÍTULO 15 - REMODELACIÓN DE ESTRUCTURAS EXISTENTES",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 480,
+      "topLeftY": 697,
+      "bottomRightX": 497,
+      "bottomRightY": 707,
+      "content": "109",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

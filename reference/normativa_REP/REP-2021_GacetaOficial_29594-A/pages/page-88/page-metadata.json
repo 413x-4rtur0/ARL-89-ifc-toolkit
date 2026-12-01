@@ -1,0 +1,111 @@
+{
+  "index": 87,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "88",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 482,
+      "topLeftY": 57,
+      "bottomRightX": 561,
+      "bottomRightY": 136,
+      "content": "![img-69.jpeg](img-69.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-69.jpeg"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 102,
+      "bottomRightX": 341,
+      "bottomRightY": 119,
+      "content": "# 7.4.2.3 Análisis por cargas laterales",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 135,
+      "bottomRightX": 507,
+      "bottomRightY": 238,
+      "content": "Para determinar las fuerzas y momentos internos que actúan en los muros, las estructuras de mampostería se podrán analizar mediante métodos dinámicos o estáticos que cumplan con este reglamento. Se deberá considerar el efecto de aberturas en la rigidez y resistencia laterales.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 255,
+      "bottomRightX": 508,
+      "bottomRightY": 469,
+      "content": "La determinación de los efectos de las cargas laterales inducidas por sismo se hará con base en las rigideces relativas de los distintos muros y segmentos de muro. Estas se determinarán tomando en cuenta las deformaciones por cortante y por flexión. Para la revisión del estado límite de falla y para evaluar las deformaciones por cortante, será válido considerar la sección transversal agrietada en aquellos muros o segmentos más demandados. Para evaluar las deformaciones por flexión se considerará la sección transversal agrietada del muro o segmento cuando la relación de carga vertical a momento flexionante es tal que se presentan esfuerzos de tensión verticales.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 485,
+      "bottomRightX": 507,
+      "bottomRightY": 568,
+      "content": "Se tomará en cuenta la restricción que impone a la rotación de los muros la rigidez de los sistemas de piso y techo. La estructura podrá modelarse utilizando el método de la columna ancha, mediante elementos finitos o como diagonal equivalente en el caso de muros diafragma.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 582,
+      "bottomRightX": 507,
+      "bottomRightY": 645,
+      "content": "En el cálculo de la carga sísmica para el diseño de viviendas de mampostería confinada se deberán utilizar los siguientes parámetros: R = 1.5, Ωo = 2.5 y Cd = 1.25.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 696,
+      "bottomRightX": 284,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 7 - LA VIVIENDA UNIFAMILIAR",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 483,
+      "topLeftY": 696,
+      "bottomRightX": 497,
+      "bottomRightY": 707,
+      "content": "74",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

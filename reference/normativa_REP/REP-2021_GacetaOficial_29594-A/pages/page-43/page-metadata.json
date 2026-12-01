@@ -1,0 +1,102 @@
+{
+  "index": 42,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "43",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 465,
+      "topLeftY": 46,
+      "bottomRightX": 544,
+      "bottomRightY": 125,
+      "content": "![img-30.jpeg](img-30.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-30.jpeg"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 102,
+      "bottomRightX": 507,
+      "bottomRightY": 316,
+      "content": "Los cimientos profundos deberán ser diseñados de manera que puedan resistir la demanda de cargas verticales, laterales y torsionales impuestas por la estructura, como también garantizar un rango tolerable de deformación, de modo que se cumplan las condiciones de servicio requeridas por la estructura. La campaña de exploración tiene que caracterizar la rigidez y resistencia de los suelos y rocas en el sitio. En caso de proyectos que involucran sótanos profundos, la campaña de exploración también tiene que proporcionar los coeficientes de permeabilidad de las rocas que estarán en contacto con las estructuras de sótanos.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 331,
+      "bottomRightX": 507,
+      "bottomRightY": 458,
+      "content": "Usualmente estos cimientos son utilizados para estructuras de múltiples plantas. Sin embargo, en ocasiones se utilizan para estructuras relativamente livianas en sitios que presentan muy baja capacidad portante, suelos con alto potencial de expansión, áreas susceptibles a socavación o en áreas donde el uso de cimientos superficiales profiere magnitudes de asentamientos excesivos.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 474,
+      "bottomRightX": 507,
+      "bottomRightY": 554,
+      "content": "Se requiere que los asentamientos verticales de los cimientos profundos sean iguales o menores a 20 mm. La literatura técnica indica que este valor, generalmente se correlaciona con un desempeño satisfactorio de la estructura.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 572,
+      "bottomRightX": 508,
+      "bottomRightY": 676,
+      "content": "Los métodos de análisis utilizados deberán describir de forma completa tanto las cargas impuestas como la respuesta del sistema suelo-fundación ante dichas cargas. Algunos aspectos particularmente importantes para considerar incluyen la capacidad y deformaciones axiales del pilote, el comportamiento carga-deformación en la cabeza",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 697,
+      "bottomRightX": 221,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 6 - GEOTECNIA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 484,
+      "topLeftY": 696,
+      "bottomRightX": 497,
+      "bottomRightY": 706,
+      "content": "29",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

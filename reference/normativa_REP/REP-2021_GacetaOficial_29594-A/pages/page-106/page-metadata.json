@@ -1,0 +1,85 @@
+{
+  "index": 105,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 27,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 407,
+      "bottomRightY": 28,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 14,
+      "bottomRightX": 575,
+      "bottomRightY": 27,
+      "content": "106",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 120,
+      "topLeftY": 102,
+      "bottomRightX": 497,
+      "bottomRightY": 135,
+      "content": "**Tabla 10.3-1: Resistencias últimas de las maderas de Panamá (MPa)**",
+      "confidenceScores": null,
+      "type": "caption"
+    },
+    {
+      "topLeftX": 495,
+      "topLeftY": 63,
+      "bottomRightX": 575,
+      "bottomRightY": 142,
+      "content": "![img-80.jpeg](img-80.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-80.jpeg"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 136,
+      "bottomRightX": 512,
+      "bottomRightY": 300,
+      "content": "|  Madera | Flexión | Compresión paralela a las fibras | Compresión normal a las fibras | Tensión normal | Esfuerzo Cortante  |\n| --- | --- | --- | --- | --- | --- |\n|  Cabimo | 26.8 | 15.6 | 5.66 | 1.62 | 3.61  |\n|  María | 38.8 | 28.5 | 7.23 | 1.92 | 7.97  |\n|  Amargo-Amargo | 50.1 | 30.6 | 8.72 | 1.06 | 7.96  |\n|  Cedro Espino | 48.9 | 35.5 | 9.75 | 1.68 | 7.44  |\n|  Sigua | 22.7 | 14.8 | 3.32 | 1.10 | 3.91  |",
+      "confidenceScores": null,
+      "type": "table",
+      "tableId": null
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 695,
+      "bottomRightX": 212,
+      "bottomRightY": 710,
+      "content": "CAPÍTULO 10 - MADERA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 480,
+      "topLeftY": 695,
+      "bottomRightX": 499,
+      "bottomRightY": 710,
+      "content": "92",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

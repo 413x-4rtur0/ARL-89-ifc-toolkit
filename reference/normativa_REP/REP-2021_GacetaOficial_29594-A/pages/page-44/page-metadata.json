@@ -1,0 +1,110 @@
+{
+  "index": 43,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 407,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "44",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 101,
+      "bottomRightX": 505,
+      "bottomRightY": 162,
+      "content": "del pilote (incluyendo la carga última), las deformaciones permanentes en el pilote y la variación de las fuerzas cortantes y momentos flectores a lo largo de la longitud de la fundación.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 177,
+      "bottomRightX": 505,
+      "bottomRightY": 260,
+      "content": "En caso de proyectos con estructuras que requerirá el uso de pilotes, la campaña de exploración también tiene que proporcionar las curvas p-y necesarias para evaluar el desempeño de los pilotes a cargas laterales y preparar sus diseños.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 276,
+      "bottomRightX": 261,
+      "bottomRightY": 292,
+      "content": "## 6.5 Estructuras de Retén",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 308,
+      "bottomRightX": 505,
+      "bottomRightY": 435,
+      "content": "Un muro de retén es una estructura diseñada para resistir, con un desempeño aceptable, las presiones laterales de tierra y/o fluido actuando sobre el mismo, incluyendo cualquier sobrecarga sobre el relleno. Los muros de retén deben diseñarse para garantizar la estabilidad contra vuelco, deslizamiento, capacidad portante en el cimiento y estabilidad en general.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 449,
+      "bottomRightX": 505,
+      "bottomRightY": 532,
+      "content": "El diseño o evaluación de estructuras de retén deberá basarse en metodologías apropiadas para el tipo de estructura de retén y las condiciones de apoyo en que serán utilizadas. Los principales tipos de estructuras de retén son:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 549,
+      "bottomRightX": 505,
+      "bottomRightY": 658,
+      "content": "- Muros de gaviones u otros elementos flexibles.\n- Muros de gravedad rígidos no restringidos en la cima.\n- Muros a base de tablestacas o pantallas sin anclajes.\n- Muros a base de tablestacas o pantallas con anclajes.\n- Muros de sótano apoyados estructuralmente en ambos extremos.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 695,
+      "bottomRightX": 220,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 6 - GEOTECNIA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 480,
+      "topLeftY": 695,
+      "bottomRightX": 497,
+      "bottomRightY": 707,
+      "content": "30",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

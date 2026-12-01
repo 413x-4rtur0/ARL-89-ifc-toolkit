@@ -1,0 +1,93 @@
+{
+  "index": 94,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "95",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 481,
+      "topLeftY": 54,
+      "bottomRightX": 560,
+      "bottomRightY": 133,
+      "content": "![img-74.jpeg](img-74.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-74.jpeg"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 103,
+      "bottomRightX": 507,
+      "bottomRightY": 533,
+      "content": "1. El laboratorio encargado de las pruebas preparará las espécificaciones de los modelos de prueba. El propietario del sistema disénará los modelos según las espécificaciones. El laboratorio deben aprobar el Diseño antes de que las pruebas se lleven a cabo.\n2. El propietario del sistemas sera responsable por la construccion de los especimenes. Durante la construccion, siempre deben estar presente un inspector idoneo por parte del laboratorio encargado de las pruebas para certificar que la construccion de los especimenes se lleve a cabo segun las specifications.\n3. Los espécimenes se probarán a cortante, compresión y flexión siguiendo los procedimientos existables en la norma ASTM E72-15. Los resultados para cada espécimen deben presentarse tanto en forma tabular como gráficamente mediante una curva de carga-desplazamiento. Los reportes de las pruebas se elaboraran de acuerdo con la norma ASTM E575-05 (2018).\n4. El laboratorio encargado deben presentar un informe que contenga la metodología realizada para realizar las pruebas, el informe del inspector durante la construcción de los espécimenes y los resultados de las pruebas.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 540,
+      "bottomRightX": 287,
+      "bottomRightY": 554,
+      "content": "# d. Pruebas de Conexiones",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 572,
+      "bottomRightX": 507,
+      "bottomRightY": 677,
+      "content": "Las conexiones del sistema constructivo alternativo se probarán a escala natural. Cada conexión deberá ser clasificada según la función que cumpla en el sistema alternativo. Se deberán hacer tantas pruebas como tipos de conexiones existan. Como mínimo, se debe evaluar la conexión entre paredes ortogonales, en las esquinas de las paredes y",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 697,
+      "bottomRightX": 283,
+      "bottomRightY": 709,
+      "content": "CAPÍTULO 7 - LA VIVIENDA UNIFAMILIAR",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 484,
+      "topLeftY": 698,
+      "bottomRightX": 497,
+      "bottomRightY": 707,
+      "content": "81",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

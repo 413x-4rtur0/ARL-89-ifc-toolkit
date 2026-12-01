@@ -1,0 +1,19 @@
+que no será posible removerlas mediante el uso de métodos químicos o físicos sin destruir parcial o totalmente el material. Además no alteran los colores, el diseño, ni el grado de retro-reflexión de la lámina reflectiva y serán visibles en luz difusa diurna o luz retro-fijada por la noche.
+
+- El diseño de dichas marcas será el logo más reciente de la Autoridad del Tránsito y Transporte Terrestre (ATTT) con un diámetro entre nueve (9) a dieciocho milímetros (18 mm).
+- Numeración de alta seguridad: en la parte superior derecha de cada placa habrá impreso de forma plana un número de serie consecutivo de ocho (8) dígitos. Esta numeración es parte integral del material reflectivo, por lo que no será posible removerla mediante el uso de métodos químicos o físicos sin destruir parcial o totalmente el material. Además no altera los colores de la placa, su diseño ni el grado de retro-reflectividad de la misma. La misma numeración de alta seguridad se repetirá en forma de un código de barras impreso en el reverso de cada placa, para permitir su identificación y/o procesamiento electrónico.
+- Holograma de seguridad: Cada placa contendrá al lado derecho de la nomenclatura y pegado de forma centrada (de tal forma que no obstruye la nomenclatura) una calcomanía holográfica de alta seguridad. No será posible retirar esta calcomanía holográfica de la placa sin que la misma se destruya. Al ser de uso exterior, el holograma estará protegido adecuadamente de las inclemencias del clima, resistiendo el impacto del medio ambiente, con la colocación de una sobre-lámina de protección transparente que excede el tamaño de la calcomanía holográfica por un máximo de tres milímetros (3 mm) de cada uno de sus lados. El holograma tendrá el mismo tiempo de vida que la placa, será de alta seguridad, de uso exclusivo de la República de Panamá y para prevenir las falsificaciones, su sistema de fabricación no estará disponible comercialmente, por lo cual contendrá efectos holográficos no creados con píxeles como nanotextos con una altura inferior a los treinta (30) micrones y animaciones difractivas con una resolución mayor a 10,000DPI (Dots Per Inch, puntos por pulgada), aparte de un efecto de polarización de inversión de contraste. Las dimensiones del holograma serán cinco milímetros (5 mm) de ancho por setenta milímetros (70 mm) de alto. Este holograma tendrá por lo menos cinco (5) efectos holográficos de seguridad y como parte de su diseño el más reciente logo de la Autoridad del Tránsito y Transporte Terrestre (ATTT), así como el año de validación de la placa.
+- Cada placa dispondrá de dos (2) orificios ovalados de seis milímetros (6 mm) de alto y trece milímetros (13 mm) de largo, ubicado a una distancia de trece milímetros (13 mm) medidos desde el borde superior de la placa y de cincuenta y seis milímetros (56 mm) medidos desde el borde lateral izquierdo y derecho de la placa hacia el borde de los orificios.
+- En la parte superior la placa tendrá una franja de color amarillo limón para el año 2017, con una altura de treinta y tres milímetros (33 mm) y un ancho de doscientos noventa y seis milímetros (296 mm). El borde inferior de esta franja estará ubicado a treinta y seis milímetros (36mm) medidos desde el borde superior de la placa y la misma estará centrada a lo ancho de la placa.
+- En la parte superior centrada y en alto relieve se leerá la palabra "PANAMA" en color negro.
+- En el centro de la placa de forma horizontal y en alto relieve, se leerá la nomenclatura de seis (6) dígitos en color negro, o dos (2) letras y cuatro (4) dígitos según corresponda.
+- En la parte inferior llevará centrado el número "2017" con troquelado en alto relieve y entintado en color negro.
+
+![img-11.jpeg](img-11.jpeg)
+
+AUTORIDAD DEL TRANSITO Y TRANSPORTE TERRESTRE
+certifica que la anterior no fiel copia de su original
+
+Secretario General
+
+Panamá, 1 de ABRIL de 2016

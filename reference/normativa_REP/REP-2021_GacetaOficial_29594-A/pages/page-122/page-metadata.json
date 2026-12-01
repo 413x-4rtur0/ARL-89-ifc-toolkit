@@ -1,0 +1,111 @@
+{
+  "index": 121,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 407,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 551,
+      "topLeftY": 14,
+      "bottomRightX": 570,
+      "bottomRightY": 26,
+      "content": "122",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 102,
+      "bottomRightX": 508,
+      "bottomRightY": 163,
+      "content": "que la estructura existente cumpla los requisitos de resistencia a la fuerza sísmica del REP 2021 para construcciones nuevas, si la misma cumple con las siguientes condiciones:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 487,
+      "topLeftY": 59,
+      "bottomRightX": 563,
+      "bottomRightY": 137,
+      "content": "![img-93.jpeg](img-93.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-93.jpeg"
+    },
+    {
+      "topLeftX": 118,
+      "topLeftY": 179,
+      "bottomRightX": 508,
+      "bottomRightY": 348,
+      "content": "1. La adición cumple con los requisitos para nuevas estructuras.\n2. La adición no aumenta las fuerzas sísmicas en ningún elemento estructural de la estructura existente en más de un 10%, a menos que la capacidad del elemento sujeto al aumento de las fuerzas siga cumpliendo con el REP 2021.\n3. La adición no disminuye la resistencia sísmica de ningún elemento estructural de la estructura existente, a menos que la resistencia reducida sea igual o mayor que la requerida por el REP 2021.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 363,
+      "bottomRightX": 508,
+      "bottomRightY": 446,
+      "content": "**Alteraciones.** Se podrá realizar cualquier alteración en una estructura existente, siempre que la misma cumpla con los requisitos de diseño del REP 2021 y su efecto en la estructura existente cumpla con las siguientes condiciones",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 118,
+      "topLeftY": 462,
+      "bottomRightX": 508,
+      "bottomRightY": 566,
+      "content": "1. No se aumenta la fuerza sísmica en cualquier elemento estructural existente en más de un 10%.\n2. No se disminuye la resistencia de diseño de cualquier elemento estructural existente para resistir las fuerzas sísmicas en más de un 10%.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 581,
+      "bottomRightX": 508,
+      "bottomRightY": 664,
+      "content": "En el caso en que los efectos sobre la estructura existente no cumplan con los requisitos listados, toda la estructura deberá cumplir con las condiciones de diseño sísmico del REP 2021 para nuevas construcciones.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 697,
+      "bottomRightX": 390,
+      "bottomRightY": 709,
+      "content": "CAPÍTULO 15 - REMODELACIÓN DE ESTRUCTURAS EXISTENTES",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 478,
+      "topLeftY": 697,
+      "bottomRightX": 498,
+      "bottomRightY": 708,
+      "content": "108",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

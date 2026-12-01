@@ -1,0 +1,102 @@
+{
+  "index": 56,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 551,
+      "topLeftY": 14,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "57",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 472,
+      "topLeftY": 29,
+      "bottomRightX": 548,
+      "bottomRightY": 104,
+      "content": "![img-38.jpeg](img-38.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-38.jpeg"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 101,
+      "bottomRightX": 505,
+      "bottomRightY": 337,
+      "content": "(a) La caracterización de los parámetros de rigidez, resistencia y permeabilidad de todos los materiales en el sitio sobre el cual se construirá el muelle\n(b) La caracterización de la estructura geológica primaria y secundaria de cada material presente en el sitio.\n(c) La caracterización de los niveles freáticos y su variación estacional estimada.\n(d) La evaluación del potencial de licuación de suelo y diseño de un programa de mejoramiento de suelos.\n(e) La evaluación de la interacción entre el muelle, su fundación y las cargas ambientales anteriormente mencionadas.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 372,
+      "bottomRightX": 505,
+      "bottomRightY": 434,
+      "content": "Adicionalmente, el diseño geotécnico deberá tomar en consideración los efectos producidos por la interacción dinámica entre el agua, el suelo, la estructura y las embarcaciones.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 448,
+      "bottomRightX": 505,
+      "bottomRightY": 576,
+      "content": "Es de particular importancia incluir medidas para mitigar el fenómeno de socavación, el cual suele presentarse en pilotes debido a las zonas de turbulencia creadas por el paso del agua entre los mismos. También deberá tomar en cuenta la socavación producida por la interacción entre las propelas de embarcaciones con el fluido, lo cual produce una degradación del suelo marino cerca de atracaderos.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 590,
+      "bottomRightX": 505,
+      "bottomRightY": 653,
+      "content": "El programa de investigación del sitio para muelles deberá incluir tanto la realización de estudios geológicos y geofísicos, como también la realización de una campaña geotécnica.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 694,
+      "bottomRightX": 219,
+      "bottomRightY": 707,
+      "content": "CAPÍTULO 6 - GEOTECNIA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 479,
+      "topLeftY": 694,
+      "bottomRightX": 496,
+      "bottomRightY": 706,
+      "content": "43",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

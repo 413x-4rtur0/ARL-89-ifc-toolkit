@@ -1,0 +1,111 @@
+{
+  "index": 83,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "84",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 490,
+      "topLeftY": 46,
+      "bottomRightX": 569,
+      "bottomRightY": 125,
+      "content": "![img-65.jpeg](img-65.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-65.jpeg"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 102,
+      "bottomRightX": 504,
+      "bottomRightY": 141,
+      "content": "### 7.4.1.4 Hipótesis para la obtención de la resistencia de diseño a flexocompresión",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 157,
+      "bottomRightX": 505,
+      "bottomRightY": 239,
+      "content": "La determinación de las resistencias de secciones de cualquier forma sujetas a flexión, carga axial o una combinación de ambas, se efectuará con un criterio de resistencia a flexocompresión, con base en las hipótesis siguientes:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 256,
+      "bottomRightX": 505,
+      "bottomRightY": 533,
+      "content": "a) La mampostería se comporta como un material homogéneo.\nb) La distribución de deformaciones unitarias longitudinales en la sección transversal de un elemento es plana.\nc) Los esfuerzos de tensión son resistidos por el acero de refuerzo únicamente.\nd) Existe adherencia perfecta entre el acero de refuerzo vertical y el concreto o mortero de relleno que lo rodea.\ne) La sección falla cuando se alcanza en la mampostería la deformación unitaria máxima a compresión, la cual se tomará igual a 0.003.\nf) A menos que existan ensayos en elementos que permitan obtener una mejor determinación de la curva esfuerzo–deformación de la mampostería, ésta se supondrá lineal hasta la falla.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 539,
+      "bottomRightX": 505,
+      "bottomRightY": 599,
+      "content": "En muros con bloques huecos en las que no todas las celdas estén rellenas con mortero o concreto, se considerará el valor de f'm de las piezas huecas sin relleno en la zona a compresión.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 616,
+      "bottomRightX": 507,
+      "bottomRightY": 675,
+      "content": "Los muros sometidos a momentos flexionantes, perpendiculares a su plano podrán ser confinados o bien reforzados interiormente. En este último caso podrá determinarse la resistencia a flexocompresión",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 697,
+      "bottomRightX": 283,
+      "bottomRightY": 709,
+      "content": "CAPÍTULO 7 - LA VIVIENDA UNIFAMILIAR",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 484,
+      "topLeftY": 697,
+      "bottomRightX": 497,
+      "bottomRightY": 707,
+      "content": "70",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

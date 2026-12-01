@@ -1,0 +1,112 @@
+{
+  "index": 25,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 407,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 566,
+      "bottomRightY": 26,
+      "content": "26",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 100,
+      "bottomRightX": 505,
+      "bottomRightY": 139,
+      "content": "Las cargas de viento calculadas con el capítulo 6 del ASCE 7-05 son a nivel de servicio.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 478,
+      "topLeftY": 59,
+      "bottomRightX": 557,
+      "bottomRightY": 139,
+      "content": "![img-17.jpeg](img-17.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-17.jpeg"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 154,
+      "bottomRightX": 500,
+      "bottomRightY": 182,
+      "content": "Tabla 4.1 Valores mínimos de velocidades de viento para diseño y verificación de aceleraciones",
+      "confidenceScores": null,
+      "type": "caption"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 180,
+      "bottomRightX": 499,
+      "bottomRightY": 262,
+      "content": "|  Periodo de retorno (años) | Pacífico (Km/h) | Atlántico (Km/h)  |\n| --- | --- | --- |\n|  10 | 104.0 | 121.0  |\n|  20 | 113.0 | 133.9  |\n|  50 | 124.9 | 150.8  |\n|  100 | 133.9 | 163.4  |",
+      "confidenceScores": null,
+      "type": "table",
+      "tableId": null
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 294,
+      "bottomRightX": 505,
+      "bottomRightY": 334,
+      "content": "Podrán utilizarse valores mayores a los de la tabla 4.1, siempre que los mismos sean debidamente justificados.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 348,
+      "bottomRightX": 506,
+      "bottomRightY": 433,
+      "content": "Para evaluación de respuestas bajo acciones de viento en estado de servicio de estructuras de edificios de concreto o acero, con periodo de oscilación fundamental mayor que 1.0 segundo, se utilizará una relación de amortiguamiento no mayor de 2%.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 694,
+      "bottomRightX": 258,
+      "bottomRightY": 709,
+      "content": "CAPÍTULO 4 - CARGAS DE VIENTO",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 480,
+      "topLeftY": 694,
+      "bottomRightX": 499,
+      "bottomRightY": 708,
+      "content": "12",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

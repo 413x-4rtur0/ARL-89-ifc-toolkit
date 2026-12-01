@@ -1,0 +1,92 @@
+{
+  "index": 101,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "102",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 231,
+      "topLeftY": 103,
+      "bottomRightX": 376,
+      "bottomRightY": 122,
+      "content": "# CAPÍTULO 9 - ACERO",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 139,
+      "bottomRightX": 250,
+      "bottomRightY": 157,
+      "content": "# 9.1 Diseño Estructural",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 172,
+      "bottomRightX": 476,
+      "bottomRightY": 189,
+      "content": "El diseño estructural cumplirá con las siguientes especificaciones:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 205,
+      "bottomRightX": 507,
+      "bottomRightY": 692,
+      "content": "1. Especficación para Edificios de Acero Estructural (Specification for Structural Steel Buildings AISC 360-10), Instituto Americano de Construcción de Acero (AISC), 2010.\n2. Especficación para Uniones Estructurales Utilizando Pernos ASTM A325 o A490 (Specification for Structural Joints Using ASTM A325 or A490 Bolts), Instituto Americano de Construcción de Acero (AISC), 2010.\n3. Código de Práctica Estándar para Edificios y Puentes de Acero Estructural (Code of Standard Practice for Steel Buildings and Bridges), Instituto Americano de Construcción de Acero (AISC), 2010.\n4. Código para Soldadura Estructural - Acero AWS D1.1/D1.1M (D1.1/D1.1M:2020 Structural Welding Code - Steel).\n5. Especificaciones sismicas para edificios de estructura de acero (Seismic provision for structural steel building ANSI/AISC 341-10).\n6. Conexiones precalificadas para Marcos momento resistentes especials e intermedios para aplicaciones sismicas. (Prequalified Connections for Special and Intermediate Steel Moment Frames for Seismic Applications Including Supplement No. 1 and Supplement No. 2 ANSI/AISC 358-10).",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 697,
+      "bottomRightX": 200,
+      "bottomRightY": 709,
+      "content": "CAPÍTULO 9 - ACERO",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 484,
+      "topLeftY": 698,
+      "bottomRightX": 497,
+      "bottomRightY": 707,
+      "content": "88",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

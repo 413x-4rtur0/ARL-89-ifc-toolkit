@@ -1,0 +1,102 @@
+{
+  "index": 113,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "114",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 487,
+      "topLeftY": 57,
+      "bottomRightX": 563,
+      "bottomRightY": 135,
+      "content": "![img-87.jpeg](img-87.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-87.jpeg"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 102,
+      "bottomRightX": 507,
+      "bottomRightY": 140,
+      "content": "en 1,000 años a partir de los parámetros de aceleración espectral del REP 2021 y de los Mapas de Aceleración anexos al mismo.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 157,
+      "bottomRightX": 499,
+      "bottomRightY": 173,
+      "content": "# 14.5 Normas de Diseño para Obras de Infraestructura del Grupo 3",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 189,
+      "bottomRightX": 507,
+      "bottomRightY": 293,
+      "content": "El diseño de las obras de infraestructuras contenidas en el Grupo 3 estará basado en la aplicación del estado del arte en el diseño de la obra y de la aplicación de métodos racionales cumpliendo con verificar la aplicación de las normas existentes de acuerdo con el siguiente orden de importancia:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 311,
+      "bottomRightX": 507,
+      "bottomRightY": 659,
+      "content": "Reglamento Estructural Panameño 2021\n- Cargas de Diseño Minimas para Edificios y otheras Estructuras (Minimum Design Loads for Buildings and Other Structures) ASCE/SEI 7-05, excepto que la velocidad del viento y la acceleracion sismica seran las que se defineen en los Capitulos 4 y 5 del REP-2021.\n- Especillasiones AASHTO para el Diseño de Puentes LRFD (AASHTO LRFD Bridge Design Specifications, 8th Edition, 2017)\n- Estandares de Diseño de la American Society of Civil Engineers, ASCE.\n- Estandares de Diseño del American Concrete Institute, ACI, Ultima Version.\n- Estandares de Diseño del American Institute of Steel Construction, AISC, Ultima Version.\n- Otros documents de referencia (códigos, manuales de Diseño, specifications, entre它们) o recomendaciones de grupos de",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 695,
+      "bottomRightX": 262,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 14 - INFRAESTRUCTURA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 478,
+      "topLeftY": 696,
+      "bottomRightX": 497,
+      "bottomRightY": 707,
+      "content": "100",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

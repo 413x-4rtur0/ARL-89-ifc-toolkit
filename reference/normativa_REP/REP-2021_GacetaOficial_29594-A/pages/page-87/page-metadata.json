@@ -1,0 +1,120 @@
+{
+  "index": 86,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "87",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 475,
+      "topLeftY": 57,
+      "bottomRightX": 553,
+      "bottomRightY": 136,
+      "content": "![img-68.jpeg](img-68.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-68.jpeg"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 102,
+      "bottomRightX": 255,
+      "bottomRightY": 117,
+      "content": "# 7.4.2 Métodos de análisis",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 134,
+      "bottomRightX": 263,
+      "bottomRightY": 151,
+      "content": "# 7.4.2.1 Criterio general",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 168,
+      "bottomRightX": 507,
+      "bottomRightY": 316,
+      "content": "La determinación de las fuerzas y momentos internos en los muros se hará, en general, por medio de un análisis elástico de primer orden. En la determinación de las propiedades elásticas de los muros deberá considerarse que la mampostería no resiste tensiones en dirección normal a las juntas y se deberá emplear, por tanto, las propiedades de las secciones agrietadas y transformadas cuando dichas tensiones aparezcan.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 331,
+      "bottomRightX": 507,
+      "bottomRightY": 458,
+      "content": "El módulo de elasticidad del acero de refuerzo se determinará como se indica en el ACI 318-19. Para la mampostería, tanto el módulo de elasticidad como el módulo de cortante se tomarán como se indica en las Normas Técnicas Complementarias para Diseño y Construcción de Estructuras de Mampostería con Comentarios (Gaceta Oficial de la Ciudad de México No. 454). Para el concreto se usará el ACI 318-19.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 474,
+      "bottomRightX": 347,
+      "bottomRightY": 491,
+      "content": "# 7.4.2.2 Análisis por cargas verticales",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 506,
+      "bottomRightX": 507,
+      "bottomRightY": 676,
+      "content": "Para el análisis por cargas verticales se tomará en cuenta que en las juntas de los muros y los elementos de piso ocurren rotaciones locales debidas al aplastamiento del mortero. Por tanto, para muros que soportan losas de concreto monolíticas o prefabricadas, se supone que la junta tiene suficiente capacidad de rotación para que pueda considerarse que, para efectos de distribución de momentos en el nudo muro-losa, la rigidez a flexión fuera del plano de los muros es nula y que los muros sólo quedan cargados axialmente.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 696,
+      "bottomRightX": 283,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 7 - LA VIVIENDA UNIFAMILIAR",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 484,
+      "topLeftY": 696,
+      "bottomRightX": 497,
+      "bottomRightY": 706,
+      "content": "73",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

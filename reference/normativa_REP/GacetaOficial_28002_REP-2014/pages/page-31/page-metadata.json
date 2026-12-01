@@ -1,0 +1,92 @@
+{
+  "index": 30,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 39,
+      "topLeftY": 15,
+      "bottomRightX": 82,
+      "bottomRightY": 26,
+      "content": "No. 28002",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 223,
+      "topLeftY": 15,
+      "bottomRightX": 398,
+      "bottomRightY": 26,
+      "content": "Gaceta Oficial Digital, lunes 04 de abril de 2016",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 552,
+      "topLeftY": 15,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "31",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 275,
+      "topLeftY": 94,
+      "bottomRightX": 329,
+      "bottomRightY": 108,
+      "content": "## AVISOS",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 108,
+      "bottomRightX": 513,
+      "bottomRightY": 231,
+      "content": "AVISO. Para dar cumplimiento al Artículo 777 de Comercio e Industrias, se le comunica al público en general, la publicación de tres veces en la Gaceta Oficial que el señor **CARLAYS PINEDA**, con cédula No. 9-102-1106, con establecimiento comercial denominado **MINI SÚPER CHARITO**, ubicado en Las Palmas, corregimiento y distrito de Las Palmas, provincia de Veraguas, con aviso de operación No. 159728, le traspasa a la señora **ROSARIO OTERO RODRÍGUEZ**, con cédula No. 9-122-732. L. 208-9695826. Tercera publicación.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 245,
+      "bottomRightX": 513,
+      "bottomRightY": 367,
+      "content": "AVISO. Para dar cumplimiento al Artículo 777 de Comercio e Industrias, se le comunica al público en general, la publicación de tres veces en la Gaceta Oficial, que el señor **ABELINO CERRUD MATA**, con cédula No. 9-119-802, con establecimiento comercial denominado **CANTINA EL RETORNO**, ubicado en Pixvae, corregimiento de Pixvae, distrito de Las Palmas, provincia de Veraguas, con aviso de operación No. 174963, le traspasa a la señora **EDELINA MOJICA MONTILLA**, con cédula No. 9-175-12. L. 208-9695389. Tercera publicación.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 381,
+      "bottomRightX": 513,
+      "bottomRightY": 473,
+      "content": "AVISO DE DISOLUCIÓN. Por medio de la Escritura Pública No. 4,833 de 16 de marzo de 2016, de la Notaría Octava del Circuito de Panamá, registrada el 22 de marzo de 2016, al Folio 833897, Asiento 2, de la Sección de (Mercantil) del Registro Público de Panamá, con número de RUC 2629953-1-837897, ha sido disuelta la sociedad **“SOLENDER S.A.”**. L. 201-438876. Única publicación.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 487,
+      "bottomRightX": 513,
+      "bottomRightY": 579,
+      "content": "AVISO DE DISOLUCIÓN. Por medio de la Escritura Pública No. 4,835 de 16 de marzo de 2016, de la Notaría Octava del Circuito de Panamá, registrada el 22 de marzo de 2016, al Folio 823489, Asiento 2, de la Sección de (Mercantil) del Registro Público de Panamá, con número de RUC 2531551-1-823489, ha sido disuelta la sociedad **“SEROPAR S.A.”**. L. 201-438877. Única publicación.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 592,
+      "bottomRightX": 513,
+      "bottomRightY": 685,
+      "content": "AVISO DE DISOLUCIÓN. Por medio de la Escritura Pública No. 4,836 de 16 de marzo de 2016, de la Notaría Octava del Circuito de Panamá, registrada el 22 de marzo de 2016, al Folio 652337, Asiento 2, de la Sección de (Mercantil) del Registro Público de Panamá, con número de RUC 1524890-1-652337, ha sido disuelta la sociedad **“RAINDEW S.A.”**. L. 201-438878. Única publicación.",
+      "confidenceScores": null,
+      "type": "text"
+    }
+  ]
+}

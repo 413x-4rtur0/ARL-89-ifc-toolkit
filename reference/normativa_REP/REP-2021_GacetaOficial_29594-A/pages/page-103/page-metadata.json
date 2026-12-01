@@ -1,0 +1,138 @@
+{
+  "index": 102,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 407,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 551,
+      "topLeftY": 14,
+      "bottomRightX": 570,
+      "bottomRightY": 26,
+      "content": "103",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 50,
+      "bottomRightX": 531,
+      "bottomRightY": 128,
+      "content": "![img-77.jpeg](img-77.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-77.jpeg"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 102,
+      "bottomRightX": 272,
+      "bottomRightY": 118,
+      "content": "## 9.2 Acero formado en frío.",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 135,
+      "bottomRightX": 506,
+      "bottomRightY": 173,
+      "content": "El diseño estructural de acero formado en frío cumplirá con la siguiente especificación:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 134,
+      "topLeftY": 189,
+      "bottomRightX": 507,
+      "bottomRightY": 293,
+      "content": "*Especificación de Norte América para el Diseño de Miembros Estructurales de Acero Formado en Frío* (North American Specification for the Design of Cold-Formed Steel Structural Members), Instituto Americano de Hierro y Acero (AISI), edición de 2013.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 310,
+      "bottomRightX": 349,
+      "bottomRightY": 326,
+      "content": "## 9.3 Protección estructural contra fuego",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 343,
+      "bottomRightX": 506,
+      "bottomRightY": 382,
+      "content": "La resistencia al fuego de estructuras de acero estructural se hará según la siguiente norma:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 134,
+      "topLeftY": 397,
+      "bottomRightX": 508,
+      "bottomRightY": 456,
+      "content": "*Métodos estándar de cálculo para protección estructural contra el fuego* (Standard Calculation Methods for Structural Fire Protection), ASCE/SEI 29-05.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 474,
+      "bottomRightX": 288,
+      "bottomRightY": 491,
+      "content": "## 9.4 Combinaciones de Carga",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 506,
+      "bottomRightX": 507,
+      "bottomRightY": 545,
+      "content": "Para el diseño de las estructuras de acero, deberán utilizarse las combinaciones de cargas que se definen el el ASCE 7-05, capítulo 2.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 695,
+      "bottomRightX": 201,
+      "bottomRightY": 709,
+      "content": "CAPÍTULO 9 - ACERO",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 481,
+      "topLeftY": 695,
+      "bottomRightX": 498,
+      "bottomRightY": 708,
+      "content": "89",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

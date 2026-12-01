@@ -1,0 +1,228 @@
+{
+  "index": 24,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 39,
+      "topLeftY": 13,
+      "bottomRightX": 80,
+      "bottomRightY": 24,
+      "content": "No. 28002",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 221,
+      "topLeftY": 13,
+      "bottomRightX": 397,
+      "bottomRightY": 25,
+      "content": "Gaceta Oficial Digital, lunes 04 de abril de 2016",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 13,
+      "bottomRightX": 564,
+      "bottomRightY": 24,
+      "content": "25",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 191,
+      "topLeftY": 55,
+      "bottomRightX": 398,
+      "bottomRightY": 91,
+      "content": "# República de Panamá\nSuperintendencia de Bancos",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 224,
+      "topLeftY": 109,
+      "bottomRightX": 376,
+      "bottomRightY": 137,
+      "content": "RESOLUCIÓN SBP-0057-2016\n(de 2 de marzo de 2016)",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 195,
+      "topLeftY": 147,
+      "bottomRightX": 404,
+      "bottomRightY": 176,
+      "content": "EL SUPERINTENDENTE DE BANCOS,\nEn uso de sus facultades legales y,",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 248,
+      "topLeftY": 199,
+      "bottomRightX": 349,
+      "bottomRightY": 213,
+      "content": "CONSIDERANDO:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 234,
+      "bottomRightX": 518,
+      "bottomRightY": 286,
+      "content": "Que, GLOBAL BANK CORPORATION es una entidad bancaria autorizada para ejercer el negocio de Banca en o desde la República de Panamá, al amparo de una Licencia General, otorgada en su momento por la Comisión Bancaria Nacional, hoy Superintendencia de Bancos, mediante Resolución No. 4-94 de 3 de marzo de 1994;",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 295,
+      "bottomRightX": 524,
+      "bottomRightY": 369,
+      "content": "Que, GLOBAL BANK CORPORATION, en atención a lo establecido en el Numeral 2 del Artículo 58, de la Ley Bancaria, ha solicitado a esta Superintendencia autorización para llevar a cabo el traslado de su sucursal ubicada en el Centro Comercial Saavedra, Ave. De Las Américas y calle 9na., Distrito de Chorrera, Provincia de Panamá Oeste, hacia su nueva sede en el Centro Comercial Plaza Popular, Avenida de las Américas y Calle 4ta, Distrito de La Chorrera, Corregimiento Barrio Colón, Provincia de Panamá Oeste;",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 379,
+      "bottomRightX": 517,
+      "bottomRightY": 415,
+      "content": "Que, de conformidad con lo dispuesto en el Numeral 2, Literal I, del Artículo 16 de la Ley Bancaria, corresponde al Superintendente de Bancos autorizar el traslado de establecimientos bancarios y;",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 426,
+      "bottomRightX": 516,
+      "bottomRightY": 451,
+      "content": "Que, efectuados los análisis correspondientes, la solicitud de GLOBAL BANK CORPORATION no merece objeciones.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 264,
+      "topLeftY": 470,
+      "bottomRightX": 328,
+      "bottomRightY": 482,
+      "content": "RESUELVE:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 496,
+      "bottomRightX": 516,
+      "bottomRightY": 560,
+      "content": "ARTÍCULO ÚNICO: Autorizar a GLOBAL BANK CORPORATION el traslado de la Sucursal ubicada en el Centro Comercial Saavedra, Ave. De Las Américas y calle 9na., Distrito de La Chorrera, Provincia de Panamá Oeste, hacia su nueva sede en el Centro Comercial Plaza Popular, Avenida de las Américas y Calle 4ta., Distrito de La Chorrera, Corregimiento Barrio Colón, Provincia de Panamá Oeste.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 569,
+      "bottomRightX": 514,
+      "bottomRightY": 594,
+      "content": "FUNDAMENTO DE DERECHO: Artículo 16, Literal I, Numeral 2 y el Artículo 58, Numeral 2 de la Ley Bancaria.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 605,
+      "bottomRightX": 512,
+      "bottomRightY": 622,
+      "content": "Dada en la ciudad de Panamá, a los dos (2) días del mes de marzo de dos mil dieciséis (2016).",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 35,
+      "topLeftY": 640,
+      "bottomRightX": 294,
+      "bottomRightY": 656,
+      "content": "COMUNÍQUESE, PUBLÍQUESE Y CÚMPLASE.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 199,
+      "topLeftY": 683,
+      "bottomRightX": 389,
+      "bottomRightY": 698,
+      "content": "EL SUPERINTENDENTE DE BANCOS,",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 219,
+      "topLeftY": 698,
+      "bottomRightX": 418,
+      "bottomRightY": 795,
+      "content": "Ricardo G. Fernández D.",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 754,
+      "bottomRightX": 91,
+      "bottomRightY": 766,
+      "content": "/revp",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 793,
+      "bottomRightX": 216,
+      "bottomRightY": 894,
+      "content": "![img-26.jpeg](img-26.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-26.jpeg"
+    },
+    {
+      "topLeftX": 386,
+      "topLeftY": 829,
+      "bottomRightX": 545,
+      "bottomRightY": 855,
+      "content": "SUPERINTENDENCIA DE BANCOS\nSECRETARÍA DE DESPACHO",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 860,
+      "bottomRightX": 530,
+      "bottomRightY": 875,
+      "content": "Es fiel copia de su original",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 386,
+      "topLeftY": 876,
+      "bottomRightX": 543,
+      "bottomRightY": 906,
+      "content": "Secretaría de Despacho",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 386,
+      "topLeftY": 909,
+      "bottomRightX": 543,
+      "bottomRightY": 929,
+      "content": "Panamá, 14 de marzo de 2016",
+      "confidenceScores": null,
+      "type": "text"
+    }
+  ]
+}

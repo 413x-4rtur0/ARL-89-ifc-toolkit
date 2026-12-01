@@ -1,0 +1,120 @@
+{
+  "index": 55,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "56",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 487,
+      "topLeftY": 37,
+      "bottomRightX": 563,
+      "bottomRightY": 116,
+      "content": "![img-37.jpeg](img-37.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-37.jpeg"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 101,
+      "bottomRightX": 504,
+      "bottomRightY": 205,
+      "content": "(b) Dos perforaciones en la huella de un tanque con área de base mayor a 60 metros cuadrados. La finalidad de estas perforaciones es identificar si existe algún estrato inclinado que pueda formar un posible mecanismo de falla o de deformación excesiva en la estructura.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 212,
+      "bottomRightX": 504,
+      "bottomRightY": 249,
+      "content": "(c) Una perforación por cada 500 metros cuadrados de la base del tanque, para tanques de mayor tamaño.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 306,
+      "bottomRightX": 184,
+      "bottomRightY": 321,
+      "content": "# 6.8.4 Muelles",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 338,
+      "bottomRightX": 505,
+      "bottomRightY": 399,
+      "content": "El diseño geotécnico de fundaciones para muelles deberá tomar en consideración las fuerzas y movimientos producidos por los factores ambientales y antrópicos propios del sitio. Entre ellos están:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 416,
+      "bottomRightX": 351,
+      "bottomRightY": 545,
+      "content": "Viento\nSismo\n- Oleaje\nCorrientes marinas\n- Circulación de gruas y equipo pesado.\n- Impacto de buques",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 583,
+      "bottomRightX": 505,
+      "bottomRightY": 643,
+      "content": "El alcance trabajos de diseño y estudio geotécnico deberá ser consensuado por el equipo planificador del proyecto. Sin embargo, se requiere como mínimo:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 695,
+      "bottomRightX": 221,
+      "bottomRightY": 707,
+      "content": "CAPÍTULO 6 - GEOTECNIA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 483,
+      "topLeftY": 695,
+      "bottomRightX": 497,
+      "bottomRightY": 705,
+      "content": "42",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

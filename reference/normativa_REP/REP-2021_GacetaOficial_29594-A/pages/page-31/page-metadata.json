@@ -1,0 +1,128 @@
+{
+  "index": 30,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 564,
+      "bottomRightY": 26,
+      "content": "31",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 103,
+      "bottomRightX": 507,
+      "bottomRightY": 186,
+      "content": "Otras Estructuras (Minimum Design Loads for Buildings and Other Structures) ASCE/SEI 7-05. Se usará como referencia el Capítulo C19 de ASCE/SEI 7-05. Se debe hacer un estudio de la interacción cinemática de los pilotes cuando se considere necesario.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 202,
+      "bottomRightX": 489,
+      "bottomRightY": 218,
+      "content": "# 5.10 Procedimiento de clasificación de sitio para diseño sísmico",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 234,
+      "bottomRightX": 505,
+      "bottomRightY": 316,
+      "content": "El procedimiento de clasificación de sitio para diseño sísmico se determinará según el Capítulo 20 de Cargas de Diseño Mínimas para Edificios y Otras Estructuras (Minimum Design Loads for Buildings and Other Structures) ASCE/SEI 7-05.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 334,
+      "bottomRightX": 505,
+      "bottomRightY": 371,
+      "content": "# 5.11 Procedimientos de movimiento del terreno específico al sitio, para diseño sísmico",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 388,
+      "bottomRightX": 507,
+      "bottomRightY": 491,
+      "content": "Los procedimientos de movimiento del terreno específico al sitio, para diseño sísmico, se determinarán según el Capítulo 21 de Cargas de Diseño Mínimas para Edificios y Otras Estructuras (Minimum Design Loads for Buildings and Other Structures) ASCE/SEI 7-05. Se usará como referencia el Capítulo C21 de ASCE/SEI 7-05.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 508,
+      "bottomRightX": 487,
+      "bottomRightY": 524,
+      "content": "# 5.12 Mapas de aceleraciones espectrales para el diseño sísmico",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 540,
+      "bottomRightX": 505,
+      "bottomRightY": 599,
+      "content": "Los mapas de aceleraciones espectrales referidos en esta sección estarán disponibles en formato PDF en las oficinas de la Junta Técnica de Ingeniería y Arquitectura. Se contará con los siguientes mapas:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 617,
+      "bottomRightX": 507,
+      "bottomRightY": 678,
+      "content": "- Respuesta Espectral para Sismo Máximo Considerado para periodos cortos, Ss de 0.2 segundos (5% de amortiguamiento crítico), Clase de Sitio B.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 697,
+      "bottomRightX": 314,
+      "bottomRightY": 710,
+      "content": "CAPÍTULO 5 - REQUISITOS DE DISEÑO SÍSMICO",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 483,
+      "topLeftY": 698,
+      "bottomRightX": 496,
+      "bottomRightY": 708,
+      "content": "17",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

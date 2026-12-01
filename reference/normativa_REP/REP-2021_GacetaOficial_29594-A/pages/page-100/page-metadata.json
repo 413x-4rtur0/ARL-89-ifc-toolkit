@@ -1,0 +1,137 @@
+{
+  "index": 99,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "100",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 167,
+      "topLeftY": 102,
+      "bottomRightX": 441,
+      "bottomRightY": 122,
+      "content": "# CAPÍTULO 8 - CONCRETO ESTRUCTURAL",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 140,
+      "bottomRightX": 250,
+      "bottomRightY": 157,
+      "content": "# 8.1 Diseño estructural",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 172,
+      "bottomRightX": 407,
+      "bottomRightY": 188,
+      "content": "El diseño estructural cumplirá con la siguiente norma:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 133,
+      "topLeftY": 205,
+      "bottomRightX": 507,
+      "bottomRightY": 242,
+      "content": "Requisitos de Reglamento para Concreto Estructural, Instituto Americano del Concreto, ACI 318-19.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 260,
+      "bottomRightX": 349,
+      "bottomRightY": 276,
+      "content": "# 8.2 Protección estructural contra fuego",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 292,
+      "bottomRightX": 507,
+      "bottomRightY": 331,
+      "content": "La resistencia al fuego de estructuras de concreto estructural se hará según la siguiente norma:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 134,
+      "topLeftY": 347,
+      "bottomRightX": 508,
+      "bottomRightY": 408,
+      "content": "Métodos estándar de cálculo para protección estructural contra el fuego (Standard Calculation Methods for Structural Fire Protection), ASCE/SEI 29-05.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 424,
+      "bottomRightX": 247,
+      "bottomRightY": 439,
+      "content": "# 8.3 Control de calidad",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 456,
+      "bottomRightX": 508,
+      "bottomRightY": 626,
+      "content": "Los capítulos 3 y 5 del ACI 318-19, reglamentan el control de calidad de los materiales utilizados en el concreto estructural. Es necesario que este control de calidad lo realice un laboratorio de control independiente y certificado. Se recalca que este control es obligatorio en todos los materiales, acero y hormigones que se utilizan para hacer concreto estructural. Especial atención se debe dar a hormigones de columnas y muros cortantes con resistencias iguales o superiores a los 35 MPa (5,000.0 psi).",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 697,
+      "bottomRightX": 290,
+      "bottomRightY": 710,
+      "content": "CAPÍTULO 8 - CONCRETO ESTRUCTURAL",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 484,
+      "topLeftY": 697,
+      "bottomRightX": 498,
+      "bottomRightY": 708,
+      "content": "86",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

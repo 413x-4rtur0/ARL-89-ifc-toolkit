@@ -1,0 +1,92 @@
+{
+  "index": 116,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "117",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 133,
+      "topLeftY": 102,
+      "bottomRightX": 507,
+      "bottomRightY": 139,
+      "content": "sobre la estructura existente, dado que está físicamente unida a la misma.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 147,
+      "bottomRightX": 508,
+      "bottomRightY": 515,
+      "content": "- Alteraciones estrukturales. Una estrutura es alterada estructuralmente cuando algo de sus miembrs estrukturales es modificado.Esta alteracion可以更好 producirse cuando se eliminan o modifican secciones de vigas, columnas, muros de soporte u other elementos estrukturales, se abren huecos en los diafragmas, se refuerzan elementos estrukturales del systema de soporte sismo resistente y en general arialquier actuacion que se haga sobre la estructura o sus componentes. Internacional se consideran como alteracion estructural los cambios en las conditiones de terreno, que afecten las fundaciones o produzcan empujes laterales nuevos.\n- Cambio de Uso. Se da un cambio de uso, cuando la estrutura sea reclasificada a una categoria occupational de riesgo mayor, según la tabla 1.1 del ASCE 7-05.\n- Incremento de energia viva. Cuando se cambia la energia viva de talmania que la misma se incrementa en magnitud o en posicionamiento dentro de la estructura.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 531,
+      "bottomRightX": 186,
+      "bottomRightY": 546,
+      "content": "# 15.2 Alcance",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 563,
+      "bottomRightX": 507,
+      "bottomRightY": 647,
+      "content": "Este capítulo debe aplicarse al diseño y construcción de cambios y adiciones a estructuras existentes. También debe aplicarse a las estructuras que se vean sometidas a cambios de uso, tanto a nivel de cargas como a nivel de categoría ocupacional.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 695,
+      "bottomRightX": 388,
+      "bottomRightY": 709,
+      "content": "CAPÍTULO 15 - REMODELACIÓN DE ESTRUCTURAS EXISTENTES",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 478,
+      "topLeftY": 696,
+      "bottomRightX": 497,
+      "bottomRightY": 708,
+      "content": "103",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

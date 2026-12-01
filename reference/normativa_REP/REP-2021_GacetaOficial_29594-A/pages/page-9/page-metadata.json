@@ -1,0 +1,66 @@
+{
+  "index": 8,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 26,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 551,
+      "topLeftY": 14,
+      "bottomRightX": 560,
+      "bottomRightY": 26,
+      "content": "9",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 42,
+      "bottomRightX": 528,
+      "bottomRightY": 118,
+      "content": "![img-4.jpeg](img-4.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-4.jpeg"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 101,
+      "bottomRightX": 506,
+      "bottomRightY": 687,
+      "content": "5.9 Interacción suelo estructura para diseño sísmico ... 16\n5.10 Procedimiento de clasificación de sitio para diseño sísmico ... 17\n5.11 Procedimientos de movimiento del terreno específico al sitio, para diseño sísmico ... 17\n5.12 Mapas de aceleraciones espectrales para el diseño sísmico ... 17\n5.13 Periodo Largo ... 18\n5.14 Documentos de Referencia ... 18\nCAPÍTULO 6 - GEOTECNIA ... 19\n6.1 Alcance ... 19\n6.2 Exploración de Sitios ... 19\n6.3 Cimientos Superficiales ... 26\n6.4 Cimientos Profundos ... 28\n6.5 Estructuras de Retén ... 30\n6.6 Estabilidad de Taludes ... 32\n6.7 Exploración adicional relacionada a posibles amenazas geológicas en el sitio, en función de su Categoría de Diseño Sísmico ... 34\n6.8 Obras civiles de infraestructura ... 35\n6.8.1 Puentes y estructuras ... 36\n6.8.2 Represas ... 38\n6.8.3 Tanques ... 40\n6.8.4 Muelles ... 42\n6.8.5 Pavimento y alcantarillas viales ... 45\n6.8.6 Obras de tierra ... 46\n6.9 Contenido del Informe Geotécnico de Exploración de Sitios ... 48\nCAPÍTULO 7 - LA VIVIENDA UNIFAMILIAR ... 51\n7.1 Alcance y objetivos ... 51\n7.2 Definiciones ... 52\n7.2.1 Vivienda unifamiliar ... 52\n7.2.2 Construcción típica ... 52\n7.2.3 Muros o paredes ... 52\n7.2.3.1 Muros de mampostería reforzada ... 52\n7.2.3.2 Muros de mampostería confinada ... 53",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 485,
+      "topLeftY": 699,
+      "bottomRightX": 499,
+      "bottomRightY": 709,
+      "content": "vii",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "index": 130,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 568,
+      "bottomRightY": 26,
+      "content": "131",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 109,
+      "topLeftY": 70,
+      "bottomRightX": 499,
+      "bottomRightY": 85,
+      "content": "# Procedimiento para el Diseño Sísmico de Edificios Basado en Desempeño",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 102,
+      "bottomRightX": 203,
+      "bottomRightY": 118,
+      "content": "# 2. Introducción",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 130,
+      "bottomRightX": 507,
+      "bottomRightY": 162,
+      "content": "# 2.1. Diseño prescriptivo basado en el documento ASCE 7-05. Alcance y limitaciones.",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 171,
+      "bottomRightX": 507,
+      "bottomRightY": 254,
+      "content": "El diseño estructural en Panamá, desde 1984, es regulado por el Reglamento de Diseño Estructural de la República de Panamá (REP), un documento de provisiones para el diseño estructural basado en normativas de diseño sísmico estadounidenses. Su versión más reciente, REP-2021, adopta la norma ASCE/SEI 7-05 \"Minimum Design Loads for Buildings and Other Structures\" para el diseño sísmico de estructuras.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 263,
+      "bottomRightX": 507,
+      "bottomRightY": 359,
+      "content": "Los códigos sísmicos tradicionales estadounidenses, así como de otras regiones del mundo, contienen procedimientos prescriptivos de diseño sísmico basados en métodos de reducción de las fuerzas laterales. Es reconocido que la aplicación de estos métodos en el diseño de edificios flexibles puede resultar en formas estructurales inadecuadas, diseños costosos y, en algunos casos, en edificios que no presentarán un comportamiento adecuado durante sismos moderados o severos. Esto se debe a las siguientes razones:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 367,
+      "bottomRightX": 505,
+      "bottomRightY": 693,
+      "content": "1. Estos@c Rodrigos fueron desarrollados para ser aplicados en el diseño de edificios rigidos con estrucuraciones no apropiadas para la nuevo generation de edificios flexibles.\n2. Estos@codigos prescriben sistemas estrukturales que generalmente no resultan apropiados para garantizar un buen comportamento, y factibilidad economica para su uso en edificios flexibles.\n3. Las reglas sobre las cuales se basan thesec Rodrigos para edificios con alta menor a \\(49\\mathrm{m}\\) no son aplicables a edificios con alturas de \\(100\\mathrm{m}\\) o mayores.\n4. Estos@codigos reconocen la habilidad del systeme estructural para disipar la energia sismica mediante la action inelástica en secciones preseleccionadas del edificio (en las cuales exista una adecuada ductilidad), introduciendo factores de reduccion de las fuerzas elásticas (factores \"R\" en la norma estadounidense). Se analiza la estructura bajo conditiones elásticas para el diseño por resistencia, se aproxima la respuesta de desplazimiento lateral inelástico mediante factores de desplazimiento (factores \"Cd\" en la norma estadounidense), y se exige el detallado por ductilidad en todas las zonas probables de desarrollaraxonies inelásticas (puntos de formacion de articulaciones plácicas) durante el sismo de diseño. En terminos generales, este procedimiento no es apropiado, especially para edificios flexibles, ya que no se verifica la suposión basia de ductilidad, y no se toma en cuenta el efecto de los modos superiores de vibracion en la respuesta sismica.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 698,
+      "bottomRightX": 184,
+      "bottomRightY": 710,
+      "content": "REP-2021: Anexo 1",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 487,
+      "topLeftY": 700,
+      "bottomRightX": 495,
+      "bottomRightY": 709,
+      "content": "3",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

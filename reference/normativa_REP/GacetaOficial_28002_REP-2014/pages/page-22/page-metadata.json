@@ -1,0 +1,156 @@
+{
+  "index": 21,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 13,
+      "bottomRightX": 81,
+      "bottomRightY": 24,
+      "content": "No. 28002",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 221,
+      "topLeftY": 13,
+      "bottomRightX": 397,
+      "bottomRightY": 25,
+      "content": "Gaceta Oficial Digital, lunes 04 de abril de 2016",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 13,
+      "bottomRightX": 564,
+      "bottomRightY": 24,
+      "content": "22",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 39,
+      "bottomRightX": 180,
+      "bottomRightY": 61,
+      "content": "Página 4 de 6\nResolución SBP-0055-2016",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 94,
+      "bottomRightX": 524,
+      "bottomRightY": 153,
+      "content": "Que estos actos sucesivos, una vez cumplidos, durante el estado de Reorganización, facilitaron la organización operativa y tecnológica del Banco, permiten poder levantar el estado de reorganización, implementar el Plan de Reapertura y la entrega del Banco a sus nuevos controladores para la normalización de la atención al público en general;",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 158,
+      "bottomRightX": 524,
+      "bottomRightY": 224,
+      "content": "Que en su propuesta, CANAL BANK S.A. presentó un documento que constituye el Plan de Reapertura y Normalización de Operaciones para BANCO UNIVERSAL, S.A., que recibió la aprobación de esta Superintendencia mediante nota SBP-SG-N-1249-2016 de 17 de febrero de 2016, que incluye tópicos de importancia para depositantes y acreedores, entre ellos, principalmente:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 234,
+      "bottomRightX": 522,
+      "bottomRightY": 358,
+      "content": "1. Inicio de operaciones: Los nuevos controladores de BANCO UNIVERSAL, S.A. tomarán posesión de éste luego de levantada la medida de Reorganización. El Banco operará, no obstante, a puerta cerrada al público por un período muy corto de tiempo, para los ajustes necesarios.\n2. Apertura al público: Se ha propuesto y así se ha aceptado por esta Superintendencia el compromiso de los accionistas del Banco, de iniciar operaciones al público el día 1 de marzo de 2016, fecha a partir de la cual los clientes de BANCO UNIVERSAL, S.A. tendrán disponibilidad de sus recursos, según el siguiente cronograma:",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 363,
+      "bottomRightX": 411,
+      "bottomRightY": 384,
+      "content": "a. Depósitos a la Vista (Cuentas Corriente y Cuentas de Ahorros):",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 127,
+      "topLeftY": 391,
+      "bottomRightX": 521,
+      "bottomRightY": 526,
+      "content": "i. A partir del primer día de marzo del 2016 se continuará con el Plan de Liquidez implementado durante la Reorganización para los depósitos a la vista, ahora con una disponibilidad de quince mil balboas (B/.15,000.00) por cuenta.\nii. A partir del 1 de abril de 2016, el Banco incrementará mensualmente el monto a disponer por cuenta en veinte mil balboas (B/.20,000.00) adicionales.\niii. Esta disponibilidad se mantendrá por seis meses, hasta el mes de agosto de 2016, cuando se liberarán todas las restricciones a esos depósitos.\niv. Los depósitos a la vista que se pacten luego que reabra el Banco sus operaciones al público, no estarán sujetos a ninguna restricción, es decir, estarán cien por ciento (100%) a disposición del respectivo cliente.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 531,
+      "bottomRightX": 223,
+      "bottomRightY": 547,
+      "content": "b. Depósitos a Plazo Fijo:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 559,
+      "bottomRightX": 519,
+      "bottomRightY": 599,
+      "content": "La Junta de Reorganización, autorizada por la Superintendencia de Bancos, y con la aquiescencia de los nuevos propietarios de BANCO UNIVERSAL, S.A., comunicará a los clientes del Banco lo siguiente:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 597,
+      "bottomRightX": 519,
+      "bottomRightY": 717,
+      "content": "- Los depósitos pactados por un año o más, que vencieron en su plazo durante el período de Toma de Control Administrativo y Operativo y el período de Reorganización, se consideran prorrogados por el mismo plazo originalmente pactado, sin que esta prórroga exceda un año.\n- Los depósitos que vencieron en su plazo, durante el período Toma de Control Administrativo y Operativo y el período de Reorganización y que habían sido pactados por períodos menores al año, se consideran renovados automáticamente por el mismo plazo original pactado, tantas veces cuantas fuera necesarias hasta la culminación del período de Reorganización.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 725,
+      "bottomRightX": 517,
+      "bottomRightY": 764,
+      "content": "En ese sentido, los accionistas de BANCO UNIVERSAL, S.A. han propuesto y así se ha aceptado, atender a los clientes con Depósitos a Plazo Fijo según los siguientes criterios:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 123,
+      "topLeftY": 764,
+      "bottomRightX": 517,
+      "bottomRightY": 848,
+      "content": "i. Los depósitos vencidos entre la fecha en que se levanta la Reorganización y la fecha en la que efectivamente se abre el Banco al público, se hacen disponibles a los derechohabientes en la fecha en la que el Banco abre sus puertas al público.\nii. Los depósitos cuyos plazos vencen después de la fecha de apertura del Banco al público, estarán disponibles a los clientes en la fecha de su vencimiento.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 24,
+      "topLeftY": 805,
+      "bottomRightX": 127,
+      "bottomRightY": 916,
+      "content": "![img-23.jpeg](img-23.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-23.jpeg"
+    },
+    {
+      "topLeftX": 490,
+      "topLeftY": 881,
+      "bottomRightX": 527,
+      "bottomRightY": 926,
+      "content": "",
+      "confidenceScores": null,
+      "type": "signature"
+    }
+  ]
+}

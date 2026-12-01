@@ -1,0 +1,103 @@
+{
+  "index": 50,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 564,
+      "bottomRightY": 26,
+      "content": "51",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 482,
+      "topLeftY": 49,
+      "bottomRightX": 559,
+      "bottomRightY": 126,
+      "content": "![img-34.jpeg](img-34.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-34.jpeg"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 103,
+      "bottomRightX": 505,
+      "bottomRightY": 164,
+      "content": "práctica para determinar los asentamientos tolerables según el tipo de estructura. Estos criterios, son indicativos de que la estructura tendrá un desempeño aceptable.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 179,
+      "bottomRightX": 507,
+      "bottomRightY": 393,
+      "content": "Los asentamientos verticales en cimientos de puentes también pueden expresarse en términos de distorsión angular, la cual se define como el asentamiento diferencial dividido por la longitud del claro. Valores altos de distorsión angular entre fundaciones adyacentes pueden causar problemas asociados a la seguridad, manejabilidad y condiciones estéticas de la estructura. Por lo tanto, pueden requerirse medidas adicionales para limitar la magnitud de la distorsión angular. El AASHTO LRFD Bridge Design Specification limita la distorsión angular entre fundaciones adyacentes en puentes de un solo claro y claros continuos a 0.008 rad (1/125) y 0.004 rad (1/250), respectivamente.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 128,
+      "topLeftY": 538,
+      "bottomRightX": 482,
+      "bottomRightY": 577,
+      "content": "Tabla 6.8-1Asentamiento vertical permisible según tipo de estructura.",
+      "confidenceScores": null,
+      "type": "caption"
+    },
+    {
+      "topLeftX": 140,
+      "topLeftY": 592,
+      "bottomRightX": 471,
+      "bottomRightY": 667,
+      "content": "|  Tipo de estructura | Asentamiento vertical  |\n| --- | --- |\n|  Puentes, viaductos y pasos elevados con tablero isostático | 25 mm  |",
+      "confidenceScores": null,
+      "type": "table",
+      "tableId": null
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 697,
+      "bottomRightX": 221,
+      "bottomRightY": 709,
+      "content": "CAPÍTULO 6 - GEOTECNIA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 485,
+      "topLeftY": 697,
+      "bottomRightX": 497,
+      "bottomRightY": 706,
+      "content": "37",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

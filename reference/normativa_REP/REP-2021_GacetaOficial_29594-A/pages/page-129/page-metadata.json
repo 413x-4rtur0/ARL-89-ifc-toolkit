@@ -1,0 +1,92 @@
+{
+  "index": 128,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 552,
+      "topLeftY": 14,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "129",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 109,
+      "topLeftY": 69,
+      "bottomRightX": 499,
+      "bottomRightY": 85,
+      "content": "# Procedimiento para el Diseño Sísmico de Edificios Basado en Desempeño",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 118,
+      "topLeftY": 129,
+      "bottomRightX": 490,
+      "bottomRightY": 160,
+      "content": "# ANEXO 1: Procedimiento para el Diseño Sísmico de Edificios Basado en Desempeño",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 246,
+      "topLeftY": 170,
+      "bottomRightX": 361,
+      "bottomRightY": 185,
+      "content": "# REP - DSBD -2021",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 115,
+      "topLeftY": 195,
+      "bottomRightX": 507,
+      "bottomRightY": 638,
+      "content": "1. Antecedentes... 2\n2. Introducción... 3\n2.1. Diseño prescriptivo basado en el documento ASCE 7-05. Alcance y limitaciones... 3\n2.2. Aspectos relevantes y contenido del diseño por desempeño... 4\n2.3. ¿Por qué utilizar el Diseño Basado en Desempeño (DBD) en Panamá?... 5\n2.4. Requerimientos de Aplicación y Limitaciones del Procedimiento de Diseño Basado en Desempeño... 6\n2.5. Reflexiones finales... 7\n3. Demanda Sísmica... 9\n3.1. Espectro de respuesta a nivel de colapso MCE... 9\n3.2. Espectro de respuesta a nivel de servicio (SLE)... 9\n3.3. Registro de aceleraciones... 10\n4. Revisión externa del diseño estructural... 12\n4.1. Comité Revisor... 12\n4.2. Composición del Comité Revisor... 12\n4.3. Objetivo y alcance del proceso de revisión externa... 12\n5. Instrumentación Sísmica... 15\n5.1. Objetivos... 15\n5.2. Planeación de la instrumentación, revisiones, instalación y mantenimiento... 15\n5.3. Número mínimo de canales... 16\n5.4. Disposición de la instrumentación... 16\n5.5. Documentación... 16\n6. Requisitos para la determinación de la capacidad resistente en estructuras de hormigón... 17",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 699,
+      "bottomRightX": 185,
+      "bottomRightY": 710,
+      "content": "REP-2021: Anexo 1",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 489,
+      "topLeftY": 699,
+      "bottomRightX": 498,
+      "bottomRightY": 710,
+      "content": "1",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

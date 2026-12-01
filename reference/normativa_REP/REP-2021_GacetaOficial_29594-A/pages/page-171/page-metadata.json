@@ -1,0 +1,147 @@
+{
+  "index": 170,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 568,
+      "bottomRightY": 26,
+      "content": "171",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 191,
+      "topLeftY": 70,
+      "bottomRightX": 417,
+      "bottomRightY": 82,
+      "content": "Manual de Diseño de Puentes de la República de Panamá",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 482,
+      "topLeftY": 38,
+      "bottomRightX": 560,
+      "bottomRightY": 118,
+      "content": "![img-122.jpeg](img-122.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-122.jpeg"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 99,
+      "bottomRightX": 531,
+      "bottomRightY": 122,
+      "content": "hidráulicos y se repondrán los neoprenos armados. En caso necesario, se podrán incrementar daños estrictos.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 109,
+      "topLeftY": 128,
+      "bottomRightX": 531,
+      "bottomRightY": 310,
+      "content": "- Prevención de socavaciones y descalces potenciales en el cauce. Para ello, podrán aplicarse diferentes soluciones ensanches del cauce aguas arriba, colocación de losas de protección con rastrillos aguas arriba y aguas abajo de los pilares, colocación de macizos de hormigón adosados a las bases de las pilas y colocación de escolleras de protección en las pilas.\n- Reposición de los elementos funcionales en mal estado como juntas, barandillas, aceras, barreras, etc.\n- Recalce profundo de cimentaciones, si el daño es severo. Para ello, se podrán emplear diferentes técnicas como micropilotes, inyecciones, \"jetgrouting\", etc.\n- Recalce superficial alrededor de las zapatas descubiertas, añadiendo macizos de hormigón, escollera y losa de protección.\n- Inyecciones de grietas y fisuras presentes en la estructura mediante lechadas de cemento o resinas epoxi.\n- Refuerzo de secciones mediante añadidos adosados. Para ello, se verá la conveniencia de aplicar diferentes elementos como fibras de carbono, platabandas con adhesivos de resinas epoxi o re-crecidos del mismo material con conectores al elemento base.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 330,
+      "bottomRightX": 531,
+      "bottomRightY": 354,
+      "content": "A continuación, se detallan dos de las labores técnicas de reparación, antes mencionadas, que pueden requerir un mayor desarrollo la inyección de fisuras y grietas y la corrosión de las armaduras.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 373,
+      "bottomRightX": 336,
+      "bottomRightY": 387,
+      "content": "### 3.5.3.8 Trabajos de inyección de fisuras y grietas",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 390,
+      "bottomRightX": 516,
+      "bottomRightY": 425,
+      "content": "La reparación de grietas se realizará en función del tamaño alcanzado por las mismas. Por un lado, se considerarán las fisuras y pequeñas grietas con una directriz determinada y, por otro, las grietas importantes que pueden llevar o no una dirección dominante.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 430,
+      "bottomRightX": 516,
+      "bottomRightY": 452,
+      "content": "Las primeras suelen ser síntomas de un efecto de retracción de los morteros u hormigones. En ocasiones puede ser el comienzo de una patología más seria, por lo que requiere cierta observación.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 455,
+      "bottomRightX": 516,
+      "bottomRightY": 534,
+      "content": "En el segundo grupo, las grietas pueden estar producidas por empujes sobre la estructura. Si son importantes, pueden poner en riesgo la capacidad portante del puente y por tanto, debe identificarse su origen. El método empleado para regenerar una zona debilitada por los agrietamientos suele ser la inyección. Para grandes aberturas se emplea la lechada de cemento, mientras que para grietas de menor abertura se utilizan los sistemas de inyección de epoxi rígido, que se pueden aplicar en zonas secas o húmedas, excepto cuando la zona está saturada o bajo flujo de agua. Para esa última situación, se utilizan las resinas de poliéster especiales. El proceso de inyección es el siguiente:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 109,
+      "topLeftY": 539,
+      "bottomRightX": 516,
+      "bottomRightY": 627,
+      "content": "- Sellado de toda la grieta impidiendo la salida de la inyección.\n- Realización de los taladros de inyección a una distancia aproximadamente igual al espesor del revestimiento, donde se colocarán las boquillas de inyección.\n- Se realiza la inyección por la boquilla inferior hasta la aparición del producto por la boquilla siguiente. Se cambia la ubicación de esa boquilla y se tapona la anterior.\n- Las presiones oscilan entre 3 y 7 bares.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 647,
+      "bottomRightX": 531,
+      "bottomRightY": 672,
+      "content": "Las grietas o fisuras pueden debilitar o no la función estructural, pero en muchos casos permiten el paso de filtraciones de agua, que deteriora aún más el hormigón y provoca la corrosión en las armaduras.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 294,
+      "topLeftY": 709,
+      "bottomRightX": 314,
+      "bottomRightY": 720,
+      "content": "3-14",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

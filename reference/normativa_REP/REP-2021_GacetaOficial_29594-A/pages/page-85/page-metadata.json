@@ -1,0 +1,129 @@
+{
+  "index": 84,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 551,
+      "topLeftY": 14,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "85",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 480,
+      "topLeftY": 36,
+      "bottomRightX": 557,
+      "bottomRightY": 114,
+      "content": "![img-66.jpeg](img-66.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-66.jpeg"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 101,
+      "bottomRightX": 506,
+      "bottomRightY": 139,
+      "content": "tomando en cuenta el refuerzo vertical del muro, cuando la separación de este no exceda de seis veces el espesor de la mampostería del muro.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 155,
+      "bottomRightX": 321,
+      "bottomRightY": 172,
+      "content": "#### **7.4.1.5 Diseño de cimentaciones**",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 189,
+      "bottomRightX": 506,
+      "bottomRightY": 249,
+      "content": "Las cimentaciones de estructuras de mampostería se dimensionarán y detallarán de acuerdo con lo especificado en el Capítulo 6 – Geotecnia de este reglamento.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 265,
+      "bottomRightX": 507,
+      "bottomRightY": 478,
+      "content": "Los elementos de la cimentación deben diseñarse para que resistan los elementos mecánicos de diseño y las reacciones del terreno, de modo que las fuerzas y momentos se transfieran al suelo en que se apoyan, sin exceder la resistencia del suelo. Se deberán revisar los asentamientos máximos permisibles y sus efectos en la estructura. El refuerzo vertical de muros y otros elementos deberá extenderse dentro de los elementos de la cimentación, tales como zapatas, losas, vigas de piso, etc., y deberá anclarse de modo que pueda alcanzarse el esfuerzo especificado de cedencia en tensión. Los anclajes y largos de desarrollo deberán cumplir lo establecido en la norma ACI 318-19.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 493,
+      "bottomRightX": 507,
+      "bottomRightY": 598,
+      "content": "El refuerzo vertical podrá anclarse como barra recta o con dobleces a 90 grados. En este último caso, los dobleces se ubicarán cerca del fondo de la cimentación, con los tramos rectos orientados hacia el interior del elemento vertical y respetando los recubrimientos mínimos requeridos.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 615,
+      "bottomRightX": 384,
+      "bottomRightY": 631,
+      "content": "#### **7.4.1.6 Diseño de sistemas de piso y techo**",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 647,
+      "bottomRightX": 507,
+      "bottomRightY": 685,
+      "content": "Los sistemas de piso y techo de las estructuras de mampostería se deberán dimensionar y detallar de acuerdo con los criterios relativos a",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 695,
+      "bottomRightX": 282,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 7 - LA VIVIENDA UNIFAMILIAR",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 480,
+      "topLeftY": 695,
+      "bottomRightX": 497,
+      "bottomRightY": 707,
+      "content": "71",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

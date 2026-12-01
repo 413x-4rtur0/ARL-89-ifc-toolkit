@@ -1,0 +1,219 @@
+{
+  "index": 17,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 39,
+      "topLeftY": 12,
+      "bottomRightX": 80,
+      "bottomRightY": 24,
+      "content": "No. 28002",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 221,
+      "topLeftY": 12,
+      "bottomRightX": 397,
+      "bottomRightY": 25,
+      "content": "Gaceta Oficial Digital, lunes 04 de abril de 2016",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 12,
+      "bottomRightX": 564,
+      "bottomRightY": 24,
+      "content": "18",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 188,
+      "topLeftY": 61,
+      "bottomRightX": 400,
+      "bottomRightY": 110,
+      "content": "## República de Panamá\nSuperintendencia de Bancos",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 223,
+      "topLeftY": 125,
+      "bottomRightX": 375,
+      "bottomRightY": 153,
+      "content": "RESOLUCIÓN SBP-0045-2016\n(de 11 de febrero de 2016)",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 177,
+      "topLeftY": 163,
+      "bottomRightX": 421,
+      "bottomRightY": 192,
+      "content": "EL SUPERINTENDENTE DE BANCOS INTERINO,\nEn uso de sus facultades legales y,",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 252,
+      "topLeftY": 215,
+      "bottomRightX": 345,
+      "bottomRightY": 229,
+      "content": "### CONSIDERANDO:",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 256,
+      "bottomRightX": 521,
+      "bottomRightY": 309,
+      "content": "Que BANCO FICOHSA (PANAMÁ), S.A. es una entidad bancaria autorizada para ejercer el negocio de la Banca en o desde la República de Panamá, al amparo de una Licencia General otorgada por la Superintendencia de Bancos, mediante Resolución No. S.B.P. No. 162-2012 de 20 de diciembre de 2012;",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 318,
+      "bottomRightX": 526,
+      "bottomRightY": 400,
+      "content": "Que, BANCO FICOHSA (PANAMÁ), S.A. en atención a lo establecido en el Numeral 2 del Artículo 58 de la Ley Bancaria, solicitó a esta Superintendencia autorización para llevar a cabo el traslado de su casa Matriz actualmente ubicada en Costa del Este, Edificio Plaza Capital, piso 7, oficina 703, ciudad de Panamá, provincia de Panamá hacia su nueva sede que estará ubicada en Calle 50, Calle Nicanor de Obarrio y 65 E, corregimiento de San Francisco, provincia de Panamá, ciudad de Panamá, a partir del día 12 de febrero de 2016.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 409,
+      "bottomRightX": 526,
+      "bottomRightY": 451,
+      "content": "Que, de conformidad con lo dispuesto en el Numeral 2, Literal I, del Artículo 16 y el Artículo 58 de la Ley Bancaria, corresponde al Superintendente de Bancos autorizar el traslado de establecimientos bancarios y;",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 460,
+      "bottomRightX": 525,
+      "bottomRightY": 489,
+      "content": "Que, efectuados los análisis correspondientes, la solicitud de BANCO FICOHSA (PANAMÁ), S.A. no merece objeciones.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 264,
+      "topLeftY": 515,
+      "bottomRightX": 327,
+      "bottomRightY": 528,
+      "content": "### RESUELVE:",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 550,
+      "bottomRightX": 524,
+      "bottomRightY": 620,
+      "content": "ARTÍCULO ÚNICO: Autorizar a BANCO FICOHSA (PANAMÁ), S.A. a trasladar su casa Matriz actualmente ubicada en Costa del Este, edificio Plaza Capital, piso 7, oficina 703, ciudad de Panamá, provincia de Panamá hacia su nueva sede que estará ubicada en Calle 50, Calle Nicanor de Obarrio y 65 E, corregimiento de San Francisco, provincia de Panamá, ciudad de Panamá.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 628,
+      "bottomRightX": 524,
+      "bottomRightY": 656,
+      "content": "FUNDAMENTO DE DERECHO: Artículo 58, Numeral 2, y Artículo 16, Literal I, Numeral 2, de la Ley Bancaria.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 668,
+      "bottomRightX": 518,
+      "bottomRightY": 685,
+      "content": "- Dada en la ciudad de Panamá, a los once (11) días del mes de febrero de dos mil dieciséis (2016).",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 705,
+      "bottomRightX": 288,
+      "bottomRightY": 721,
+      "content": "COMUNÍQUESE, PUBLÍQUESE Y CÚMPLASE.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 172,
+      "topLeftY": 745,
+      "bottomRightX": 416,
+      "bottomRightY": 761,
+      "content": "EL SUPERINTENDENTE DE BANCOS INTERINO,",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 782,
+      "bottomRightX": 205,
+      "bottomRightY": 894,
+      "content": "![img-19.jpeg](img-19.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-19.jpeg"
+    },
+    {
+      "topLeftX": 228,
+      "topLeftY": 763,
+      "bottomRightX": 358,
+      "bottomRightY": 813,
+      "content": "Gustavo Adolfo Vela",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 796,
+      "bottomRightX": 554,
+      "bottomRightY": 821,
+      "content": "SUPERINTENDENCIA DE BANCOS\nSECRETARÍA DE DESPACHO",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 829,
+      "bottomRightX": 538,
+      "bottomRightY": 844,
+      "content": "Es fiel copia de su original",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 865,
+      "bottomRightX": 522,
+      "bottomRightY": 879,
+      "content": "Secretaría de Despacho",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 393,
+      "topLeftY": 884,
+      "bottomRightX": 550,
+      "bottomRightY": 904,
+      "content": "Panamá, 16 de marzo de 2016",
+      "confidenceScores": null,
+      "type": "text"
+    }
+  ]
+}

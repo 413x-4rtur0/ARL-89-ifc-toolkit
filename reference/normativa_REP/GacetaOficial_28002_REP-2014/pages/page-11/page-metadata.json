@@ -1,0 +1,102 @@
+{
+  "index": 10,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 13,
+      "bottomRightX": 80,
+      "bottomRightY": 24,
+      "content": "No. 28002",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 221,
+      "topLeftY": 13,
+      "bottomRightX": 397,
+      "bottomRightY": 24,
+      "content": "Gaceta Oficial Digital, lunes 04 de abril de 2016",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 13,
+      "bottomRightX": 563,
+      "bottomRightY": 24,
+      "content": "11",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 48,
+      "bottomRightX": 497,
+      "bottomRightY": 306,
+      "content": "- Para mayor estabilidad la placa tendrá un marco realizado que tendrá la misma altura y el mismo color que las demás partes en alto relieve.\n- En la esquina superior izquierda se ubicará como gráfico incorporado el más reciente logo de la Autoridad del Tránsito y Transporte Terrestre en color negro, con un diámetro de veinte milímetros (20 mm). Este gráfico formará parte integral del material reflectivo por lo que no será posible removerlo mediante el uso de métodos químicos o físicos sin destruir parcial o totalmente el material.\n- En la esquina inferior izquierda se ubicará como gráfico incorporado un diseño, que para las placas 2017 será el logo de la Línea 2 del Metro de Panamá, con un tamaño de doce (12) mm de alto por treinta y seis (36) mm de largo, en color negro. Este gráfico forma parte integral del material reflectivo por lo que será imposible removerlo a través de métodos físicos o químicos sin que el material reflectivo se dañe parcial o totalmente.\n- En la parte inferior derecha habrá una hendidura de veinticinco milímetros (25 mm) de alto por cuarenta y siete milímetros (47 mm) de ancho, para colocar una calcomanía de alta seguridad que indica el mes y año de validación.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 319,
+      "bottomRightX": 497,
+      "bottomRightY": 590,
+      "content": "**PLACAS DE BICICLETAS:** La placa (lata) será de cien punto cuatro milímetros (100.4 mm) de alto por doscientos uno punto cinco milímetros (201.5 mm) de largo, con las mismas características que la placa única de vehículos particulares en general, excepto los orificios, que serán redondos con un diámetro de ocho milímetros (8 mm) y estarán ubicados a cuarenta y siete punto cinco milímetros (47.5 mm) medidos desde los bordes laterales al centro de los orificios y diecisiete punto cinco milímetros (17.5 mm) medidos desde el borde superior al centro de los orificios, y que la franja que tendrá en su parte superior de color amarillo limón para el año 2017 tendrá una altura de veintitrés punto cinco milímetros (23.5 mm) y un ancho de ciento noventa y cinco milímetros (195 mm). El borde inferior de esta franja estará ubicado a veintisiete milímetros (27mm) medidos desde el borde superior de la placa y la misma estará centrada a lo ancho de la placa. El más reciente logo de la Autoridad del Tránsito y Transporte Terrestre igualmente será en color negro, pero a diferencia de la placa particular tendrá un diámetro de quince milímetros (15 mm). Este logo formará parte integral del material reflectivo por lo que será imposible removerlo a través de métodos físicos o químicos sin que el material reflectivo se dañe parcial o totalmente. Esta placa no tiene hendidura en su esquina inferior derecha.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 605,
+      "bottomRightX": 497,
+      "bottomRightY": 847,
+      "content": "**PLACAS DE MOTOCICLETAS:** La placa (lata) será de cien punto cuatro milímetros (100.4 mm) de alto por doscientos uno punto cinco milímetros (201.5 mm) de largo, con las mismas características que la placa única de vehículos particulares en general, excepto los orificios, que serán redondos con un diámetro de ocho milímetros (8 mm) y estarán ubicados a cuarenta y siete punto cinco milímetros (47.5 mm) medidos desde los bordes laterales al centro de los orificios y diecisiete punto cinco milímetros (17.5 mm) milímetros medidos desde el borde superior al centro de los orificios, y que la franja que tendrá en su parte superior de color amarillo limón para el año 2017, tendrá una altura de veintitrés punto cinco milímetros (23.5 mm) y un ancho de ciento noventa y cinco milímetros (195 mm). El borde inferior de esta franja estará ubicado a veintisiete milímetros (27 mm) medidos desde el borde superior de la placa y la misma estará centrada a lo ancho de la placa. El más reciente logo de la Autoridad del Tránsito y Transporte Terrestre igualmente será en color negro, pero a diferencia de la placa particular tendrá un diámetro de quince milímetros (15 mm). Este logo formará parte integral del material reflectivo por lo que será imposible removerlo a través de métodos",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 842,
+      "bottomRightX": 145,
+      "bottomRightY": 932,
+      "content": "![img-12.jpeg](img-12.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-12.jpeg"
+    },
+    {
+      "topLeftX": 261,
+      "topLeftY": 853,
+      "bottomRightX": 454,
+      "bottomRightY": 878,
+      "content": "AUTORIDAD DEL TRANSITO Y TRANSPORTE TERRESTRE\ncertificó que lo anterior es del copia de su original",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 261,
+      "topLeftY": 872,
+      "bottomRightX": 490,
+      "bottomRightY": 916,
+      "content": "Secretaría General",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 257,
+      "topLeftY": 918,
+      "bottomRightX": 454,
+      "bottomRightY": 934,
+      "content": "Panamá, 1 de Abril, De 2016",
+      "confidenceScores": null,
+      "type": "text"
+    }
+  ]
+}

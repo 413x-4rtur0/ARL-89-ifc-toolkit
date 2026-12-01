@@ -1,0 +1,164 @@
+{
+  "index": 7,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 559,
+      "bottomRightY": 26,
+      "content": "8",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 102,
+      "bottomRightX": 502,
+      "bottomRightY": 133,
+      "content": "1.9 Instrumentacion Sismica de Edificios 7\n1.10 Diseño bajo en desempo 8",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 142,
+      "bottomRightX": 502,
+      "bottomRightY": 157,
+      "content": "# CAPÍTULO 2 - CARGAS DE GRAVEDAD... 9",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 173,
+      "bottomRightX": 502,
+      "bottomRightY": 204,
+      "content": "2.1 Cargas Muertas 9\n2.2 Cargas Vivas 9",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 213,
+      "bottomRightX": 502,
+      "bottomRightY": 227,
+      "content": "# CAPÍTULO 3 - PRESIÓN HIDROSTÁTICA, CARGAS DE INUNDACIÓN Y",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 232,
+      "bottomRightX": 502,
+      "bottomRightY": 246,
+      "content": "# CARGAS DE LLUVIA... 10",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 261,
+      "bottomRightX": 502,
+      "bottomRightY": 310,
+      "content": "3.1 Presiones Hidrostáticas 10\n3.2 Cargas de Inundacion 10\n3.3 Cargas de Lluvia 10",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 319,
+      "bottomRightX": 502,
+      "bottomRightY": 334,
+      "content": "# CAPÍTULO 4 - CARGAS DE VIENTO... 11",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 350,
+      "bottomRightX": 502,
+      "bottomRightY": 410,
+      "content": "4.1 Procedimiento 11\n4.2 Velocidad basia de viento 11\n4.3 Limitaciones para las deformaciones producidas por lasaxonies de viento 13",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 414,
+      "bottomRightX": 502,
+      "bottomRightY": 461,
+      "content": "4.3.1 Deformacion en la parte superior del edificio 13\n4.3.2 Deriva 13\n4.3.3 Aceleracion maxima 13",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 472,
+      "bottomRightX": 503,
+      "bottomRightY": 486,
+      "content": "# CAPÍTULO 5 - REQUISITOS DE DISEÑO SÍSMICO... 14",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 502,
+      "bottomRightX": 503,
+      "bottomRightY": 533,
+      "content": "5.1 Criterios de diseño sismico 14\n5.2 Requisitos de diseño sismico paraestructuras de edificios 14",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 127,
+      "topLeftY": 536,
+      "bottomRightX": 503,
+      "bottomRightY": 549,
+      "content": "5.2.1 Cortante basal mínimo ... 14",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 553,
+      "bottomRightX": 503,
+      "bottomRightY": 680,
+      "content": "5.3 Requisitos de diseño sismico para componentes no estructurales 15\n5.4 Requisitos de diseño sismico según el tipo de material y requisitos de detalle 15\n5.5 Requisitos de diseño sismico paraestructuras distinctas a edificios 15\n5.6 Procedimientos para el historial de respuesta sismica 16\n5.7 Requisitos de diseño sismico paraestructuras sismicamente aisladas... 16\n5.8 Requisitos de diseño sismico paraestructuras con sistemas de amortiguamente 16",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 487,
+      "topLeftY": 699,
+      "bottomRightX": 497,
+      "bottomRightY": 707,
+      "content": "vi",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

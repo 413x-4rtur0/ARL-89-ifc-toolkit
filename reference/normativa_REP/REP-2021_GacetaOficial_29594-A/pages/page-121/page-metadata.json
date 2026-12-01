@@ -1,0 +1,111 @@
+{
+  "index": 120,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 551,
+      "topLeftY": 14,
+      "bottomRightX": 568,
+      "bottomRightY": 26,
+      "content": "121",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 101,
+      "bottomRightX": 508,
+      "bottomRightY": 161,
+      "content": "de la capacidad resistente, también debe incluir los requisitos mínimos sobre cuantías de acero, cantidad de estribos, espesores mínimos de secciones de acero, entre otras.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 474,
+      "topLeftY": 64,
+      "bottomRightX": 551,
+      "bottomRightY": 142,
+      "content": "![img-92.jpeg](img-92.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-92.jpeg"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 177,
+      "bottomRightX": 507,
+      "bottomRightY": 215,
+      "content": "### **15.3.3 Consideraciones especiales para la evaluación de las cargas sísmicas en la estructura.**",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 231,
+      "bottomRightX": 508,
+      "bottomRightY": 423,
+      "content": "El análisis estructural deberá realizarse con procedimientos que cumplan con el REP 2021 y el ASCE 7-05, incluyendo las disposiciones sísmicas. Las cargas y combinaciones de carga deberán ser las que especifica el REP 2021 y el ASCE 7-05. El análisis debe basarse en el modelo estructural definido con las condiciones reales como se indica en 15.3.1. Para la evaluación de los efectos de las adiciones, alteraciones y cambios de uso en la carga y la resistencia de los elementos estructurales, se deberá tomar en cuenta las siguientes condiciones:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 439,
+      "bottomRightX": 507,
+      "bottomRightY": 565,
+      "content": "**Adición estructuralmente independiente.** Cuando se haga una adición estructuralmente independiente, la misma deberá diseñarse para cumplir con el REP 2021, incluyendo los requisitos sísmicos estipulados en esta norma y en los códigos de diseño estructurales. Específicamente en estos casos, la estructura existente no requiere ser evaluada.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 581,
+      "bottomRightX": 507,
+      "bottomRightY": 687,
+      "content": "**Adición estructuralmente dependiente.** Cuando se haga una adición estructuralmente dependiente, tanto la adición como la estructura existente y cualquier alteración producida a dicha estructura, deberá cumplir con el REP 2021, incluyendo los requisitos sísmicos estipulados en esta norma y en los códigos de diseño estructurales. No se exigirá",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 695,
+      "bottomRightX": 389,
+      "bottomRightY": 709,
+      "content": "CAPÍTULO 15 - REMODELACIÓN DE ESTRUCTURAS EXISTENTES",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 476,
+      "topLeftY": 697,
+      "bottomRightX": 496,
+      "bottomRightY": 708,
+      "content": "107",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

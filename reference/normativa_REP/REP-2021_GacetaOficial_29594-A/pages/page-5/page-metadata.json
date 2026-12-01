@@ -1,0 +1,111 @@
+{
+  "index": 4,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 552,
+      "topLeftY": 15,
+      "bottomRightX": 560,
+      "bottomRightY": 26,
+      "content": "5",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 461,
+      "topLeftY": 46,
+      "bottomRightX": 537,
+      "bottomRightY": 125,
+      "content": "![img-2.jpeg](img-2.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-2.jpeg"
+    },
+    {
+      "topLeftX": 260,
+      "topLeftY": 102,
+      "bottomRightX": 342,
+      "bottomRightY": 119,
+      "content": "## Introducción",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 134,
+      "bottomRightX": 505,
+      "bottomRightY": 217,
+      "content": "El Reglamento de Diseño Estructural para la República de Panamá, versión 2021 (REP 2021) es el producto de un esfuerzo conjunto de los miembros del Comité Consultivo Permanente designado por la Junta Técnica de Ingeniería y Arquitectura de la República de Panamá.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 233,
+      "bottomRightX": 505,
+      "bottomRightY": 315,
+      "content": "El propósito fundamental del mismo es establecer una normativa moderna que considere el conocimiento que tenemos actualmente de las cargas que afectan las estructuras, de los nuevos materiales de construcción y de los últimos métodos de diseño.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 331,
+      "bottomRightX": 505,
+      "bottomRightY": 393,
+      "content": "Los requerimientos de carga y diseño se acceden a través de referencias a normas internacionales y de manera particular al ASCE/SEI 7-05.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 408,
+      "bottomRightX": 494,
+      "bottomRightY": 427,
+      "content": "Destacamos lo nuevo, lo que distingue a el REP 2021 del REP 2014:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 442,
+      "bottomRightX": 505,
+      "bottomRightY": 657,
+      "content": "- Se utilizan los mapas de aceleraciones espectrales para toda la República.\n- Se incluye una nueva versión del Capítulo 6: Geotecnia\n- Se actualizan las referencias a las versiones de las normas internacionales utilizadas como referencia.\n- Se completa la referencia al Procedimiento de Diseño por Desempeño.\n- Se actualiza el Capítulo 7, sobre la Vivienda Pequeña.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 484,
+      "topLeftY": 700,
+      "bottomRightX": 496,
+      "bottomRightY": 711,
+      "content": "iii",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

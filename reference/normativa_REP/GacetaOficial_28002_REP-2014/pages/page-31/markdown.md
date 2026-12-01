@@ -1,0 +1,11 @@
+## AVISOS
+
+AVISO. Para dar cumplimiento al Artículo 777 de Comercio e Industrias, se le comunica al público en general, la publicación de tres veces en la Gaceta Oficial que el señor **CARLAYS PINEDA**, con cédula No. 9-102-1106, con establecimiento comercial denominado **MINI SÚPER CHARITO**, ubicado en Las Palmas, corregimiento y distrito de Las Palmas, provincia de Veraguas, con aviso de operación No. 159728, le traspasa a la señora **ROSARIO OTERO RODRÍGUEZ**, con cédula No. 9-122-732. L. 208-9695826. Tercera publicación.
+
+AVISO. Para dar cumplimiento al Artículo 777 de Comercio e Industrias, se le comunica al público en general, la publicación de tres veces en la Gaceta Oficial, que el señor **ABELINO CERRUD MATA**, con cédula No. 9-119-802, con establecimiento comercial denominado **CANTINA EL RETORNO**, ubicado en Pixvae, corregimiento de Pixvae, distrito de Las Palmas, provincia de Veraguas, con aviso de operación No. 174963, le traspasa a la señora **EDELINA MOJICA MONTILLA**, con cédula No. 9-175-12. L. 208-9695389. Tercera publicación.
+
+AVISO DE DISOLUCIÓN. Por medio de la Escritura Pública No. 4,833 de 16 de marzo de 2016, de la Notaría Octava del Circuito de Panamá, registrada el 22 de marzo de 2016, al Folio 833897, Asiento 2, de la Sección de (Mercantil) del Registro Público de Panamá, con número de RUC 2629953-1-837897, ha sido disuelta la sociedad **“SOLENDER S.A.”**. L. 201-438876. Única publicación.
+
+AVISO DE DISOLUCIÓN. Por medio de la Escritura Pública No. 4,835 de 16 de marzo de 2016, de la Notaría Octava del Circuito de Panamá, registrada el 22 de marzo de 2016, al Folio 823489, Asiento 2, de la Sección de (Mercantil) del Registro Público de Panamá, con número de RUC 2531551-1-823489, ha sido disuelta la sociedad **“SEROPAR S.A.”**. L. 201-438877. Única publicación.
+
+AVISO DE DISOLUCIÓN. Por medio de la Escritura Pública No. 4,836 de 16 de marzo de 2016, de la Notaría Octava del Circuito de Panamá, registrada el 22 de marzo de 2016, al Folio 652337, Asiento 2, de la Sección de (Mercantil) del Registro Público de Panamá, con número de RUC 1524890-1-652337, ha sido disuelta la sociedad **“RAINDEW S.A.”**. L. 201-438878. Única publicación.

@@ -1,0 +1,93 @@
+{
+  "index": 9,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 13,
+      "bottomRightX": 80,
+      "bottomRightY": 24,
+      "content": "No. 28002",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 221,
+      "topLeftY": 13,
+      "bottomRightX": 397,
+      "bottomRightY": 24,
+      "content": "Gaceta Oficial Digital, lunes 04 de abril de 2016",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 13,
+      "bottomRightX": 564,
+      "bottomRightY": 24,
+      "content": "10",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 47,
+      "bottomRightX": 497,
+      "bottomRightY": 106,
+      "content": "que no será posible removerlas mediante el uso de métodos químicos o físicos sin destruir parcial o totalmente el material. Además no alteran los colores, el diseño, ni el grado de retro-reflexión de la lámina reflectiva y serán visibles en luz difusa diurna o luz retro-fijada por la noche.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 108,
+      "bottomRightX": 499,
+      "bottomRightY": 851,
+      "content": "- El diseño de dichas marcas será el logo más reciente de la Autoridad del Tránsito y Transporte Terrestre (ATTT) con un diámetro entre nueve (9) a dieciocho milímetros (18 mm).\n- Numeración de alta seguridad: en la parte superior derecha de cada placa habrá impreso de forma plana un número de serie consecutivo de ocho (8) dígitos. Esta numeración es parte integral del material reflectivo, por lo que no será posible removerla mediante el uso de métodos químicos o físicos sin destruir parcial o totalmente el material. Además no altera los colores de la placa, su diseño ni el grado de retro-reflectividad de la misma. La misma numeración de alta seguridad se repetirá en forma de un código de barras impreso en el reverso de cada placa, para permitir su identificación y/o procesamiento electrónico.\n- Holograma de seguridad: Cada placa contendrá al lado derecho de la nomenclatura y pegado de forma centrada (de tal forma que no obstruye la nomenclatura) una calcomanía holográfica de alta seguridad. No será posible retirar esta calcomanía holográfica de la placa sin que la misma se destruya. Al ser de uso exterior, el holograma estará protegido adecuadamente de las inclemencias del clima, resistiendo el impacto del medio ambiente, con la colocación de una sobre-lámina de protección transparente que excede el tamaño de la calcomanía holográfica por un máximo de tres milímetros (3 mm) de cada uno de sus lados. El holograma tendrá el mismo tiempo de vida que la placa, será de alta seguridad, de uso exclusivo de la República de Panamá y para prevenir las falsificaciones, su sistema de fabricación no estará disponible comercialmente, por lo cual contendrá efectos holográficos no creados con píxeles como nanotextos con una altura inferior a los treinta (30) micrones y animaciones difractivas con una resolución mayor a 10,000DPI (Dots Per Inch, puntos por pulgada), aparte de un efecto de polarización de inversión de contraste. Las dimensiones del holograma serán cinco milímetros (5 mm) de ancho por setenta milímetros (70 mm) de alto. Este holograma tendrá por lo menos cinco (5) efectos holográficos de seguridad y como parte de su diseño el más reciente logo de la Autoridad del Tránsito y Transporte Terrestre (ATTT), así como el año de validación de la placa.\n- Cada placa dispondrá de dos (2) orificios ovalados de seis milímetros (6 mm) de alto y trece milímetros (13 mm) de largo, ubicado a una distancia de trece milímetros (13 mm) medidos desde el borde superior de la placa y de cincuenta y seis milímetros (56 mm) medidos desde el borde lateral izquierdo y derecho de la placa hacia el borde de los orificios.\n- En la parte superior la placa tendrá una franja de color amarillo limón para el año 2017, con una altura de treinta y tres milímetros (33 mm) y un ancho de doscientos noventa y seis milímetros (296 mm). El borde inferior de esta franja estará ubicado a treinta y seis milímetros (36mm) medidos desde el borde superior de la placa y la misma estará centrada a lo ancho de la placa.\n- En la parte superior centrada y en alto relieve se leerá la palabra \"PANAMA\" en color negro.\n- En el centro de la placa de forma horizontal y en alto relieve, se leerá la nomenclatura de seis (6) dígitos en color negro, o dos (2) letras y cuatro (4) dígitos según corresponda.\n- En la parte inferior llevará centrado el número \"2017\" con troquelado en alto relieve y entintado en color negro.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 34,
+      "topLeftY": 824,
+      "bottomRightX": 130,
+      "bottomRightY": 916,
+      "content": "![img-11.jpeg](img-11.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-11.jpeg"
+    },
+    {
+      "topLeftX": 267,
+      "topLeftY": 848,
+      "bottomRightX": 458,
+      "bottomRightY": 872,
+      "content": "AUTORIDAD DEL TRANSITO Y TRANSPORTE TERRESTRE\ncertifica que la anterior no fiel copia de su original",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 253,
+      "topLeftY": 872,
+      "bottomRightX": 490,
+      "bottomRightY": 913,
+      "content": "Secretario General",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 261,
+      "topLeftY": 915,
+      "bottomRightX": 456,
+      "bottomRightY": 929,
+      "content": "Panamá, 1 de ABRIL de 2016",
+      "confidenceScores": null,
+      "type": "text"
+    }
+  ]
+}

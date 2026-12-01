@@ -1,0 +1,93 @@
+{
+  "index": 107,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "108",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 489,
+      "topLeftY": 69,
+      "bottomRightX": 568,
+      "bottomRightY": 148,
+      "content": "![img-82.jpeg](img-82.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-82.jpeg"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 102,
+      "bottomRightX": 404,
+      "bottomRightY": 119,
+      "content": "# CAPÍTULO 12 - ALUMINIO",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 139,
+      "bottomRightX": 247,
+      "bottomRightY": 154,
+      "content": "# 12.1 Diseño estructural",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 172,
+      "bottomRightX": 507,
+      "bottomRightY": 298,
+      "content": "El diseño estructural cumplirá con el Manual de Diseño de Aluminio (Aluminum Design Manual), 2020, de la Asociación de Aluminio, Inc. (Aluminum Association Inc). Las soldaduras estructurales deberán cumplir con el Código de Soldadura Estructural – Aluminio D1.2/D1.2M:2014 (D1.2/D1.2M:2014 Structural Welding Code – Aluminum)",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 696,
+      "bottomRightX": 218,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 12 - ALUMINIO",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 484,
+      "topLeftY": 696,
+      "bottomRightX": 497,
+      "bottomRightY": 706,
+      "content": "94",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

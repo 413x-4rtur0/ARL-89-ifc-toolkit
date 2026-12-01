@@ -1,0 +1,156 @@
+{
+  "index": 20,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 13,
+      "bottomRightX": 81,
+      "bottomRightY": 24,
+      "content": "No. 28002",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 221,
+      "topLeftY": 13,
+      "bottomRightX": 397,
+      "bottomRightY": 25,
+      "content": "Gaceta Oficial Digital, lunes 04 de abril de 2016",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 13,
+      "bottomRightX": 563,
+      "bottomRightY": 24,
+      "content": "21",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 40,
+      "bottomRightX": 177,
+      "bottomRightY": 61,
+      "content": "Página 3 de 6\nResolución SBP-0055-2016",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 82,
+      "bottomRightX": 520,
+      "bottomRightY": 116,
+      "content": "aproximadamente el 70% de las acciones de BANCO UNIVERSAL, S.A., en manos de los accionistas mayoritarios, sin menoscabo de la decisión final que se llegara a tomar;",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 120,
+      "bottomRightX": 522,
+      "bottomRightY": 179,
+      "content": "Que, CANAL BANK S.A. (BMF), en trámite de Licencia Bancaria General, logró en principio, un acuerdo sobre los términos del convenio sobre el traspaso de las acciones con los accionistas mayoritarios de BANCO UNIVERSAL, S.A., y en conjunto, presentaron a través de apoderados especiales, la solicitud de traspaso de acciones;",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 185,
+      "bottomRightX": 521,
+      "bottomRightY": 256,
+      "content": "Que completada la información requerida según el Acuerdo 1-2004, la Superintendencia de Bancos, el 23 de diciembre de 2015, expidió el Aviso Público del que trata el Artículo 9 del Acuerdo 1-2004, y que fuera publicado por los solicitantes (compradores) por tres días hábiles consecutivos en un diario de circulación nacional, haciendo saber la presentación de la solicitud de autorización de adquisición o transferencia de acciones;",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 262,
+      "bottomRightX": 520,
+      "bottomRightY": 328,
+      "content": "Que, surtidos los trámites de rigor, mediante Resolución SBP-0021-2016 de 21 de enero de 2016, la Superintendencia de Bancos otorgó a CANAL BANK, S.A. (BMF), Licencia Bancaria General, autorizó el cambio de su razón de CANAL BANK, S.A. (BMF) a CANAL BANK, S.A. y canceló y dejó sin efecto la Licencia Bancaria para Micro finanzas otorgada originalmente a CANAL BANK, S.A. (BMF);",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 339,
+      "bottomRightX": 519,
+      "bottomRightY": 425,
+      "content": "Que, cumplidos los requerimientos del Acuerdo 1-2004 sin que se presentaran objeciones respecto al traspaso de acciones, y habiéndose determinado además que, la sociedad compradora cumplía con los requisitos exigidos por la normativa bancaria vigente, esta Superintendencia, mediante Resolución SBP-0030-2016 de 25 de enero de 2016, autorizó la adquisición de cerca del 70% de las acciones de BANCO UNIVERSAL, S.A., en ese momento en poder de los accionistas mayoritarios del Banco, por parte de CANAL BANK, S.A.;",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 430,
+      "bottomRightX": 518,
+      "bottomRightY": 472,
+      "content": "Que, el período de la Reorganización de BANCO UNIVERSAL, S.A., según fuera prorrogado desde el 29 de octubre de 2015, mediante la Resolución SBP- 0162-2015 de 23 de octubre de 2015, vencía el 27 de enero de 2016;",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 482,
+      "bottomRightX": 518,
+      "bottomRightY": 575,
+      "content": "Que, en atención a lo anterior, esta Superintendencia, con fundamento en el numeral 3 del artículo 142 de la Ley Bancaria, consideró necesario extender el período de Reorganización de BANCO UNIVERSAL, S.A., por treinta (30) días adicionales a partir del 27 de enero de 2016, mediante la Resolución SBP-0031-2016 de 27 de enero de 2016, para dar tiempo: (i) al perfeccionamiento del traspaso de acciones, (ii) a la convocatoria de la Junta de Accionistas, (iii) a la designación de la Junta de Directores, y (iv) a la Inscripción en el Registro Público de la nueva Junta de Directores;",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 584,
+      "bottomRightX": 516,
+      "bottomRightY": 669,
+      "content": "Que, notificada y ejecutoriada la Resolución SBP-0030-2016 de 25 de enero de 2016, previamente citada, el día 4 de febrero de 2016 se perfeccionó la operación mediante la entrega de las acciones por parte de los vendedores (accionistas controladores de BANCO UNIVERSAL, S.A.) y el correspondiente pago parcial de las mismas por parte de los compradores (CANAL BANK, S.A.) según fuera pactado, haciéndose llegar a la Superintendencia, las correspondientes constancias debidamente notariadas;",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 675,
+      "bottomRightX": 515,
+      "bottomRightY": 806,
+      "content": "Que, considerando además que el párrafo final del artículo 149 de la Ley Bancaria que dispone que \"mientras dure el proceso de reorganización, la junta de accionistas del banco, sus directores, administración y apoderados quedarán inhabilitados para tomar decisiones...\" refiere a aquellos que gobernaban al Banco al momento en el que se asume la medida, la Superintendencia autorizó, mediante la Resolución SBP-0031-2016 ya mencionada, a la Junta de Reorganización a convocar a la nueva Junta de Accionistas del Banco para que, a su vez, ésta designara a los nuevos directores de BANCO UNIVERSAL, S.A., medida que viabilizaría la instalación de las nuevas autoridades del Banco, en atención al resultado del proceso de venta adelantado por la Junta de Reorganización, según les faculta el numeral 4 del artículo 145 de la Ley Bancaria;",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 816,
+      "bottomRightX": 514,
+      "bottomRightY": 859,
+      "content": "Que, designada la Junta Directiva del Banco, la Superintendencia autorizó la correspondiente inscripción en el Registro Público del Acto Corporativo que, ante a terceros, instaura al nuevo Controlador de BANCO UNIVERSAL, S.A.;",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 295,
+      "topLeftY": 830,
+      "bottomRightX": 398,
+      "bottomRightY": 944,
+      "content": "![img-22.jpeg](img-22.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-22.jpeg"
+    },
+    {
+      "topLeftX": 488,
+      "topLeftY": 879,
+      "bottomRightX": 530,
+      "bottomRightY": 932,
+      "content": "",
+      "confidenceScores": null,
+      "type": "signature"
+    }
+  ]
+}

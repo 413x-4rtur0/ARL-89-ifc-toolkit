@@ -1,0 +1,7 @@
+![img-23.jpeg](img-23.jpeg)
+
+Las exploraciones en sitio tienen por objeto obtener información confiable para producir diseños seguros, evaluar cualquier riesgo asociado al sitio de construcción y cumplir con los requisitos y especificaciones de la construcción. El proceso de exploración debe resultar en una caracterización integral del sitio. Esto incluye una evaluación de la distribución de materiales en el suelo, sus propiedades y su comportamiento bajo diversas condiciones y demandas externas. Además, brinda las bases para interpretar cualquier problema o discrepancia encontrada durante el periodo de construcción y durante la vida útil de la estructura.
+
+Como primer paso de una exploración, se debe recopilar la información geológica existente del área. Esto permitirá definir el origen de los materiales, lo cual es fundamental para determinar el alcance y metodología a utilizarse en la campaña de exploración. Con dicha campaña, se definen los tipos de suelos o rocas presentes en el sitio. Los suelos pueden ser sedimentarios (fluviales, marinos, terrestres) o residuales (producto de la descomposición de la roca en el sitio). Las rocas pueden ser ígneas (flujos de lava o depósitos de cenizas volcánicas), sedimentarias o metamórficas.
+
+Los procesos de exploración normalmente caracterizan las propiedades de una proporción muy pequeña de los materiales en sitio. Es por esto, que el entendimiento de los orígenes de los materiales y su geología ofrecen el mejor marco conceptual para planificar la exploración de un

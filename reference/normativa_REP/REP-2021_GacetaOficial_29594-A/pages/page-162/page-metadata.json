@@ -1,0 +1,165 @@
+{
+  "index": 161,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "162",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 192,
+      "topLeftY": 69,
+      "bottomRightX": 417,
+      "bottomRightY": 82,
+      "content": "Manual de Diseño de Puentes de la República de Panamá",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 482,
+      "topLeftY": 47,
+      "bottomRightX": 561,
+      "bottomRightY": 126,
+      "content": "![img-114.jpeg](img-114.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-114.jpeg"
+    },
+    {
+      "topLeftX": 478,
+      "topLeftY": 182,
+      "bottomRightX": 503,
+      "bottomRightY": 206,
+      "content": "### 3.",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 172,
+      "topLeftY": 209,
+      "bottomRightX": 510,
+      "bottomRightY": 258,
+      "content": "## *Mantenimiento, Rehabilitación y Reforzamiento de Puentes Existentes*",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 290,
+      "bottomRightX": 232,
+      "bottomRightY": 305,
+      "content": "### 3.1. Introducción y Alcance",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 323,
+      "bottomRightX": 533,
+      "bottomRightY": 371,
+      "content": "Las técnicas usadas para el reforzamiento, rigidización y reparación de puentes tienden a estar interrelacionadas entre sí. Por ejemplo, la rigidización de un miembro estructural de un puente normalmente resulta también en su reforzamiento. Para asegurar una interpretación común de los términos reforzamiento, rigidización y reparación, estos serán definidos en la siguiente sección.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 373,
+      "bottomRightX": 533,
+      "bottomRightY": 445,
+      "content": "El alcance del mantenimiento y la rehabilitación de puentes es el de ejecutar trabajos conservando las estructuras existentes y extender su vida útil. Los procedimientos y productos específicos de reparación, rehabilitación, reforzamiento y otras intervenciones, deberán ser seleccionados por el profesional idóneo, en consideración de condiciones específicas del puente, de estudios de patologías, análisis estructural, aplicabilidad de productos, sistemas y otros tratamientos. El profesional idóneo deberá coordinar con las autoridades pertinentes para asegurar que las medidas seleccionadas cumplan con los objetivos de la intervención.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 481,
+      "bottomRightX": 160,
+      "bottomRightY": 494,
+      "content": "### 3.2. Glosario",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 514,
+      "bottomRightX": 517,
+      "bottomRightY": 539,
+      "content": "Mantenimiento es el trabajo requerido para mantener un puente en su condición actual y para controlar el posible deterioro futuro.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 541,
+      "bottomRightX": 419,
+      "bottomRightY": 556,
+      "content": "Rehabilitación es el proceso de restaurar a un puente a su nivel de servicio original.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 558,
+      "bottomRightX": 517,
+      "bottomRightY": 582,
+      "content": "Reparación es el aspecto técnico de la rehabilitación. Es la acción que se toma para corregir daños o deterioros de una estructura o de un elemento de ella para llevarlo a su condición original.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 585,
+      "bottomRightX": 517,
+      "bottomRightY": 621,
+      "content": "Rigidización es cualquier técnica que mejora el comportamiento en servicio de un puente existente eliminando aspectos inadecuados en este nivel, como deflesiones excesivas, agrietamiento excesivo o vibraciones inaceptables.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 622,
+      "bottomRightX": 517,
+      "bottomRightY": 648,
+      "content": "Reforzamiento es el incremento de la capacidad de carga de un puente existente para llevarlo a un nivel de servicio mayor al que la estructura tiene previamente.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 296,
+      "topLeftY": 709,
+      "bottomRightX": 313,
+      "bottomRightY": 721,
+      "content": "---^{}[] 3-5",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

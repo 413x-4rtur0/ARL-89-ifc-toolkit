@@ -1,0 +1,174 @@
+{
+  "index": 155,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "156",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 195,
+      "topLeftY": 68,
+      "bottomRightX": 421,
+      "bottomRightY": 82,
+      "content": "Manual de Diseño de Puentes de la República de Panamá",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 479,
+      "topLeftY": 64,
+      "bottomRightX": 557,
+      "bottomRightY": 144,
+      "content": "![img-111.jpeg](img-111.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-111.jpeg"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 105,
+      "bottomRightX": 257,
+      "bottomRightY": 118,
+      "content": "#### 1.4.2. Estándares de Construcción",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 139,
+      "bottomRightX": 305,
+      "bottomRightY": 163,
+      "content": "Las siguientes normativas regulan los materiales y métodos constructivos permitidos.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 167,
+      "bottomRightX": 305,
+      "bottomRightY": 235,
+      "content": "Cuando no se indique la versión de la normativa (código, guía o reglamento), se utilizará la última versión a la fecha de entrada en vigor de este reglamento. Se deberán utilizar todas las adendas y fe de exata disponibles para cada referencia, incluyendo aquellas escritas posterior a la emisión de este manual.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 238,
+      "bottomRightX": 305,
+      "bottomRightY": 274,
+      "content": "En caso de conflictos con otras referencias y normativas, los criterios del AASHTO prevalecerán sobre los criterios de las otras normativas.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 277,
+      "bottomRightX": 305,
+      "bottomRightY": 303,
+      "content": "Las siguientes normativas se considerarán como parte integral de este documento.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 322,
+      "bottomRightX": 287,
+      "bottomRightY": 359,
+      "content": "AASHTO - American Association of State Highway and Transportation Officials",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 122,
+      "topLeftY": 364,
+      "bottomRightX": 303,
+      "bottomRightY": 390,
+      "content": "- AASHTO LRFD Bridge Construction Specifications, 4ta Edición (2017)",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 394,
+      "bottomRightX": 282,
+      "bottomRightY": 418,
+      "content": "ASTM - ASTM International AWS - American Welding Society",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 122,
+      "topLeftY": 423,
+      "bottomRightX": 303,
+      "bottomRightY": 503,
+      "content": "- D1.1/D1.1M Structural Welding Code, Edición 2020\n- D1.4/D1.4M Structural Welding Code-Reinforcing Steel, Edición 2018\n- D1.5/D1.5M Bridge Welding Code, Edición 2020",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 508,
+      "bottomRightX": 282,
+      "bottomRightY": 523,
+      "content": "MOP - Ministerio de Obras Públicas",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 122,
+      "topLeftY": 528,
+      "bottomRightX": 303,
+      "bottomRightY": 574,
+      "content": "- Manual de Especificaciones Técnicas generales para la Construcción y Rehabilitación de Carreteras y Puentes del MOP (ETs)",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 588,
+      "bottomRightX": 305,
+      "bottomRightY": 658,
+      "content": "A menos que se especifique lo contrario, las Especificaciones sobre Materiales mencionadas en el presente documento se refieren a las Especificaciones Normalizadas sobre Materiales Utilizados en Aplicaciones de Transporte y Métodos de Muestreo y Ensayo (ASTM) de AASHTO.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 300,
+      "topLeftY": 709,
+      "bottomRightX": 318,
+      "bottomRightY": 721,
+      "content": "1-5",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

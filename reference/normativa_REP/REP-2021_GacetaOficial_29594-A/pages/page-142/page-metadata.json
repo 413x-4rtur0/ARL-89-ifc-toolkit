@@ -1,0 +1,120 @@
+{
+  "index": 141,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "142",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 68,
+      "bottomRightX": 498,
+      "bottomRightY": 84,
+      "content": "# Procedimiento para el Diseño Sísmico de Edificios Basado en Desempeño",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 39,
+      "bottomRightX": 537,
+      "bottomRightY": 118,
+      "content": "![img-101.jpeg](img-101.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-101.jpeg"
+    },
+    {
+      "topLeftX": 118,
+      "topLeftY": 100,
+      "bottomRightX": 507,
+      "bottomRightY": 296,
+      "content": "8. Revisión de los resultados del análisis estructural y la determinación del cumplimiento de la respuesta calculada con los criterios aprobados de aceptación.\n9. Revisión del Diseño y detallado de los componentes estructurales.\n10. Dibujos, especificaciones, control de calidad, aseguramiento de calidad e indicaciones para la inspección como parte de los documentos de contrato.\n11. Especificaciones y revisión de la instrumentación sísmica.\n12. Cualquier otra consideración que sea identificada como necesaria para lograr los objetivos de desempeño establecidos.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 322,
+      "bottomRightX": 506,
+      "bottomRightY": 363,
+      "content": "En la mayoría de los casos, la revisión se limita al diseño sísmico, aunque el diseño para viento y deformaciones (específicamente, los límites de desplazamiento lateral para condiciones de servicio).",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 385,
+      "bottomRightX": 506,
+      "bottomRightY": 450,
+      "content": "El diseño de un edificio solo para las combinaciones de cargas de gravedad se excluye generalmente de la revisión externa. Sin embargo, la consideración de los elementos que resisten cargas de gravedad para compatibilidad de fuerzas y deformaciones al momento que la estructura responde a los movimientos del suelo se deberá incluir en el alcance.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 472,
+      "bottomRightX": 506,
+      "bottomRightY": 513,
+      "content": "La respuesta sísmica de los elementos no estructurales que puedan representar amenazas a la seguridad también se deberá incluir, para asegurar que los anclajes apropiados para considerar las deformaciones han sido suministrados.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 533,
+      "bottomRightX": 506,
+      "bottomRightY": 573,
+      "content": "El alcance de la revisión puede ser expandido para incluir la revisión de otros aspectos del edificio incluyendo diseño contra viento y elementos no estructurales críticos, si las partes lo consideran necesario.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 695,
+      "bottomRightX": 185,
+      "bottomRightY": 709,
+      "content": "REP-2021: Anexo 1",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 479,
+      "topLeftY": 695,
+      "bottomRightX": 496,
+      "bottomRightY": 709,
+      "content": "14",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

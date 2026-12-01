@@ -1,0 +1,219 @@
+{
+  "index": 154,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "155",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 192,
+      "topLeftY": 69,
+      "bottomRightX": 417,
+      "bottomRightY": 81,
+      "content": "Manual de Diseño de Puentes de la República de Panamá",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 477,
+      "topLeftY": 53,
+      "bottomRightX": 556,
+      "bottomRightY": 131,
+      "content": "![img-110.jpeg](img-110.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-110.jpeg"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 106,
+      "bottomRightX": 282,
+      "bottomRightY": 140,
+      "content": "AASHTO - American Association of State Highway and Transportation Officials",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 144,
+      "bottomRightX": 298,
+      "bottomRightY": 442,
+      "content": "- AASHTO LRFD Bridge Design Specification, 9th Edición (2020)\n- AASHTO Drainage Manual, 1st Edición (2014)\n- Construction Handbook for Bridge Temporary Works, 2nd Edición (2017)\n- Guide Specifications for LRFD Seismic Bridge Design, 2nd Edición (2011)\n- Guide Specification for Seismic Isolation Design, 4th Edición (2014)\n- LRFD Guide Specification for Design of Pedestrian Bridges, 2nd Edición (2015)\n- Manual for Assessing Safety Hardware (MASH), 2nd Edición (2016)\n- Roadside Design Guide, 4th Edición (2011)\n- The Manual for Bridge Evaluation, 3rd Edición (2018)\n- LRFD Specifications for Structural Supports for Highway Signs, Luminaires, and Traffic Signals, 1st Edición (2015)\n- AASHTO LRFD Road Tunnel Design and Construction Guide Specifications, 1st Edición (2017)",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 447,
+      "bottomRightX": 255,
+      "bottomRightY": 458,
+      "content": "ACI - American Concrete Institute",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 465,
+      "bottomRightX": 297,
+      "bottomRightY": 488,
+      "content": "- ACI 318M-19 Building Code Requirements for Structural Concrete, capítulo 17",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 494,
+      "bottomRightX": 286,
+      "bottomRightY": 516,
+      "content": "AREMA - American Rail Engineering and Maintenance Association",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 532,
+      "bottomRightX": 297,
+      "bottomRightY": 553,
+      "content": "- AREMA Manual for Railway Engineering, Edición 2019",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 561,
+      "bottomRightX": 251,
+      "bottomRightY": 582,
+      "content": "NFPA - National Fire Protection Association",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 588,
+      "bottomRightX": 297,
+      "bottomRightY": 622,
+      "content": "- FPA 502 Standard for Road Tunnels, Bridges, and Other Limited Access Highways, Edición 2020",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 338,
+      "topLeftY": 106,
+      "bottomRightX": 499,
+      "bottomRightY": 129,
+      "content": "AISC - American Institute of Steel Construction",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 349,
+      "topLeftY": 136,
+      "bottomRightX": 529,
+      "bottomRightY": 188,
+      "content": "- ANSI/AISC 360 Specification for Structural Steel Buildings\n- ANSI/AISC 341 Seismic Provisions for Structural Steel Buildings",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 338,
+      "topLeftY": 193,
+      "bottomRightX": 497,
+      "bottomRightY": 217,
+      "content": "ASCE - American Society of Civil Engineers",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 349,
+      "topLeftY": 217,
+      "bottomRightX": 528,
+      "bottomRightY": 239,
+      "content": "- ASCE 7 Minimum Design Loads for Buildings and Other Structures",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 338,
+      "topLeftY": 245,
+      "bottomRightX": 470,
+      "bottomRightY": 268,
+      "content": "FHWA - Federal Highway Administration",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 338,
+      "topLeftY": 274,
+      "bottomRightX": 504,
+      "bottomRightY": 286,
+      "content": "IES - Illuminating Engineering Society",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 349,
+      "topLeftY": 292,
+      "bottomRightX": 528,
+      "bottomRightY": 316,
+      "content": "- RP-8-18 - Design Of Roadway Facility Lighting (2018)",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 338,
+      "topLeftY": 321,
+      "bottomRightX": 491,
+      "bottomRightY": 332,
+      "content": "PTI - Post-Tensioned Institute",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 349,
+      "topLeftY": 339,
+      "bottomRightX": 528,
+      "bottomRightY": 419,
+      "content": "- Recommendations for Pre-Stressed Rock and Soil Anchors\n- Recommendations for Stay Cable Design, Testing and Installation\n- Specification for routing of Post-Tensioned Structures",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 297,
+      "topLeftY": 710,
+      "bottomRightX": 312,
+      "bottomRightY": 720,
+      "content": "1-4",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "index": 31,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 39,
+      "topLeftY": 15,
+      "bottomRightX": 83,
+      "bottomRightY": 28,
+      "content": "No. 28002",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 222,
+      "topLeftY": 15,
+      "bottomRightX": 399,
+      "bottomRightY": 28,
+      "content": "Gaceta Oficial Digital, lunes 04 de abril de 2016",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 551,
+      "topLeftY": 15,
+      "bottomRightX": 567,
+      "bottomRightY": 28,
+      "content": "32",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 93,
+      "bottomRightX": 514,
+      "bottomRightY": 187,
+      "content": "AVISO DE DISOLUCIÓN. Por medio de la Escritura Pública No. 4,834 de 16 de marzo de 2016, de la Notaría Octava del Circuito de Panamá, registrada el 22 de marzo de 2016, al Folio 761393, Asiento 2, de la Sección de (Mercantil) del Registro Público de Panamá, con número de RUC 2127706-1-761393, ha sido disuelta la sociedad **“PARWELL S.A.”**. L. 201-438879. Única publicación.",
+      "confidenceScores": null,
+      "type": "text"
+    }
+  ]
+}

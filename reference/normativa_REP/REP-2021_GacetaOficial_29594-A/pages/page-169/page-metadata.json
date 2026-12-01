@@ -1,0 +1,92 @@
+{
+  "index": 168,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "169",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 192,
+      "topLeftY": 68,
+      "bottomRightX": 417,
+      "bottomRightY": 81,
+      "content": "Manual de Diseño de Puentes de la República de Panamá",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 98,
+      "bottomRightX": 497,
+      "bottomRightY": 122,
+      "content": "se comprueba en qué situación se encuentra el puente. Para puentes con importantes problemas de cimentación, sea necesario realizar también un estudio geotécnico con objeto de identificar las posibles causas de estos daños.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 141,
+      "bottomRightX": 232,
+      "bottomRightY": 154,
+      "content": "### 3.5.3.5 Inspección de visual",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 158,
+      "bottomRightX": 531,
+      "bottomRightY": 194,
+      "content": "Las visitas de inspección constituyen la base para el diagnóstico y determinación del estado actual de la estructura. Además, sirven para confirmar los datos de proyecto original y conocer si se han realizado ampliaciones posteriores, reparaciones, etc. En el reconocimiento \"in situ\" se persiguen los siguientes objetivos",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 215,
+      "bottomRightX": 532,
+      "bottomRightY": 702,
+      "content": "- • Obtener la geometría del puente y confirmar con los datos del Proyecto (si éste está disponible). Confirmar o reconocer el esquema estructural general (apoyos, uniones y juntas).\n- • Determinar el estado general del puente mediante la identificación de los daños presentes y la valoración del alcance de estos últimos.\n- • Determinar el estado de la cimentación (existencia de movimientos apreciables en ésta o en el resto de la superestructura).\n- • Determinar el estado del cauce en la proximidad de las pilas (presencia de aterramientos y/o socavaciones).\n- • Analizar la existencia de defectos superficiales (manchas, eflorescencias, etc.) y/o filtraciones, así como zonas de invasión de vegetación.\n- • Determinar el estado del sistema de drenaje del tablero.\n- • Comprobar la existencia de agrietamientos y/o fisuras de los elementos del puente (estimación de las aberturas).\n- • Detectar la presencia de carbonatación de la estructura o corrosión en armaduras (estimación de recubrimientos y permeabilidad del hormigón).\n- • Detectar deformaciones excesivas e identificar el estado de los aparatos de apoyo.\n- • Decidir si es necesaria la realización de tareas complementarias al reconocimiento de visu (realización de ensayos, extracción de catas en puntos estratégicos, etc.)\n- • Fijar la estrategia de la reparación en cuanto a accesos, encofrados y apeos, zona de acopios, etc. Si después del reconocimiento en campo se determina la necesidad de llevar a cabo pruebas que permitan obtener información más específica sobre el estado y las condiciones a las que está sometido el puente, se podrán realizar dos tipos de ensayos no destructivos y destructivos.\n- • Confirmar o reconocer el esquema estructural general (apoyos, uniones y juntas).\n- • Determinar el estado general del puente mediante la identificación de los daños presentes y la valoración del alcance de estos últimos.\n- • Determinar el estado de la cimentación (existencia de movimientos apreciables en ésta o en el resto de la superestructura).\n- • Determinar el estado del cauce en la proximidad de las pilas (presencia de aterramientos y/o socavaciones).\n- • Analizar la existencia de defectos superficiales (manchas, eflorescencias, etc.) y/o filtraciones, así como zonas de invasión de vegetación.\n- • Determinar el estado del sistema de drenaje del tablero.\n- • Comprobar la existencia de agrietamientos y/o fisuras de los elementos del puente (estimación de las aberturas).\n- • Detectar la presencia de carbonatación de la estructura o corrosión en armaduras (estimación de",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 295,
+      "topLeftY": 709,
+      "bottomRightX": 316,
+      "bottomRightY": 720,
+      "content": "3-12",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

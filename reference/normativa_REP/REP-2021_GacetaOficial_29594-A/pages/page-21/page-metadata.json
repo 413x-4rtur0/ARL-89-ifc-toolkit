@@ -1,0 +1,120 @@
+{
+  "index": 20,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 564,
+      "bottomRightY": 26,
+      "content": "21",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 101,
+      "bottomRightX": 499,
+      "bottomRightY": 140,
+      "content": "describir los métodos analíticos empleados y las limitaciones impuestas al programa.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 77,
+      "bottomRightX": 526,
+      "bottomRightY": 153,
+      "content": "![img-13.jpeg](img-13.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-13.jpeg"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 155,
+      "bottomRightX": 500,
+      "bottomRightY": 316,
+      "content": "5. Asegurarse que las aplicaciones comerciales que use correspondan a una versión verificada y autorizada para el uso por el autor de la aplicación.\n\n6. Verificar los resultados obtenidos. Esto lo realizará ya sea analizando el mismo problema con uno o más programas independientes o mediante métodos aproximados que ofrezcan un orden de magnitud realista.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 362,
+      "bottomRightX": 392,
+      "bottomRightY": 379,
+      "content": "### 1.8.3 Presentación de los Cálculos Estructurales",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 395,
+      "bottomRightX": 500,
+      "bottomRightY": 457,
+      "content": "La memoria de cálculos estructurales constará de cálculos manuales, data de entrada y salida de programas de computadora, dibujos y esquemas que contribuyan a documentar el diseño estructural.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 505,
+      "bottomRightX": 359,
+      "bottomRightY": 522,
+      "content": "### 1.9 Instrumentación Sísmica de Edificios",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 537,
+      "bottomRightX": 502,
+      "bottomRightY": 622,
+      "content": "La Junta Técnica de Ingeniería y Arquitectura determinará cuáles son los edificios y estructuras que se deberán instrumentar, el tipo y ubicación de la instrumentación, y el espacio y el acceso que se requiera para la instalación, operación y mantenimiento del equipo.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 697,
+      "bottomRightX": 282,
+      "bottomRightY": 710,
+      "content": "CAPÍTULO 1 - REQUISITOS GENERALES",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 487,
+      "topLeftY": 698,
+      "bottomRightX": 494,
+      "bottomRightY": 708,
+      "content": "7",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

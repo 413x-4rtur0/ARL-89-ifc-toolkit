@@ -1,0 +1,120 @@
+{
+  "index": 32,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "33",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 477,
+      "topLeftY": 49,
+      "bottomRightX": 556,
+      "bottomRightY": 128,
+      "content": "![img-22.jpeg](img-22.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-22.jpeg"
+    },
+    {
+      "topLeftX": 213,
+      "topLeftY": 103,
+      "bottomRightX": 390,
+      "bottomRightY": 122,
+      "content": "# CAPÍTULO 6 - GEOTECNIA",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 140,
+      "bottomRightX": 184,
+      "bottomRightY": 154,
+      "content": "# 6.1 Alcance",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 172,
+      "bottomRightX": 507,
+      "bottomRightY": 300,
+      "content": "La Ingeniería Geotécnica es la especialidad de la Ingeniería Civil que trata los materiales de la corteza terrestre (suelos y rocas) como materiales de construcción. Incluye la interacción con distintas áreas de especialización como Mecánica de Suelos, Mecánica de Rocas, Ingeniería de Cimientos, Ingeniería Geológica, Geofísica e Hidrogeología.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 314,
+      "bottomRightX": 507,
+      "bottomRightY": 486,
+      "content": "El Capítulo 6 del Reglamento Estructural Panameño (REP) hace referencia a un Manual Práctico de Geotecnia en el cual se presentan guías para la descripción de materiales geológicos, rangos de parámetros típicos para diversos tipos de materiales comunes en nuestro medio, y procedimientos de cálculo básicos para estimar el desempeño de estructuras sometidas a una variedad de posibles demandas. Dicho manual es un complemento al Capítulo 6, no un anexo de uso obligatorio.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 501,
+      "bottomRightX": 264,
+      "bottomRightY": 517,
+      "content": "# 6.2 Exploración de Sitios",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 533,
+      "bottomRightX": 508,
+      "bottomRightY": 682,
+      "content": "Los suelos y rocas en el sitio en que se propone construir una estructura constituyen los únicos materiales no especificados en el proceso de diseño y construcción de dicha estructura. Por lo tanto, resulta necesario realizar un proceso de exploración, con la finalidad de caracterizar adecuadamente los parámetros de estos materiales de manera que se puedan incluir en el proceso de diseño, sin comprometer la seguridad de la estructura.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 698,
+      "bottomRightX": 221,
+      "bottomRightY": 710,
+      "content": "CAPÍTULO 6 - GEOTECNIA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 485,
+      "topLeftY": 698,
+      "bottomRightX": 497,
+      "bottomRightY": 707,
+      "content": "19",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

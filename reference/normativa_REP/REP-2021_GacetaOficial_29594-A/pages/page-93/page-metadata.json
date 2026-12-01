@@ -1,0 +1,101 @@
+{
+  "index": 92,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 551,
+      "topLeftY": 14,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "93",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 101,
+      "bottomRightX": 508,
+      "bottomRightY": 205,
+      "content": "- Los informes de ensayos provenientes del exterior deberán contar con una traducción oficial al idioma español y haber sido legalizados en Panamá, mediante apostillas de la Haya o, en el caso de países no signatarios del Convenio de la Haya, mediante los requerimientos que establezca el Ministerio de Relaciones Exteriores.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 221,
+      "bottomRightX": 508,
+      "bottomRightY": 303,
+      "content": "- Los informes de las pruebas deberán ser refrendados por un laboratorio que cumpla las condiciones anteriormente descritas, a través de su representante técnico (ingeniero civil idóneo en la República de Panamá ante la JTIA).",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 318,
+      "bottomRightX": 508,
+      "bottomRightY": 489,
+      "content": "Nota: Si el alcance de las pruebas sólo cubre parcialmente los ensayos que requiere el procedimiento (por ejemplo: sólo las de los elementos, sin incluir las conexiones), el proponente podrá complementar las pruebas con ensayos llevados a cabo en laboratorios locales aprobados. En adición a las pruebas de resistencia listadas en este reglamento, el proponente podrá suministrar resultados de pruebas que certifiquen la durabilidad y la resistencia al fuego del sistema alternativo propuesto.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 504,
+      "bottomRightX": 293,
+      "bottomRightY": 522,
+      "content": "#### **b. Requerimientos Técnicos**",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 537,
+      "bottomRightX": 508,
+      "bottomRightY": 686,
+      "content": "El objetivo de las pruebas a realizarse es obtener validación experimental de la rigidez y resistencia del sistema constructivo, que fundamenten valores o relaciones de estimación de rigidez y resistencia utilizables en el diseño estructural. El alcance de las pruebas experimentales debe ser tal que permita evaluar la variabilidad de la resistencia del sistema, la estabilidad del sistema, sus deformaciones bajo cargas, niveles de carga apropiados para",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 695,
+      "bottomRightX": 284,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 7 - LA VIVIENDA UNIFAMILIAR",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 482,
+      "topLeftY": 695,
+      "bottomRightX": 499,
+      "bottomRightY": 707,
+      "content": "79",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

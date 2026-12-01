@@ -1,0 +1,201 @@
+{
+  "index": 12,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 13,
+      "bottomRightX": 80,
+      "bottomRightY": 24,
+      "content": "No. 28002",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 221,
+      "topLeftY": 13,
+      "bottomRightX": 397,
+      "bottomRightY": 24,
+      "content": "Gaceta Oficial Digital, lunes 04 de abril de 2016",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 13,
+      "bottomRightX": 563,
+      "bottomRightY": 24,
+      "content": "13",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 331,
+      "topLeftY": 32,
+      "bottomRightX": 523,
+      "bottomRightY": 45,
+      "content": "AUTORIDAD DEL TRANSITO Y TRANSPORTE TERRESTRE",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 331,
+      "topLeftY": 45,
+      "bottomRightX": 513,
+      "bottomRightY": 56,
+      "content": "solicitó que lo anterior es fiel copia de su original",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 323,
+      "topLeftY": 56,
+      "bottomRightX": 540,
+      "bottomRightY": 96,
+      "content": "Secretario General",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 327,
+      "topLeftY": 100,
+      "bottomRightX": 523,
+      "bottomRightY": 113,
+      "content": "Panamá, 1 De ABRIL De 2016",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 85,
+      "bottomRightX": 298,
+      "bottomRightY": 99,
+      "content": "### III. PLACAS DE SERVICIOS ESPECIALES",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 100,
+      "bottomRightX": 174,
+      "bottomRightY": 115,
+      "content": "#### Placas de Prensa:",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 115,
+      "bottomRightX": 494,
+      "bottomRightY": 145,
+      "content": "Las Placas de prensa tendrán las mismas características que las Placas Únicas de Vehículos Particulares en general, con excepción de:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 147,
+      "bottomRightX": 494,
+      "bottomRightY": 190,
+      "content": "- En el centro de la placa de forma horizontal y en alto relieve, se leerá la nomenclatura de cuatro (4) dígitos en color negro, precedidos por las siglas PR (periodista).",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 492,
+      "topLeftY": 159,
+      "bottomRightX": 586,
+      "bottomRightY": 251,
+      "content": "![img-13.jpeg](img-13.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-13.jpeg"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 206,
+      "bottomRightX": 231,
+      "bottomRightY": 221,
+      "content": "#### Placas de Radioaficionados:",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 221,
+      "bottomRightX": 494,
+      "bottomRightY": 252,
+      "content": "Las Placas de radioaficionados tendrán las mismas características que las Placas Únicas de Vehículos Particulares en general, con excepción de:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 268,
+      "bottomRightX": 494,
+      "bottomRightY": 309,
+      "content": "- En el centro de la placa de forma horizontal y en alto relieve, se leerá la nomenclatura de cuatro (4) dígitos en color negro, precedidos por las siglas HP.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 325,
+      "bottomRightX": 183,
+      "bottomRightY": 340,
+      "content": "### IV. OTRAS PLACAS",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 342,
+      "bottomRightX": 494,
+      "bottomRightY": 387,
+      "content": "**Placas de demostración:** Llevarán en el centro la letra \"D\" en alto relieve con su respectiva nomenclatura. Las demás características iguales a las placas únicas de los vehículos particulares en general.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 401,
+      "bottomRightX": 494,
+      "bottomRightY": 446,
+      "content": "**Placas Especiales:** Llevarán en el centro la letra \"E\" en alto relieve seguido de su respectiva nomenclatura. Las demás características iguales a las placas únicas de los vehículos particulares en general.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 460,
+      "bottomRightX": 494,
+      "bottomRightY": 521,
+      "content": "**ARTÍCULO 2:** Los vehículos que hayan aprobado el revisado vehicular correspondiente al año 2017, lo comprobarán portando adherido al parabrisas en la parte interna del automóvil una calcomanía autoadhesiva de alta seguridad con las siguientes características:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 531,
+      "bottomRightX": 494,
+      "bottomRightY": 905,
+      "content": "- Cada calcomanía deberá tener un tamaño de ochenta milímetros (80mm) de ancho por sesenta y cinco milímetros (65mm) de alto, que se aplicará en el parabrisas para hacer constancia del revisado vehicular vigente. Dicha calcomanía deberá contener un área de personalización con fondo blanco y con un tamaño de aproximadamente cincuenta y tres milímetros (53mm) de ancho por treinta y siete milímetros (37mm) de alto. La impresión de la información personalizada se realizará por impresión de termo-transferencia.\n- Diseño de la calcomanía: Deberá contener el logo actualizado de la Autoridad del Tránsito y Transporte Terrestre; dicho logo deberá estar ubicado en la parte superior izquierda de la calcomanía y la misma deberá llevar en la parte superior centrada las palabras REPÚBLICA DE PANAMÁ.\n- Seguridad de la calcomanía: Deberá contener un diseño de seguridad con líneas difíciles de reproducir (Guilloches) en color azul Reflex Blue U; líneas verticales de estrellas impresas con tinta ópticamente variable, que deberán cambiar de color según el ángulo de observación. Además deberá contener un holograma de alta seguridad en forma de una franja vertical, que atraviesa la calcomanía verticalmente en su lado derecho. El holograma deberá contener efectos difractivos de color arcoíris. El holograma deberá ser de ocho milímetros (8mm) de ancho por sesenta milímetros (60mm) de alto. La calcomanía deberá contener un efecto de rotura controlada en determinados puntos para garantizar que al intentar removerla del parabrisas se autodestruya, lo cual deberá suceder con un efecto que dejará rastros en forma de círculos y las palabras NULO y ANULADO, con partes de los colores de la calcomanía y partes de las letras impresas.\n- Información impresa: Esta calcomanía de alta seguridad tendrá impreso en color negro, como mínimo el alfanumérico de la placa, mes y año de validez y un código óptico que repetirá el alfanumérico de la placa. La información",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 471,
+      "topLeftY": 918,
+      "bottomRightX": 480,
+      "bottomRightY": 930,
+      "content": "5",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

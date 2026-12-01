@@ -1,0 +1,173 @@
+{
+  "index": 17,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "18",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 103,
+      "bottomRightX": 191,
+      "bottomRightY": 119,
+      "content": "# 1.5.5 Aluminio",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 135,
+      "bottomRightX": 499,
+      "bottomRightY": 174,
+      "content": "El diseño de estructuras de aluminio se llevará a cabo según lo especifica el Capítulo 12 del REP 2021.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 191,
+      "bottomRightX": 275,
+      "bottomRightY": 207,
+      "content": "# 1.5.6 Materiales compuestos",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 223,
+      "bottomRightX": 500,
+      "bottomRightY": 261,
+      "content": "El diseño de estructuras de materiales compuestos se llevará a cabo según lo especifica el Capítulo 13 del REP 2021.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 278,
+      "bottomRightX": 289,
+      "bottomRightY": 294,
+      "content": "# 1.5.7 Resistencia de los suelos",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 310,
+      "bottomRightX": 505,
+      "bottomRightY": 369,
+      "content": "La resistencia de los suelos que soporten estructuras, se determinará utilizando los principios de la geomecánica presentados en el Capítulo 6 del REP 2021.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 387,
+      "bottomRightX": 305,
+      "bottomRightY": 402,
+      "content": "# 1.6 Consideraciones especiales",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 420,
+      "bottomRightX": 272,
+      "bottomRightY": 435,
+      "content": "# 1.6.1 La vivienda unifamiliar",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 452,
+      "bottomRightX": 505,
+      "bottomRightY": 490,
+      "content": "El diseño estructural de la vivienda unifamiliar cumplirá con los requisitos del Capítulo 7 del REP 2021.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 507,
+      "bottomRightX": 346,
+      "bottomRightY": 522,
+      "content": "# 1.6.2 Infraestructuras y vialidad terrestre",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 539,
+      "bottomRightX": 505,
+      "bottomRightY": 578,
+      "content": "El diseño estructural de obras de infraestructura y vialidad terrestre cumplirá con los requisitos del Capítulo 14 del REP 2021.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 594,
+      "bottomRightX": 433,
+      "bottomRightY": 610,
+      "content": "# 1.6.3 Remodelaciones y rehabilitaciones de estructuras",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 627,
+      "bottomRightX": 505,
+      "bottomRightY": 666,
+      "content": "El diseño estructural de remodelaciones y rehabilitaciones cumplirá con los requisitos del Capítulo 15 del REP 2021.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 697,
+      "bottomRightX": 282,
+      "bottomRightY": 710,
+      "content": "CAPÍTULO 1 - REQUISITOS GENERALES",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 489,
+      "topLeftY": 697,
+      "bottomRightX": 497,
+      "bottomRightY": 707,
+      "content": "4",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

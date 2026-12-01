@@ -1,0 +1,129 @@
+{
+  "index": 64,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 551,
+      "topLeftY": 14,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "65",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 160,
+      "topLeftY": 101,
+      "bottomRightX": 441,
+      "bottomRightY": 119,
+      "content": "## CAPÍTULO 7 - LA VIVIENDA UNIFAMILIAR",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 474,
+      "topLeftY": 64,
+      "bottomRightX": 551,
+      "bottomRightY": 141,
+      "content": "![img-41.jpeg](img-41.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-41.jpeg"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 137,
+      "bottomRightX": 251,
+      "bottomRightY": 153,
+      "content": "### 7.1 Alcance y objetivos",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 169,
+      "bottomRightX": 504,
+      "bottomRightY": 252,
+      "content": "El alcance de este capítulo contempla exclusivamente viviendas unifamiliares de una sola planta, apoyadas directamente sobre el suelo. Este capítulo no contempla edificaciones diferentes a la vivienda unifamiliar.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 268,
+      "bottomRightX": 504,
+      "bottomRightY": 328,
+      "content": "El objetivo de este capítulo es brindar una documentación técnica que permita el diseño y construcción de viviendas unifamiliares en Panamá de modo que se garantice la seguridad de las personas.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 344,
+      "bottomRightX": 504,
+      "bottomRightY": 405,
+      "content": "Es también objetivo de este capítulo el minimizar los efectos perjudiciales observados en la construcción de las viviendas unifamiliares que no han seguido las guías técnicas recomendadas.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 420,
+      "bottomRightX": 505,
+      "bottomRightY": 503,
+      "content": "Debido a que en la actualidad existe una mejor comprensión de las fuerzas actuantes, del comportamiento del suelo y de la respuesta estructural, se requiere una actualización de los procedimientos utilizados para el diseño de este tipo de edificaciones.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 519,
+      "bottomRightX": 506,
+      "bottomRightY": 667,
+      "content": "Finalmente, es importante recalcar que el profesional idóneo es responsable de garantizar que las viviendas unifamiliares sean diseñadas siguiendo como mínimo los requerimientos establecidos en este capítulo. Alternativamente, el diseño y construcción podrá cumplir con los requerimientos establecidos en los capítulos de este reglamento correspondientes al material de los componentes estructurales de la vivienda",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 695,
+      "bottomRightX": 282,
+      "bottomRightY": 709,
+      "content": "---^{}[] CAPÍTULO 7 - LA VIVIENDA UNIFAMILIAR",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 480,
+      "topLeftY": 695,
+      "bottomRightX": 496,
+      "bottomRightY": 707,
+      "content": "51",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

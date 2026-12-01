@@ -1,0 +1,164 @@
+{
+  "index": 144,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "145",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 70,
+      "bottomRightX": 497,
+      "bottomRightY": 85,
+      "content": "Procedimiento para el Diseño Sísmico de Edificios Basado en Desempeño",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 102,
+      "bottomRightX": 504,
+      "bottomRightY": 136,
+      "content": "# 6. Requisitos para la determinación de la capacidad resistente en estructuras de hormigón",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 145,
+      "bottomRightX": 505,
+      "bottomRightY": 179,
+      "content": "La verificación de la capacidad resistente en las estructuras de hormigón se hará de conformidad con el código ACI 318-19, en lugar del ACI 318-14.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 226,
+      "bottomRightX": 184,
+      "bottomRightY": 241,
+      "content": "# Referencias",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 115,
+      "topLeftY": 261,
+      "bottomRightX": 504,
+      "bottomRightY": 317,
+      "content": "1. Los Angeles Tall Building design council.2017 LATBSDC Alternative Analysis and Design Procedure 1 AN ALTERNATIVE PROCEDURE FOR SEISMIC ANALYSIS AND DESIGN OF TALL BUILDINGS LOCATED IN THE LOS ANGELES REGION 2017 Edition",
+      "confidenceScores": null,
+      "type": "references"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 336,
+      "bottomRightX": 447,
+      "bottomRightY": 350,
+      "content": "2. ASCE7-05 Minimun design loads for building an other structures.",
+      "confidenceScores": null,
+      "type": "references"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 366,
+      "bottomRightX": 504,
+      "bottomRightY": 394,
+      "content": "3. NEHRP Seismic Design Technical Brief No. 4 Nonlinear Structural Analysis For Seismic Design A Guide for Practicing Engineers NIST GCR 10-917-5",
+      "confidenceScores": null,
+      "type": "references"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 410,
+      "bottomRightX": 504,
+      "bottomRightY": 437,
+      "content": "4. ASCE/SEI 41-13 American Society of Civil Engineers Seismic Evaluation and Retrofit of Existing Buildings",
+      "confidenceScores": null,
+      "type": "references"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 454,
+      "bottomRightX": 504,
+      "bottomRightY": 493,
+      "content": "5. Modeling and acceptance criteria for seismic design and analysis of tall buildings Pacific Earthquake Engineering Research Center Applied Technology Council ATC-72",
+      "confidenceScores": null,
+      "type": "references"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 512,
+      "bottomRightX": 504,
+      "bottomRightY": 536,
+      "content": "6. ACI 318-19, Requisitos de reglamento para el diseño estructural, American Concrete Institute. 2019.",
+      "confidenceScores": null,
+      "type": "references"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 553,
+      "bottomRightX": 504,
+      "bottomRightY": 593,
+      "content": "7. Guidelines for Performance-Based Seismic Design of Tall Buildings Developed by the Pacific Earthquake Engineering Research Center (PEER) as part of the Tall Buildings Initiative PEER Report 2017/06",
+      "confidenceScores": null,
+      "type": "references"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 611,
+      "bottomRightX": 504,
+      "bottomRightY": 651,
+      "content": "8. Diseño sísmico basado en desempeño. Un procedimiento alternativo para el análisis y diseño sísmico de edificios. Asociación Chilena de Sismología e ingeniería antisísmica. ASICHINA. Chile noviembre del 2017.",
+      "confidenceScores": null,
+      "type": "references"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 697,
+      "bottomRightX": 183,
+      "bottomRightY": 708,
+      "content": "REP-2021: Anexo 1",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 481,
+      "topLeftY": 698,
+      "bottomRightX": 493,
+      "bottomRightY": 707,
+      "content": "17",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

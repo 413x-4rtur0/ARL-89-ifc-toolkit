@@ -1,0 +1,174 @@
+{
+  "index": 27,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "28",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 476,
+      "topLeftY": 43,
+      "bottomRightX": 553,
+      "bottomRightY": 120,
+      "content": "![img-18.jpeg](img-18.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-18.jpeg"
+    },
+    {
+      "topLeftX": 143,
+      "topLeftY": 102,
+      "bottomRightX": 459,
+      "bottomRightY": 122,
+      "content": "# CAPÍTULO 5 - REQUISITOS DE DISEÑO SÍSMICO",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 140,
+      "bottomRightX": 297,
+      "bottomRightY": 154,
+      "content": "# 5.1 Criterios de diseño sísmico",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 172,
+      "bottomRightX": 505,
+      "bottomRightY": 254,
+      "content": "Los criterios de diseño sísmico se determinarán según el Capítulo 11 de Cargas de Diseño Mínimas para Edificios y otras Estructuras (Minimum Design Loads for Buildings and Other Structures) ASCE/SEI 7-05. Se usará como referencia el Capítulo C11 de ASCE/SEI 7-05.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 271,
+      "bottomRightX": 482,
+      "bottomRightY": 286,
+      "content": "# 5.2 Requisitos de diseño sísmico para estructuras de edificios",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 304,
+      "bottomRightX": 505,
+      "bottomRightY": 408,
+      "content": "Los Requisitos de diseño sísmico para estructuras de edificios se determinarán según el Capítulo 12 de Cargas de Diseño Mínimas para Edificios y Otras Estructuras (Minimum Design Loads for Buildings and Other Structures) ASCE/SEI 7-05. Se usará como referencia el Capítulo C12 de ASCE/SEI 7-05.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 426,
+      "bottomRightX": 270,
+      "bottomRightY": 440,
+      "content": "# 5.2.1 Cortante basal mínimo",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 457,
+      "bottomRightX": 505,
+      "bottomRightY": 517,
+      "content": "El cortante mínimo para el diseño sísmico de edificios será calculado considerando un coeficiente sísmico no menor de Cs = 0.044 SDSI. Este requisito incorpora las siguientes modificaciones:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 533,
+      "bottomRightX": 239,
+      "bottomRightY": 548,
+      "content": "ASCE 7-05, Eq. 12.8.-5",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 566,
+      "bottomRightX": 321,
+      "bottomRightY": 581,
+      "content": "$$C_s = 0.044S_{DSI} \\ge 0.01$$",
+      "confidenceScores": null,
+      "type": "equation"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 598,
+      "bottomRightX": 235,
+      "bottomRightY": 614,
+      "content": "ASCE 7-05, Eq. 15.4-1",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 630,
+      "bottomRightX": 323,
+      "bottomRightY": 647,
+      "content": "$$C_s = 0.044S_{DSI} \\ge 0.03$$",
+      "confidenceScores": null,
+      "type": "equation"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 665,
+      "bottomRightX": 237,
+      "bottomRightY": 680,
+      "content": "ASCE 7-05, Eq. 15.4-4",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 698,
+      "bottomRightX": 315,
+      "bottomRightY": 710,
+      "content": "CAPÍTULO 5 - REQUISITOS DE DISEÑO SÍSMICO",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 484,
+      "topLeftY": 698,
+      "bottomRightX": 497,
+      "bottomRightY": 707,
+      "content": "14",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

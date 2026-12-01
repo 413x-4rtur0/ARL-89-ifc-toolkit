@@ -1,0 +1,129 @@
+{
+  "index": 133,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "134",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 70,
+      "bottomRightX": 497,
+      "bottomRightY": 85,
+      "content": "# Procedimiento para el Diseño Sísmico de Edificios Basado en Desempeño",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 482,
+      "topLeftY": 72,
+      "bottomRightX": 556,
+      "bottomRightY": 148,
+      "content": "![img-99.jpeg](img-99.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-99.jpeg"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 102,
+      "bottomRightX": 504,
+      "bottomRightY": 159,
+      "content": "de los sistemas de muros de cortante espaciales acoplados a columnas en el perímetro mediante vigas de gran peralte (\"outriggers\"). Este es un caso típico de un sistema estructural que no está caracterizado como parte de los sistemas estructurales precalificados en las normas prescriptivas estadounidenses.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 167,
+      "bottomRightX": 505,
+      "bottomRightY": 258,
+      "content": "Al permitir el diseño sísmico utilizando metodologías DBD, Panamá presenta una alternativa para el diseño de edificios flexibles, que es consistente con la mejor práctica internacional actual y emergente. Los programas de análisis disponibles, los resultados de investigaciones y la experiencia ganada en aplicaciones en edificios reales proveen una base cada vez más confiable para la aplicación de los procedimientos de análisis dinámicos no lineales. Con base en esta experiencia, se pueden listar algunos beneficios directos de la aplicación de la metodología DBD:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 115,
+      "topLeftY": 266,
+      "bottomRightX": 504,
+      "bottomRightY": 474,
+      "content": "1. Se evalúa de manera comprensiva el objetivo de desempeño de la estructura.\n2. El ingeniero podrá proponer sistemas estructurales no tradicionales, aunque no estén prescritos en las normas.\n3. El ingeniero podrá proponer las secciones específicas de la estructura destinadas a dispar energía, debidamente condicionadas a la verificación y cumplimiento de todos los objetivos de desempeño preestablecidos. En este caso, no sería necesario detallar por ductilidad todas las secciones probables de acción inelástica como lo exigen los códigos prescriptivos.\n4. Es posible desarrollar proyectos estructurales más económicos y eficientes, especialmente en estructuras flexibles, o con formas arquitectónicas irregulares.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 490,
+      "bottomRightX": 504,
+      "bottomRightY": 521,
+      "content": "# 2.4. Requerimientos de Aplicación y Limitaciones del Procedimiento de Diseño Basado en Desempeño",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 531,
+      "bottomRightX": 505,
+      "bottomRightY": 585,
+      "content": "La invocación de métodos alternativos de diseño sísmico en el REP-2014 introduce por primera vez la posibilidad de utilizar metodologías DBD para el diseño sísmico de edificios en la República de Panamá, como se expresa en el apartado 1.10.1 del REP2014.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 595,
+      "bottomRightX": 505,
+      "bottomRightY": 687,
+      "content": "Para la implementación de esta metodología de diseño en la República de Panamá, este Procedimiento adopta el documento \"AN ALTERNATIVE PROCEDURE FOR SEISMIC ANALYSIS AND DESIGN OF TALL BUILDINGS LOCATED IN THE LOS ANGELES REGION, LATBSDC, 2017 EDITION\", del Consejo de Diseño de Edificios Altos de Los Ángeles, Estados Unidos. (Referencia 2)",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 698,
+      "bottomRightX": 183,
+      "bottomRightY": 710,
+      "content": "REP-2021: Anexo 1",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 485,
+      "topLeftY": 699,
+      "bottomRightX": 494,
+      "bottomRightY": 709,
+      "content": "6",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

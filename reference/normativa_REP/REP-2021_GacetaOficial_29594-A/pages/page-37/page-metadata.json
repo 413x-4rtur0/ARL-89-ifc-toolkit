@@ -1,0 +1,175 @@
+{
+  "index": 36,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "37",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 484,
+      "topLeftY": 40,
+      "bottomRightX": 563,
+      "bottomRightY": 119,
+      "content": "![img-25.jpeg](img-25.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-25.jpeg"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 102,
+      "bottomRightX": 499,
+      "bottomRightY": 141,
+      "content": "Tabla 6.2-1: Correlación entre los procedimientos de exploración y los parámetros más comunes.",
+      "confidenceScores": null,
+      "type": "caption"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 154,
+      "bottomRightX": 490,
+      "bottomRightY": 248,
+      "content": "|  Parámetros | Perforaciones (y laboratorio) | Calicatas (y laboratorio) | Ensayos de campo  |\n| --- | --- | --- | --- |\n|  Índice | R | R |   |\n|  Rigidez | I |  | X  |\n|  Resistencia | I |  | X  |\n|  Permeabilidad | I |  | X  |",
+      "confidenceScores": null,
+      "type": "table",
+      "tableId": null
+    },
+    {
+      "topLeftX": 118,
+      "topLeftY": 248,
+      "bottomRightX": 431,
+      "bottomRightY": 262,
+      "content": "R: se puede determinar con muestras representativas",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 263,
+      "bottomRightX": 408,
+      "bottomRightY": 276,
+      "content": "I: se puede determinar con muestras inalteradas",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 277,
+      "bottomRightX": 482,
+      "bottomRightY": 292,
+      "content": "X: se puede determinar con el ensayo bajo ciertas condiciones",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 323,
+      "bottomRightX": 505,
+      "bottomRightY": 384,
+      "content": "El REP ofrece una guía práctica para definir un alcance mínimo razonable de una exploración geológica, cuando solo se usan perforaciones, el cual está dado por la siguiente ecuación.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 240,
+      "topLeftY": 400,
+      "bottomRightX": 366,
+      "bottomRightY": 416,
+      "content": "$$N = G * (A*E + 2) + P$$",
+      "confidenceScores": null,
+      "type": "equation"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 433,
+      "bottomRightX": 147,
+      "bottomRightY": 448,
+      "content": "Donde:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 124,
+      "topLeftY": 465,
+      "bottomRightX": 505,
+      "bottomRightY": 547,
+      "content": "N = número mínimo de perforaciones requeridas por el Reglamento. Las perforaciones convencionales corresponden al primer término de la ecuación. Las perforaciones más profundas corresponden al segundo término.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 125,
+      "topLeftY": 563,
+      "bottomRightX": 436,
+      "bottomRightY": 579,
+      "content": "G = factor de complejidad geológica (ver cuadro 6.2.2)",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 595,
+      "bottomRightX": 505,
+      "bottomRightY": 634,
+      "content": "A = área de la huella de la estructura (en miles de metros cuadrados)",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 124,
+      "topLeftY": 649,
+      "bottomRightX": 489,
+      "bottomRightY": 667,
+      "content": "E = factor que depende del tipo de estructura (Ver cuadro 6.2.3)",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 696,
+      "bottomRightX": 221,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 6 - GEOTECNIA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 482,
+      "topLeftY": 695,
+      "bottomRightX": 496,
+      "bottomRightY": 706,
+      "content": "23",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "index": 183,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "184",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 41,
+      "bottomRightX": 548,
+      "bottomRightY": 120,
+      "content": "![img-138.jpeg](img-138.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-138.jpeg"
+    },
+    {
+      "topLeftX": 191,
+      "topLeftY": 70,
+      "bottomRightX": 415,
+      "bottomRightY": 82,
+      "content": "Manual de Diseño de Puentes de la República de Panamá",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 106,
+      "bottomRightX": 300,
+      "bottomRightY": 334,
+      "content": "$y_s$ = la profundidad de socavación, en m.\n$y_1$ = la profundidad promedio del canal principal aguas arriba de la estructura, en m.\n$y_o$ = la profundidad promedio del flujo en la región con contracción antes de la socavación, en m.\n$Q_1$ = el caudal en el canal principal aguas arriba de la estructura, en m³/s.\n$Q_2$ = el caudal en la región con contracción, en m³/s. El caudal a utilizar debe ser el del área de interés del estudio, ya sea el caudal del canal principal o el caudal del flujo de la planicie de inundación\n$W_1$ = el ancho del fondo del canal principal aguas arriba de la estructura, en m.\n$W_2$ = el ancho del canal principal en la sección con contracción, menos el ancho de las pilas intermedias, en m.\n$k_1$ = un exponente empírico.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 311,
+      "topLeftY": 204,
+      "bottomRightX": 514,
+      "bottomRightY": 356,
+      "content": "![img-139.jpeg](img-139.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-139.jpeg"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 348,
+      "bottomRightX": 297,
+      "bottomRightY": 371,
+      "content": "El exponente $k_1$ debe determinarse a partir de la siguiente tabla",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 375,
+      "bottomRightX": 262,
+      "bottomRightY": 389,
+      "content": "Cuadro 12.3.3.2-1 Exponente Empírico $k_1$",
+      "confidenceScores": null,
+      "type": "caption"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 403,
+      "bottomRightX": 296,
+      "bottomRightY": 472,
+      "content": "|  $V_r/T$ | $k_1$ | Modalidad de Transporte de Sedimentos  |\n| --- | --- | --- |\n|  < 0.50 | 0.59 | Principalmente material en contacto con el lecho  |\n|  0.50 a 2.0 | 0.64 | Algo de material suspendido  |\n|  > 2.0 | 0.69 | Principalmente material suspendido  |",
+      "confidenceScores": null,
+      "type": "table",
+      "tableId": null
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 472,
+      "bottomRightX": 119,
+      "bottomRightY": 482,
+      "content": "En donde:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 497,
+      "bottomRightX": 278,
+      "bottomRightY": 522,
+      "content": "$V_r$ Velocidad al esfuerzo cortante, dada por $V_r = (g \\cdot y_1 \\cdot S_1)^{1/2}$",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 522,
+      "bottomRightX": 277,
+      "bottomRightY": 556,
+      "content": "g la aceleracion de la gravedad, 9.81 m/s².\n$S_1$ la pendiente de la línea de energía del canal principal, en m/m",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 556,
+      "bottomRightX": 299,
+      "bottomRightY": 567,
+      "content": "T la velocidad de caída de la partícula desedimento",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 570,
+      "bottomRightX": 297,
+      "bottomRightY": 594,
+      "content": "La velocidad de caída de la partícula de sedimentos igual a",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 128,
+      "topLeftY": 598,
+      "bottomRightX": 292,
+      "bottomRightY": 622,
+      "content": "$$T = \\left( \\frac{\\log_{10}(D_{10}) + 5}{3.70} \\right)^{3.44} \\quad (12.3.3.2-2)$$",
+      "confidenceScores": null,
+      "type": "equation"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 640,
+      "bottomRightX": 260,
+      "bottomRightY": 654,
+      "content": "### 12.3.3.3 Socavación de Agua Clara",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 667,
+      "bottomRightX": 300,
+      "bottomRightY": 702,
+      "content": "Para cauces en los cuales la velocidad media del área de análisis $V_{avg}$ es mayor que la velocidad crítica del sedimento, la profundidad de socavación",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 306,
+      "topLeftY": 106,
+      "bottomRightX": 528,
+      "bottomRightY": 166,
+      "content": "del $D_{10}$ del sedimento. Esta velocidad se debe determinar utilizando la figura 6.8 del HEC-18, la cual provee curvas para estimar este parámetro en agua a 0 °C, 20 °C y 40 °C. La ecuación 12.3.3.2-2 es una interpolación de las curvas de esta figura para sedimentos en agua 30 °C.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 327,
+      "topLeftY": 185,
+      "bottomRightX": 499,
+      "bottomRightY": 198,
+      "content": "Velocidad de Caída de Partículas gramulares",
+      "confidenceScores": null,
+      "type": "caption"
+    },
+    {
+      "topLeftX": 306,
+      "topLeftY": 369,
+      "bottomRightX": 528,
+      "bottomRightY": 462,
+      "content": "Es importante notar que la ecuación 12.3.3.2-1 no toma en cuenta la cohesión de limos y arcillas. Para suelos cohesivos altamente compactados (OCR >> 1), los resultados de esta ecuación serán conservado-res, ya la socavación real será inferior a la predicha. La ecuación propuesta por Brisud et al. (2011) es capaz de tomar en cuenta la cohesión del suelo, obteniendo estimados de socavación más precisos.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 305,
+      "topLeftY": 472,
+      "bottomRightX": 528,
+      "bottomRightY": 539,
+      "content": "Sin embargo, esta ecuación requiere el cortante crítico del sedimento. Este parámetro no puede determinarse de forma analítica; este parámetro solamente se puede determinar mediante una prueba de laboratorio. De realizarse los ensayos de laboratorio pertinentes, se permitirá el uso de dicha ecuación.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 306,
+      "topLeftY": 636,
+      "bottomRightX": 352,
+      "bottomRightY": 648,
+      "content": "### C12.3.3.3",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 305,
+      "topLeftY": 653,
+      "bottomRightX": 528,
+      "bottomRightY": 701,
+      "content": "La ecuación presentada para el cálculo de la socavación por contracción para lechos de agua clara consiste en una variante sugerida por Lauren (1963) y recomendada por la Hydraulic Engineering Circular",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 292,
+      "topLeftY": 711,
+      "bottomRightX": 311,
+      "bottomRightY": 721,
+      "content": "12-6",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

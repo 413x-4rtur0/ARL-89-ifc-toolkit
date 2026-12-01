@@ -1,0 +1,85 @@
+{
+  "index": 174,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "175",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 192,
+      "topLeftY": 66,
+      "bottomRightX": 417,
+      "bottomRightY": 80,
+      "content": "# Manual de Diseño de Puentes de la República de Panamá",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 477,
+      "topLeftY": 37,
+      "bottomRightX": 554,
+      "bottomRightY": 115,
+      "content": "![img-127.jpeg](img-127.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-127.jpeg"
+    },
+    {
+      "topLeftX": 183,
+      "topLeftY": 97,
+      "bottomRightX": 426,
+      "bottomRightY": 110,
+      "content": "Cuadro 4.4-1 Clasificación de una Estructura por Importancia",
+      "confidenceScores": null,
+      "type": "caption"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 122,
+      "bottomRightX": 515,
+      "bottomRightY": 708,
+      "content": "|  ID | Criterio de Evaluación | Requisitos | Otros | Esencial | Critico  |\n| --- | --- | --- | --- | --- | --- |\n|  A | Impacto a las Comunicaciones por Daño o Colapso de la estructura | Este perímetro mide la importancia del servicio que presta el puente o estructura |  |  |   |\n|  A.1 | Corte de Acceso o Suministro a un Servicio Necesario | Escuelas, centros de salud, cuarteles de bomberos, policía, fuerzas armadas o de seguridad, intercambiadores de transporte, estaciones, parques de maquinaria, infraestructura de la ACP, almacenes, áreas de contraedores, polígonos industriales, fábricas de productos en general, etc. |  | X |   |\n|  A.2 | Corte de Acceso o Suministro a un Servicio Esencial | Accesos a ciudades, transporte público e Infraestructuras básicas como puertos, aeropuertos, áreas de operación de la ACP, e Instalaciones básicas de las poblaciones como hospitales, depósitos de agua, gas, combustibles, estaciones de bombeo, redes de distribución, plantas potabilizadoras, centrales eléctricas, centros de transformación, fábricas de productos esenciales, etc. |  |  | X  |\n|  A.3 | Necesidad por parte de los vehículos de emergencia | El puente o estructura se requiere para el acceso de vehículos o equipos de emergencia en caso de un siniestro o evento carastrófico |  |  | X  |\n|  A.4 | Intensidad Vehicular Media Diaria (TP-DA) en Puentes de Carretera | $$5,500 \\leq TPDA < 20,000$$ |  | X |   |\n|  A.4 | Intensidad Vehicular Media Diaria (TP-DA) en Puentes de Carretera | $$TPDA \\geq 20,000$$ |  |  | X  |\n|  A.5 | Resto de los Casos |  |  |  |   |\n|  A5.1 | Condición del Acceso al Sitio de Emplazamiento de la Estructura en el Momento de su Puesta en Servicio | El acceso al sitio permite el transporte inmediato de equipo, maquinaria o vigas y/o puentes provisionales para la reparación o sustitución de la estructura El acceso al sitio no permite el transporte inmediato de equipo, maquinaria o vigas y/o puentes provisionales para la reparación o sustitución de la estructura |  | X |   |\n|  A5.2 | Número de Vanos del Puente | >6 Vanos |  |  | X  |\n|  B | Afectación a Infraestructuras Existentes por Daño o Colapso del Puente o la Estructura | Este criterio se establece para tomar en consideración los daños a terceros en caso de colapso de un puente o estructura |  |  |   |\n|  B.1 | Daños a Instalaciones Permanentes | Hospitales, escuelas, cuarteles de bomberos, policía, fuerzas armadas o de seguridad, parques de maquinaria, infraestructura de la ACP, y en general edificios e instalaciones para equipos de ayuda a la población, o con presencia permanente de personal |  |  | X  |\n|  B.2 | Daños a Instalaciones con Substancias Peligrosas | Estaciones de combustible, industrias petroquímicas, centrales nucleares, sitios donde |  |  | X  |",
+      "confidenceScores": null,
+      "type": "table",
+      "tableId": null
+    },
+    {
+      "topLeftX": 293,
+      "topLeftY": 708,
+      "bottomRightX": 315,
+      "bottomRightY": 721,
+      "content": "4-18",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

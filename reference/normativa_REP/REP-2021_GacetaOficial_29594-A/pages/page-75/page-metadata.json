@@ -1,0 +1,138 @@
+{
+  "index": 74,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "75",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 65,
+      "bottomRightX": 548,
+      "bottomRightY": 145,
+      "content": "![img-48.jpeg](img-48.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-48.jpeg"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 102,
+      "bottomRightX": 307,
+      "bottomRightY": 120,
+      "content": "# 7.3.9 Vigas intermedias de amarre",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 135,
+      "bottomRightX": 505,
+      "bottomRightY": 172,
+      "content": "Cuando la altura de la pared exceda 3000 mm, se colocarán vigas de amarre intermedias.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 189,
+      "bottomRightX": 294,
+      "bottomRightY": 206,
+      "content": "# 7.3.10 Anclajes del refuerzo",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 222,
+      "bottomRightX": 507,
+      "bottomRightY": 391,
+      "content": "Los dos extremos del refuerzo longitudinal de toda columna de amarre, viga de amarre, o cimiento de pared, deberán anclarse adecuadamente por adherencia y/o ganchos en otro elemento de borde. Toda pared interior o exterior cimentada sobre fundaciones superficiales deberá anclarse mediante espigas verticales de 1 No. 4 y 200 mm de longitud, separadas a 400 mm, colocadas en celdas de bloque rellenos con mortero. Las espigas deberán anclarse debidamente a la viga de fundación.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 408,
+      "bottomRightX": 218,
+      "bottomRightY": 424,
+      "content": "# 7.3.11 El techo",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 441,
+      "bottomRightX": 507,
+      "bottomRightY": 587,
+      "content": "El techo deberá anclarse adecuadamente a las paredes que lo soportan para asegurar la transmisión de fuerzas horizontales entre el techo y las paredes (acción de diafragma). Dicho anclaje podrá ser del tipo pernos o ganchos embebidos en el concreto de vigas o columnas. No se permite la unión de ningún sistema que trabaje solamente por fricción del elemento de anclaje. En la selección de este detalle se tomará en cuenta la masa del techo.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 604,
+      "bottomRightX": 433,
+      "bottomRightY": 620,
+      "content": "# 7.3.12 Detalles mínimos para la construcción típica",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 636,
+      "bottomRightX": 507,
+      "bottomRightY": 675,
+      "content": "Las siguientes figuras se utilizarán como guía para desarrollar detalles en los planos de construcción:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 696,
+      "bottomRightX": 283,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 7 - LA VIVIENDA UNIFAMILIAR",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 484,
+      "topLeftY": 696,
+      "bottomRightX": 497,
+      "bottomRightY": 706,
+      "content": "61",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

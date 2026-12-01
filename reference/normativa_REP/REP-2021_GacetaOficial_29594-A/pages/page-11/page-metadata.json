@@ -1,0 +1,165 @@
+{
+  "index": 10,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 564,
+      "bottomRightY": 26,
+      "content": "11",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 63,
+      "bottomRightX": 532,
+      "bottomRightY": 141,
+      "content": "![img-6.jpeg](img-6.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-6.jpeg"
+    },
+    {
+      "topLeftX": 139,
+      "topLeftY": 102,
+      "bottomRightX": 504,
+      "bottomRightY": 164,
+      "content": "7.4.1.6 Diseño de sistemas de piso y techo\n7.4.1.7 Diseño de muros sobre vigas\n7.4.1.8 Revisión de los esfuerzos de compresión 72",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 172,
+      "bottomRightX": 504,
+      "bottomRightY": 186,
+      "content": "7.4.2 Métodos de análisis...73",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 139,
+      "topLeftY": 190,
+      "bottomRightX": 504,
+      "bottomRightY": 297,
+      "content": "7.4.2.1 Criterio general 73\n7.4.2.2 Analisis por cargas verticales 73\n7.4.2.3 Analisis por cargas laterales 74\n7.4.2.4 Analisis por temperatura 75\n7.4.2.5 Detallado del refuerzo 75",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 306,
+      "bottomRightX": 504,
+      "bottomRightY": 320,
+      "content": "7.4.3 Normas Aplicables ...75",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 324,
+      "bottomRightX": 504,
+      "bottomRightY": 338,
+      "content": "7.5 Sistemas alternativos...76",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 342,
+      "bottomRightX": 504,
+      "bottomRightY": 371,
+      "content": "7.5.1 Criterio de aceptacion 76\n7.5.2 Procedimiento para la Aprobacion de Sistemas Alternativos 76",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 139,
+      "topLeftY": 375,
+      "bottomRightX": 504,
+      "bottomRightY": 460,
+      "content": "7.5.2.1 Alcance 76\n7.5.2.2 Requisitos para la Aprobacion 78\n7.5.2.3 Requerimientos de las Pruebas Experimentales 78\n7.5.2.4 Requerimientos del Manual de Diseño 82",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 470,
+      "bottomRightX": 504,
+      "bottomRightY": 483,
+      "content": "7.6 Aseguramiento de la calidad...84",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 487,
+      "bottomRightX": 504,
+      "bottomRightY": 499,
+      "content": "7.6.1 Materiales...84",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 139,
+      "topLeftY": 503,
+      "bottomRightX": 504,
+      "bottomRightY": 587,
+      "content": "7.6.1.1 Concreto 84\n7.6.1.2 Acero de refuerzo 84\n7.6.1.3 Bloques 85\n7.6.1.4 Mortero para Mamposteria 85",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 603,
+      "bottomRightX": 504,
+      "bottomRightY": 616,
+      "content": "CAPÍTULO 8 - CONCRETO ESTRUCTURAL ...86",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 632,
+      "bottomRightX": 504,
+      "bottomRightY": 680,
+      "content": "8.1 Diseño estructural 86\n8.2 Proteccion estructural contra fuego 86\n8.3 Control de calidad 86",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 487,
+      "topLeftY": 700,
+      "bottomRightX": 496,
+      "bottomRightY": 708,
+      "content": "ix",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

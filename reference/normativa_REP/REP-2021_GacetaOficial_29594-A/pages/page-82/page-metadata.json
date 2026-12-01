@@ -1,0 +1,121 @@
+{
+  "index": 81,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 564,
+      "bottomRightY": 26,
+      "content": "82",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 489,
+      "topLeftY": 70,
+      "bottomRightX": 566,
+      "bottomRightY": 148,
+      "content": "![img-63.jpeg](img-63.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-63.jpeg"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 102,
+      "bottomRightX": 504,
+      "bottomRightY": 141,
+      "content": "# 7.4 Especificaciones generales de análisis y diseño para construcción no típica",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 158,
+      "bottomRightX": 505,
+      "bottomRightY": 262,
+      "content": "Las especificaciones generales descritas en esta sección aplican para las viviendas unifamiliares de mampostería confinada que no califiquen para ser construidas utilizando los requerimientos mínimos de la sección 7.3. En las siguientes situaciones los proyectos de viviendas unifamiliares deberán ser diseñados según se describe en esta sección:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 278,
+      "bottomRightX": 505,
+      "bottomRightY": 450,
+      "content": "- Suelos típos E o F, arcillas expansivas o sueños susceptibles a licución.\n- Ubicación en zonas sísmicas con PGA (Periodo de returno de 2500 años) mayor o igual a 0.40g.\n- Irregularidad horizontal de acuerdo con la Tabla 12.3-1 del documento ASCE 7-05.\n- Índice de densidad de paredes menor que el valor minimo indicado en la?siguiente tabla:",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 454,
+      "bottomRightX": 510,
+      "bottomRightY": 524,
+      "content": "|   | PGA ≤ 0.25 g | 0.25 g < PGA ≤ 0.4 g | PGA > 0.4 g  |\n| --- | --- | --- | --- |\n|  d (mínimo) | 2.0% | 3.5% | 5.0%  |",
+      "confidenceScores": null,
+      "type": "table",
+      "tableId": null
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 554,
+      "bottomRightX": 251,
+      "bottomRightY": 570,
+      "content": "# 7.4.1 Criterios de diseño",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 586,
+      "bottomRightX": 507,
+      "bottomRightY": 693,
+      "content": "El dimensionamiento y detallado de elementos estructurales se hará de acuerdo con los criterios relativos a los estados límite de falla y de servicio establecidos este reglamento. Adicionalmente, se diseñarán los elementos para cumplir con los criterios de durabilidad y resistencia al fuego.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 696,
+      "bottomRightX": 283,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 7 - LA VIVIENDA UNIFAMILIAR",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 484,
+      "topLeftY": 696,
+      "bottomRightX": 497,
+      "bottomRightY": 706,
+      "content": "68",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "index": 166,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "167",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 192,
+      "topLeftY": 66,
+      "bottomRightX": 417,
+      "bottomRightY": 80,
+      "content": "Manual de Diseño de Puentes de la República de Panamá",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 472,
+      "topLeftY": 28,
+      "bottomRightX": 548,
+      "bottomRightY": 104,
+      "content": "![img-120.jpeg](img-120.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-120.jpeg"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 97,
+      "bottomRightX": 166,
+      "bottomRightY": 109,
+      "content": "capacidad estructural.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 113,
+      "bottomRightX": 531,
+      "bottomRightY": 138,
+      "content": "Usualmente no se dispone de información geotécnica, por lo que se debe revisar cuidadosamente la situación de la cimentación sobre la que se apoya la estructura.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 141,
+      "bottomRightX": 531,
+      "bottomRightY": 188,
+      "content": "Por otros ensayos de menor complejidad, como puede ser la realización de calicatas y ensayos asociados, se puede conocer el tipo de suelo, sus propiedades mecánicas y su deformabilidad, lo que ayudará a definir las condiciones geotécnicas. En este apartado se recogen tres tipos de rehabilitación de estructuras puentes metálicos, puentes de hormigón y puentes de fábrica (entendidos éstos como puentes de sillería o de fábrica de ladrillo).",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 207,
+      "bottomRightX": 222,
+      "bottomRightY": 220,
+      "content": "### 3.5.3.2 Puentes Metálicos",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 224,
+      "bottomRightX": 531,
+      "bottomRightY": 260,
+      "content": "El acero es el material que se utiliza tanto en las estructuras existentes como en las empleadas como labores de refuerzo, bien sea utilizando presillas, platabandas o cartelas, y en los elementos armados. Los distintos tipos de acero que se utilizan son los que se exponen a continuación",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 264,
+      "bottomRightX": 531,
+      "bottomRightY": 299,
+      "content": "La corrosión de la estructura es el daño principal y más frecuente en estructuras metálicas. En puentes, al encontrarse a la intemperie, el riesgo de corrosión aumenta y debe de compensarse con un programa de mantenimiento adecuado.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 303,
+      "bottomRightX": 531,
+      "bottomRightY": 350,
+      "content": "Los problemas más graves suelen encontrarse en uniones, empotramientos y zonas ocultas a la vista, donde la falta de limpieza y la humedad ambiental aceleran la corrosión. Con el paso del tiempo, los apoyos deslizantes dejan de funcionar, al producirse una soldadura por corrosión de los elementos que debían de deslizar de forma independiente uno sobre el otro.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 353,
+      "bottomRightX": 531,
+      "bottomRightY": 377,
+      "content": "La protección contra la corrosión comienza en la fase de proyecto, en la que debe fijarse la correcta protección y evacuación del agua.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 381,
+      "bottomRightX": 531,
+      "bottomRightY": 428,
+      "content": "Otra posible acción a tener en cuenta es la de las cargas ajenas al servicio, como es la acumulación de cargas muertas, como caso más frecuente, por sucesión de capas de aglomerado asfáltico u hormigón sobre el tablero del puente, por ajustes de la rasante o por El reconocimiento visual de la estructura tiene como principales objetivos los que se enumeran a continuación",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 432,
+      "bottomRightX": 515,
+      "bottomRightY": 580,
+      "content": "- Identificar el esquema estructural de la estructura.\n- Determinar cuáles son los daños concretos y recogerlos sobre el plano.\n- Detectar el deterioro debido a la corrosión, las laminaciones.\n- Determinar el estado de la cimentación.\n- Permitir la toma de decisiones respecto a la seguridad de la estructura de forma inmediata.\n- Decidir la necesidad de realizar inspecciones de campo más avanzadas o específicas,\n- Estudiar los accesos para los trabajos sucesivos, apeos, zona de acopios, etc.\n- En muchos de estos puentes, las piezas están unidas mediante roblones, si siguen actuando correctamente.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 584,
+      "bottomRightX": 531,
+      "bottomRightY": 631,
+      "content": "En el caso de que existan sospechas de rotura frágil, frecuente en estructuras metálicas, el ensayo de resiliencia puede resultar determinante, éste se evalúa en el laboratorio mediante ensayos con probetas en el péndulo Charpy. La prueba de carga es el último recurso a utilizar. Dicha prueba debe realizarse únicamente tras causas de las patologías observadas.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 292,
+      "topLeftY": 705,
+      "bottomRightX": 315,
+      "bottomRightY": 719,
+      "content": "3-10",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

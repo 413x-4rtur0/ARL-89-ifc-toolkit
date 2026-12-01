@@ -1,0 +1,102 @@
+{
+  "index": 104,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 407,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 551,
+      "topLeftY": 14,
+      "bottomRightX": 570,
+      "bottomRightY": 26,
+      "content": "105",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 46,
+      "bottomRightX": 538,
+      "bottomRightY": 125,
+      "content": "![img-79.jpeg](img-79.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-79.jpeg"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 102,
+      "bottomRightX": 311,
+      "bottomRightY": 119,
+      "content": "### **10.3.2 Propiedades de diseño.**",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 134,
+      "bottomRightX": 508,
+      "bottomRightY": 261,
+      "content": "Las propiedades de diseño se determinarán según la norma *Práctica estándar para establecer los grados estructurales y propiedades permisibles relacionadas para madera visualmente clasificada* (Standard Practice for Establishing Structural Grades and Related Allowable Properties for Visually Graded Lumber), ASTM D245-06 (2019).",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 276,
+      "bottomRightX": 293,
+      "bottomRightY": 293,
+      "content": "### **10.3.3 Maderas de Panamá.**",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 309,
+      "bottomRightX": 508,
+      "bottomRightY": 414,
+      "content": "Para las maderas *Cabimo, María, Amargo-amargo, Cedro espino, y Sigua*, los valores de resistencia de la madera se tomarán de la Tabla 10.1. Los valores de resistencia de otras maderas se establecerán mediante ensayos llevados a cabo por el Centro Experimental de Ingeniería de la Universidad Tecnológica de Panamá.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 695,
+      "bottomRightX": 212,
+      "bottomRightY": 709,
+      "content": "CAPÍTULO 10 - MADERA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 481,
+      "topLeftY": 695,
+      "bottomRightX": 498,
+      "bottomRightY": 709,
+      "content": "91",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

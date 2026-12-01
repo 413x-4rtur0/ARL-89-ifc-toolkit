@@ -1,0 +1,137 @@
+{
+  "index": 98,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "99",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 102,
+      "bottomRightX": 507,
+      "bottomRightY": 141,
+      "content": "A706. Además, deberá estar libre de óxido, grasa, aceite, pintura o materiales extraños que limiten su adherencia al concreto.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 157,
+      "bottomRightX": 219,
+      "bottomRightY": 173,
+      "content": "# 7.6.1.3 Bloques",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 190,
+      "bottomRightX": 264,
+      "bottomRightY": 206,
+      "content": "# a. Bloques de concreto",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 223,
+      "bottomRightX": 507,
+      "bottomRightY": 348,
+      "content": "Los bloques huecos de concreto de uso estructural o no estructural deberán cumplir con los requerimientos de fabricación y resistencia establecidos en la norma DGNTI-COPANIT-48-2001. Igualmente, los materiales utilizados para la fabricación de bloques, tanto nacionales como importados, deberán cumplir las normas: DGNTI-COPANIT-5-2019 y DGNTI-COPANIT-15-77-1999.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 364,
+      "bottomRightX": 247,
+      "bottomRightY": 381,
+      "content": "# b. Bloques de arcilla",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 397,
+      "bottomRightX": 505,
+      "bottomRightY": 480,
+      "content": "Los bloques de arcilla deberán ser fabricados cumpliendo a cabalidad lo establecido en la norma DGNTI-COPANIT-164-2006. Los bloques huecos de arcilla para paredes que no soportan cargas deberán cumplir con la norma DGNTI-COPANIT-229-2006.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 496,
+      "bottomRightX": 327,
+      "bottomRightY": 512,
+      "content": "# 7.6.1.4 Mortero para Mampostería",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 528,
+      "bottomRightX": 505,
+      "bottomRightY": 568,
+      "content": "Los morteros empleados en la mampostería, deben cumplir con los requisitos establecidos en las siguientes normas:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 583,
+      "bottomRightX": 507,
+      "bottomRightY": 645,
+      "content": "- Morteros para mampostería de Bloques, Tipo N, S, M: ASTM C270/C270M-19. Standard Specification For Mortar for Unit Masonry.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 695,
+      "bottomRightX": 282,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 7 - LA VIVIENDA UNIFAMILIAR",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 482,
+      "topLeftY": 697,
+      "bottomRightX": 495,
+      "bottomRightY": 707,
+      "content": "85",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+Reglamento. Esto involucra capacidades de soporte admisibles de los materiales sobre los cuales descansarán los cimientos. Dichas capacidades deben garantizar un desempeño apropiado de los cimientos: tener capacidad de carga adecuada y verificación de que los asentamientos no excedan los valores tolerables. En casos en que el ingeniero estructural lo solicite, el informe deberá proporcionar los coeficientes de reacción del grado.
+
+- ○ Para proyectos que requieran estructuras de retén, el informe de exploración del sitio deberá proporcionar las distribuciones de presiones laterales de tierra y agua a usarse en el diseño de estas estructuras.
+- ○ Para proyectos que involucran taludes, el informe de exploración del sitio deberá proporcionar los todos los parámetros de los materiales que sean solicitados por el profesional que llevará a cabo los análisis de estabilidad o diseño correspondiente.
+- ○ Para proyectos que involucren drenajes subterráneos, el informe de exploración debe proporcionar los coeficientes de permeabilidad de los estratos por los cuales transite el flujo correspondiente.
+- ○ Para proyectos que involucren estructuras con categorías de diseño sísmico C a F, el informe de exploración de sitios deberá proporcionar todos los parámetros de los materiales que sean requeridos para realizar los análisis o evaluaciones descritos en el artículo 6.7.

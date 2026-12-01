@@ -1,0 +1,94 @@
+{
+  "index": 189,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 405,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "190",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 45,
+      "topLeftY": 664,
+      "bottomRightX": 122,
+      "bottomRightY": 745,
+      "content": "![img-147.jpeg](img-147.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-147.jpeg"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 444,
+      "bottomRightX": 91,
+      "bottomRightY": 666,
+      "content": "REGLAMENTO ESTRUCTURAL DE PANAMÁ",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 371,
+      "bottomRightX": 104,
+      "bottomRightY": 666,
+      "content": "Mapas de Aceleración del Máximo Sismo Considerado",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 225,
+      "bottomRightX": 119,
+      "bottomRightY": 666,
+      "content": "Aceleración Espectral Pico del Terreno (PGA) / 5% de Amortiguamiento Crítico",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 145,
+      "bottomRightX": 563,
+      "bottomRightY": 774,
+      "content": "![img-148.jpeg](img-148.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-148.jpeg"
+    },
+    {
+      "topLeftX": 563,
+      "topLeftY": 177,
+      "bottomRightX": 572,
+      "bottomRightY": 269,
+      "content": "1 Colora apply to onshore areas",
+      "confidenceScores": null,
+      "type": "text"
+    }
+  ]
+}

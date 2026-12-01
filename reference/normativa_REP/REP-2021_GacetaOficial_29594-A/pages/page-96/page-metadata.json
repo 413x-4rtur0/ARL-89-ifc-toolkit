@@ -1,0 +1,101 @@
+{
+  "index": 95,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 551,
+      "topLeftY": 14,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "96",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 101,
+      "bottomRightX": 507,
+      "bottomRightY": 162,
+      "content": "la conexión del sistema a la fundación (si los ensayos a cortante realizados de acuerdo con lo descrito anteriormente revelan una fragilidad del sistema en este punto).",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 109,
+      "topLeftY": 178,
+      "bottomRightX": 449,
+      "bottomRightY": 194,
+      "content": "El procedimiento para probar las conexiones es el siguiente:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 118,
+      "topLeftY": 211,
+      "bottomRightX": 508,
+      "bottomRightY": 577,
+      "content": "1. El tipo y detalle de la conexión deberá ser parte del sistema alternativo de construcción. El laboratorio encargado de las pruebas identificará los tipos de conexiones que deberán ser probados y presentará las recomendaciones para los ensayos.\n2. Se deberán probar al menos tres (3) especímenes por tipo de conexión. En la construcción siempre deberá estar presente un inspector idóneo por parte del laboratorio encargado para certificar que la construcción de los especímenes se lleve a cabo según las especificaciones.\n3. Las conexiones deberán construirse unidas a los elementos que van a conectar. El tamaño de cada espécimen deberá ser por lo menos 10 veces la dimensión mayor de la conexión. Los especímenes se deberán probar hasta la falla.\n4. La carga se aplicará según el punto 4 de la norma ASTM E72-15. Los resultados para cada espécimen deberán presentarse tanto en forma tabular como gráficamente mediante una curva de carga-desplazamiento.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 592,
+      "bottomRightX": 400,
+      "bottomRightY": 610,
+      "content": "#### 7.5.2.4 Requerimientos del Manual de Diseño",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 625,
+      "bottomRightX": 301,
+      "bottomRightY": 642,
+      "content": "##### a. Requerimientos Generales",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 695,
+      "bottomRightX": 285,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 7 - LA VIVIENDA UNIFAMILIAR",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 482,
+      "topLeftY": 695,
+      "bottomRightX": 499,
+      "bottomRightY": 707,
+      "content": "82",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "index": 85,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "86",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 476,
+      "topLeftY": 31,
+      "bottomRightX": 553,
+      "bottomRightY": 109,
+      "content": "![img-67.jpeg](img-67.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-67.jpeg"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 102,
+      "bottomRightX": 507,
+      "bottomRightY": 141,
+      "content": "los estados límite de falla y de servicio, así como de durabilidad, según el material del que se trate.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 158,
+      "bottomRightX": 507,
+      "bottomRightY": 282,
+      "content": "En todo caso, la transmisión de fuerzas y momentos internos entre los muros y los sistemas de piso y techo no deberá depender de la fricción entre los elementos. Si es el caso, las barras de refuerzo de los elementos resistentes de piso y techo deberán anclarse sobre los muros de modo que puedan alcanzar el esfuerzo especificado de cedencia en tensión.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 300,
+      "bottomRightX": 507,
+      "bottomRightY": 382,
+      "content": "Si los sistemas de piso o techo transmiten fuerzas laterales en su plano, como las inducidas por los sismos, a los o entre los elementos resistentes a fuerzas laterales, se deberán cumplir los requisitos correspondientes a diafragmas, según el material del que se trate.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 431,
+      "bottomRightX": 346,
+      "bottomRightY": 446,
+      "content": "# 7.4.1.7 Diseño de muros sobre vigas",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 463,
+      "bottomRightX": 507,
+      "bottomRightY": 545,
+      "content": "En el diseño de muros estructurales de mampostería que estén construidos sobre vigas que no forman parte de la cimentación, se deberá revisar que se cumplan los requisitos de resistencia y deformación permisible, respectivos.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 561,
+      "bottomRightX": 418,
+      "bottomRightY": 577,
+      "content": "# 7.4.1.8 Revisión de los esfuerzos de compresión",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 593,
+      "bottomRightX": 507,
+      "bottomRightY": 655,
+      "content": "Se verificará que los esfuerzos de compresión máximos en los extremos del muro no excedan el esfuerzo máximo resistente a compresión de la mampostería.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 696,
+      "bottomRightX": 284,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 7 - LA VIVIENDA UNIFAMILIAR",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 484,
+      "topLeftY": 696,
+      "bottomRightX": 497,
+      "bottomRightY": 707,
+      "content": "72",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "index": 88,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "89",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 480,
+      "topLeftY": 45,
+      "bottomRightX": 558,
+      "bottomRightY": 123,
+      "content": "![img-70.jpeg](img-70.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-70.jpeg"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 102,
+      "bottomRightX": 318,
+      "bottomRightY": 119,
+      "content": "# 7.4.2.4 Análisis por temperatura",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 135,
+      "bottomRightX": 507,
+      "bottomRightY": 262,
+      "content": "Cuando por un diferencial de temperaturas así se requiera, o cuando la estructura tenga una longitud mayor que 30 m, será necesario considerar los efectos de la temperatura en las deformaciones y elementos estructurales. Se deberá prestar especial cuidado en las características mecánicas y estructurales de la mampostería al evaluar los efectos de temperatura.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 277,
+      "bottomRightX": 302,
+      "bottomRightY": 293,
+      "content": "# 7.4.2.5 Detallado del refuerzo",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 310,
+      "bottomRightX": 507,
+      "bottomRightY": 370,
+      "content": "Los planos de construcción deberán tener especificaciones, dibujos y notas con los detalles del refuerzo. Toda barra de refuerzo deberá estar rodeada en toda su longitud por mortero, concreto o mortero de relleno.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 387,
+      "bottomRightX": 251,
+      "bottomRightY": 403,
+      "content": "# 7.4.3 Normas Aplicables",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 419,
+      "bottomRightX": 507,
+      "bottomRightY": 501,
+      "content": "El análisis y diseño de la mampostería, incluyendo las variables de resistencia del mortero utilizado para la elaboración, pegado, relleno y repello de los bloques, deberá estar basado en los siguientes documentos:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 518,
+      "bottomRightX": 505,
+      "bottomRightY": 622,
+      "content": "2011. Earthquake Engineering Research Institute (EERI). Seismic Design Guide for low-rise confined masonry buildings.\n2020. Normas Técnicas Complementarias para Diseño y Construcción de Estructuras de Mampostería con Comentarios. Gaceta Oficial de la Ciudad de México No. 454.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 695,
+      "bottomRightX": 285,
+      "bottomRightY": 707,
+      "content": "CAPÍTULO 7 - LA VIVIENDA UNIFAMILIAR",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 484,
+      "topLeftY": 695,
+      "bottomRightX": 497,
+      "bottomRightY": 705,
+      "content": "75",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

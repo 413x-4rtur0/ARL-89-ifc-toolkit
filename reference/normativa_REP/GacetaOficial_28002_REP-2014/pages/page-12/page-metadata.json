@@ -1,0 +1,146 @@
+{
+  "index": 11,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 13,
+      "bottomRightX": 80,
+      "bottomRightY": 24,
+      "content": "No. 28002",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 221,
+      "topLeftY": 13,
+      "bottomRightX": 397,
+      "bottomRightY": 24,
+      "content": "Gaceta Oficial Digital, lunes 04 de abril de 2016",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 13,
+      "bottomRightX": 563,
+      "bottomRightY": 24,
+      "content": "12",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 77,
+      "bottomRightX": 495,
+      "bottomRightY": 106,
+      "content": "físicos o químicos sin que el material reflectivo se dañe parcial o totalmente. Esta placa no tiene hendidura en su esquina inferior derecha.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 123,
+      "bottomRightX": 495,
+      "bottomRightY": 152,
+      "content": "**PLACAS DE EQUIPO PESADO:** Tendrán las mismas características que las placas únicas de los vehículos particulares en general.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 168,
+      "bottomRightX": 202,
+      "bottomRightY": 181,
+      "content": "## II. PLACAS OFICIALES",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 183,
+      "bottomRightX": 271,
+      "bottomRightY": 197,
+      "content": "### Placa Única de Vehículos Estatales:",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 197,
+      "bottomRightX": 495,
+      "bottomRightY": 228,
+      "content": "Las Placas Únicas de Vehículos Estatales tendrán las mismas características que las Placas Únicas de Vehículos Particulares en general, con excepción de:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 242,
+      "bottomRightX": 497,
+      "bottomRightY": 513,
+      "content": "- En lugar del año troquelado (2017) llevará en la parte inferior de formacentrada, troquelado en alto relieve y en color negro la palabra \"OFICIAL\".\n- En la esquina superior izquierda, remplazando el logo más reciente de la ATTT, se ubicará en alto relieve y color negro el número \"20\" y en la esquina superior derecha, remplazando la numeración de alta seguridad que en este lugar llevan las Placas Únicas de Vehículos Particulares, se ubicará en alto relieve y color negro el número \"17\".\n- Numeración de alta seguridad: En la parte media izquierda de cada placa habrá impreso de forma vertical y planamente (de tal forma que no obstruye la nomenclatura) un número de serie consecutivo de ocho (8) dígitos. Esta numeración formará parte integral del material reflectivo, por lo que no será posible removerla mediante el uso de métodos químicos o físicos sin destruir parcial o totalmente el material. Además no alterará los colores de la placa, su diseño ni el grado de retro-reflectividad de la misma. La misma numeración de alta seguridad se repetirá en forma de un código de barras impreso en el reverso de cada placa, para permitir su identificación y/o procesamiento electrónico.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 529,
+      "bottomRightX": 497,
+      "bottomRightY": 697,
+      "content": "**Placas de Motocicletas Estatales:** La placa (lata) será de cien punto cuatro milímetros (100.4 mm) de alto por doscientos uno punto cinco milímetros (201.5) mm de largo. Las demás características serán iguales a las placas únicas de los vehículos estatales, excepto los orificios, que serán redondos y estarán ubicados a cuarenta y siete punto cinco milímetros (47.5 mm) medidos desde los bordes laterales al centro de los orificios, y diecisiete punto cinco milímetros (17.5 mm) medidos desde el borde superior al centro de los orificios, además del tamaño de la franja de color amarillo limón, que será de veintitrés punto cinco milímetros (23.5 mm) y un ancho de ciento noventa y cinco milímetros (195 mm). El borde inferior de esta franja estará ubicado a veintisiete milímetros (27 mm) medidos desde el borde superior de la placa y la misma estará centrada a lo ancho de la placa.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 709,
+      "bottomRightX": 497,
+      "bottomRightY": 785,
+      "content": "**Placas de la Autoridad del Canal:** Centrado en la parte inferior tendrá troquelado en alto relieve las siglas \"ACP\", en reemplazo de la palabra \"OFICIAL\" que en el mismo lugar tienen las Placas Únicas de Vehículos Estatales. En el centro las siglas CP con su respectiva numeración. Las demás características serán iguales a las Placas Únicas de Vehículos Estatales.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 799,
+      "bottomRightX": 497,
+      "bottomRightY": 891,
+      "content": "**Placas Diplomáticas:** Las placas otorgadas por el Ministerio de Relaciones Exteriores tendrán en el centro las siglas CC, CH, MI, CD, RCD, MCD, MADM, ADM, PH, PE, MMI o RMI (dependiendo de la posición o cargo) seguido de su respectiva numeración de acuerdo al rango que corresponda según asignación del Ministerio de Relaciones Exteriores. Demás características iguales a las Placas Únicas de Vehículos Particulares en general.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 307,
+      "topLeftY": 880,
+      "bottomRightX": 500,
+      "bottomRightY": 905,
+      "content": "AUTORIDAD DEL TRANSITO Y TRANSPORTE TERRESTRE\ncertifica que lo anterior es fiel copia de su original.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 289,
+      "topLeftY": 905,
+      "bottomRightX": 522,
+      "bottomRightY": 935,
+      "content": "Secretario General",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 301,
+      "topLeftY": 947,
+      "bottomRightX": 500,
+      "bottomRightY": 963,
+      "content": "Panamá, 1 De Abril De 20",
+      "confidenceScores": null,
+      "type": "text"
+    }
+  ]
+}

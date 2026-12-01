@@ -1,0 +1,173 @@
+{
+  "index": 11,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "12",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 103,
+      "bottomRightX": 504,
+      "bottomRightY": 135,
+      "content": "8.4 Cargas de Viento 87\n8.5 Diseño por desempo deestructuras de concreto estructural 87",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 144,
+      "bottomRightX": 504,
+      "bottomRightY": 159,
+      "content": "# CAPÍTULO 9 - ACERO... 88",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 174,
+      "bottomRightX": 504,
+      "bottomRightY": 239,
+      "content": "9.1 Diseño Estructural 88\n9.2 Acero formado en frío 89\n9.3 Proteccion estructural contra fuego 89\n9.4 Combinaciones de Carga 89",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 248,
+      "bottomRightX": 504,
+      "bottomRightY": 262,
+      "content": "# CAPÍTULO 10 - MADERA... 90",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 278,
+      "bottomRightX": 504,
+      "bottomRightY": 327,
+      "content": "10.1 Diseño estructural 90\n10.2 Proteccion estructural contra fuego 90\n10.3 Propiedades Mecánicas 90",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 128,
+      "topLeftY": 330,
+      "bottomRightX": 504,
+      "bottomRightY": 379,
+      "content": "10.3.1 Propiedadesbasicas 90\n10.3.2 Propiedades de diseño 91\n10.3.3 Maderas de Panamá 91",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 388,
+      "bottomRightX": 504,
+      "bottomRightY": 402,
+      "content": "# CAPÍTULO 11 - MAMPOSTERÍA... 93",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 417,
+      "bottomRightX": 504,
+      "bottomRightY": 450,
+      "content": "11.1 Diseño estructural 93\n11.2 Proteccion estructural contra fuego 93",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 458,
+      "bottomRightX": 504,
+      "bottomRightY": 473,
+      "content": "# CAPÍTULO 12 - ALUMINIO... 94",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 488,
+      "bottomRightX": 504,
+      "bottomRightY": 503,
+      "content": "12.1 Diseño estructural... 94",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 512,
+      "bottomRightX": 504,
+      "bottomRightY": 526,
+      "content": "# CAPÍTULO 13 - MATERIALES COMPUESTOS... 95",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 541,
+      "bottomRightX": 504,
+      "bottomRightY": 608,
+      "content": "13.1 Barras de Polimeros Reforzados con fibras 95\n13.2 Tendones de polímeros reforzados con fibras 95\n13.3 Sistemas externamente adheridos 96\n13.4 Materiales no cubiertos por este numero 96",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 616,
+      "bottomRightX": 504,
+      "bottomRightY": 630,
+      "content": "# CAPÍTULO 14 - INFRAESTRUCTURA... 98",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 646,
+      "bottomRightX": 504,
+      "bottomRightY": 677,
+      "content": "14.1 Obras de Infraestructura 98\n14.2 Clasificacion 98",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 489,
+      "topLeftY": 699,
+      "bottomRightX": 497,
+      "bottomRightY": 708,
+      "content": "x",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

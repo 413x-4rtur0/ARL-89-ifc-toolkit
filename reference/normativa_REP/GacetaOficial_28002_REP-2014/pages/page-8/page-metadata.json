@@ -1,0 +1,212 @@
+{
+  "index": 7,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 39,
+      "topLeftY": 13,
+      "bottomRightX": 80,
+      "bottomRightY": 24,
+      "content": "No. 28002",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 221,
+      "topLeftY": 13,
+      "bottomRightX": 397,
+      "bottomRightY": 25,
+      "content": "Gaceta Oficial Digital, lunes 04 de abril de 2016",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 559,
+      "bottomRightY": 24,
+      "content": "8",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 40,
+      "bottomRightX": 131,
+      "bottomRightY": 94,
+      "content": "![img-6.jpeg](img-6.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-6.jpeg"
+    },
+    {
+      "topLeftX": 473,
+      "topLeftY": 37,
+      "bottomRightX": 561,
+      "bottomRightY": 97,
+      "content": "![img-7.jpeg](img-7.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-7.jpeg"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 89,
+      "bottomRightX": 438,
+      "bottomRightY": 120,
+      "content": "# REPÚBLICA DE PANAMÁ\nAUTORIDAD DE ASEO URBANO Y DOMICILIARIO",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 228,
+      "topLeftY": 143,
+      "bottomRightX": 376,
+      "bottomRightY": 171,
+      "content": "# RESOLUCIÓN N° AG-48-2016\nDe 30 de marzo de 2016",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 175,
+      "topLeftY": 194,
+      "bottomRightX": 426,
+      "bottomRightY": 236,
+      "content": "EL ADMINISTRADOR GENERAL DE LA\nAUTORIDAD DE ASEO URBANO Y DOMICILIARIO\nEn uso de sus facultades legales,",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 254,
+      "topLeftY": 247,
+      "bottomRightX": 347,
+      "bottomRightY": 260,
+      "content": "# CONSIDERANDO:",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 270,
+      "bottomRightX": 512,
+      "bottomRightY": 322,
+      "content": "Que la Ley N° 51 de 29 de septiembre de 2010, crea la Autoridad de Aseo Urbano y Domiciliario (AAUD), como entidad pública especializada, con competencia nacional, personería jurídica y autonomía en su régimen interno, sujeta a las políticas del órgano Ejecutivo.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 334,
+      "bottomRightX": 512,
+      "bottomRightY": 402,
+      "content": "Que el artículo 9 de la Resolución de Junta Directiva de la Autoridad de Aseo Urbano y Domiciliario N° 10-2011 de 28 de marzo de 2011, por medio de la cual se adopta el Reglamento Interno de la Autoridad de Aseo Urbano y Domiciliario, establece que el Administrador General en su condición de autoridad nominadora es el responsable de la conducción técnica y administrativa de la institución.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 411,
+      "bottomRightX": 512,
+      "bottomRightY": 455,
+      "content": "Que es necesario delegar un funcionario ad interim en el cargo de Secretario General de la Autoridad de Aseo Urbano y Domiciliario en reemplazo del titular en vistas de que el Ingeniero Gabriel de la Iglesia estará ausente del 31 de marzo al 4 de abril.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 462,
+      "bottomRightX": 511,
+      "bottomRightY": 492,
+      "content": "Que, ante lo señalado, el Administrador General de la Autoridad de Aseo Urbano y Domiciliario, en uso de sus facultades legales:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 267,
+      "topLeftY": 517,
+      "bottomRightX": 331,
+      "bottomRightY": 530,
+      "content": "# RESUELVE:",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 539,
+      "bottomRightX": 511,
+      "bottomRightY": 608,
+      "content": "PRIMERO: DESIGNAR a la Lcda. ANGELA HEALY WATKINS DE WEINSTEIN, empleada No.13 de la Autoridad de Aseo Urbano y Domiciliario como Secretaria General encargada de la Autoridad de Aseo Urbano y Domiciliario desde el 31 de marzo de 2016 hasta el 4 de abril de 2016 y delegar en su persona todas la funciones y facultades inherentes a este cargo durante este tiempo.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 616,
+      "bottomRightX": 449,
+      "bottomRightY": 635,
+      "content": "SEGUNDO: Esta Resolución entra a regir a partir del 31 de marzo de 2016.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 642,
+      "bottomRightX": 510,
+      "bottomRightY": 672,
+      "content": "FUNDAMENTO LEGAL: Ley 51 de 29 de septiembre de 2010; Ley 38 de 31 de julio de 2000, y demás complementarias y concordantes.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 680,
+      "bottomRightX": 244,
+      "bottomRightY": 697,
+      "content": "COMUNÍQUESE Y CÚMPLASE,",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 244,
+      "topLeftY": 686,
+      "bottomRightX": 310,
+      "bottomRightY": 750,
+      "content": "",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 224,
+      "topLeftY": 747,
+      "bottomRightX": 370,
+      "bottomRightY": 774,
+      "content": "ELADIO J. GUARDIA C.\nADMINISTRADOR GENERAL",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 789,
+      "bottomRightX": 112,
+      "bottomRightY": 800,
+      "content": "EG/ah",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 241,
+      "topLeftY": 811,
+      "bottomRightX": 364,
+      "bottomRightY": 943,
+      "content": "![img-8.jpeg](img-8.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-8.jpeg"
+    }
+  ]
+}

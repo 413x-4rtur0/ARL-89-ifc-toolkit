@@ -1,0 +1,138 @@
+{
+  "index": 14,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "15",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 79,
+      "bottomRightX": 541,
+      "bottomRightY": 159,
+      "content": "![img-9.jpeg](img-9.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-9.jpeg"
+    },
+    {
+      "topLeftX": 169,
+      "topLeftY": 102,
+      "bottomRightX": 433,
+      "bottomRightY": 122,
+      "content": "# CAPÍTULO 1 - REQUISITOS GENERALES",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 139,
+      "bottomRightX": 184,
+      "bottomRightY": 154,
+      "content": "# 1.1 Alcance",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 171,
+      "bottomRightX": 503,
+      "bottomRightY": 210,
+      "content": "El Reglamento de Diseño Estructural para la República de Panamá, Versión 2021, rige en todo en territorio de la República de Panamá.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 226,
+      "bottomRightX": 194,
+      "bottomRightY": 242,
+      "content": "# 1.2 Propósito",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 259,
+      "bottomRightX": 505,
+      "bottomRightY": 387,
+      "content": "Los requisitos del Reglamento tienen como intención asegurar contra el colapso de la estructura o contra fallas estructurales mayores y, en este sentido, son requisitos mínimos. La protección contra daños a elementos no-estructurales podría requerir el diseño de estructuras de mayor resistencia y rigidez que las que resulten de la aplicación del Reglamento.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 402,
+      "bottomRightX": 184,
+      "bottomRightY": 417,
+      "content": "# 1.3 General",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 434,
+      "bottomRightX": 507,
+      "bottomRightY": 517,
+      "content": "El diseño estructural cumplirá con el Capítulo 1 de Cargas de Diseño Mínimas para Edificios y otras Estructuras (Minimum Design Loads for Buildings and Other Structures), ASCE/SEI 7-05. Se usará como referencia el Capítulo C1 de ASCE/SEI 7-05.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 532,
+      "bottomRightX": 507,
+      "bottomRightY": 594,
+      "content": "Excepción: no se exige cumplir con la Sección 1.8, que adopta a la Administración de Seguridad y Salud Ocupacional (OSHA) como referencia.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 697,
+      "bottomRightX": 280,
+      "bottomRightY": 710,
+      "content": "CAPÍTULO 1 - REQUISITOS GENERALES",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 487,
+      "topLeftY": 697,
+      "bottomRightX": 497,
+      "bottomRightY": 707,
+      "content": "1",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "index": 0,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 559,
+      "bottomRightY": 26,
+      "content": "1",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 92,
+      "bottomRightX": 445,
+      "bottomRightY": 148,
+      "content": "# REPÚBLICA DE PANAMÁ\nMINISTERIO DE OBRAS PÚBLICAS\nJUNTA TÉCNICA DE INGENIERÍA Y ARQUITECTURA\n(Ley 15 del 26 de enero 1959)",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 223,
+      "topLeftY": 159,
+      "bottomRightX": 380,
+      "bottomRightY": 186,
+      "content": "Resolución No. JTIA 020-2022\nde 22 de junio de 2022",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 197,
+      "bottomRightX": 490,
+      "bottomRightY": 225,
+      "content": "# POR MEDIO DE LA CUAL SE ADOPTA EL REGLAMENTO PARA EL\nDISEÑO ESTRUCTURAL DE LA REPÚBLICA DE PANAMÁ (REP-2021).",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 253,
+      "topLeftY": 236,
+      "bottomRightX": 349,
+      "bottomRightY": 250,
+      "content": "# CONSIDERANDO",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 263,
+      "bottomRightX": 511,
+      "bottomRightY": 329,
+      "content": "Que la Junta Técnica de Ingeniería y Arquitectura (JTIA) es una entidad\ngubernamental, creada y fundamentada en la Ley 15 de 26 de enero de 1959,\nmodificada por la Ley No. 53 de 4 de febrero de 1963 y la Ley No. 21 de 20 de junio\nde 2007, por la cual se regula el ejercicio de las profesiones de ingeniería y\narquitectura.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 341,
+      "bottomRightX": 512,
+      "bottomRightY": 394,
+      "content": "Que de conformidad con lo establecido en el literal K del Artículo 12 de la Ley 15\nde 26 de enero de 1959, le corresponde a la Junta Técnica de Ingeniería y\nArquitectura, interpretar y reglamentar la presente Ley en todos los aspectos de\ncarácter estrictamente técnicos.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 406,
+      "bottomRightX": 512,
+      "bottomRightY": 485,
+      "content": "Que mediante Decreto Ejecutivo 257 de 3 de septiembre de 1965, se reglamenta\nla Ley 15 de 26 de enero de 1959, estableciendo en el literal G del artículo 27 que\nle corresponde a la Junta Técnica de Ingeniería y Arquitectura fijar los requisitos y\nlas condiciones técnicas necesarias que deben seguirse en la elaboración de\nplanos y especificaciones, y en la ejecución en general de toda obra de Ingeniería\ny Arquitectura en el territorio de la República de Panamá.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 497,
+      "bottomRightX": 512,
+      "bottomRightY": 549,
+      "content": "Que mediante la Resolución No. 188 de 9 de febrero de 1983, publicada en Gaceta\nOficial No. 19765 de 7 de marzo de 1983, se adoptó el Reglamento para el Diseño\nEstructural de la República de Panamá, y se nombró un Comité Consultivo\nPermanente para estudio y actualización del mismo.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 561,
+      "bottomRightX": 512,
+      "bottomRightY": 614,
+      "content": "Que mediante Resolución No. JTIA 004 de 20 enero de 2021, publicada en Gaceta\nOficial No. 29245 de 19 de marzo en 2021, se designó a los integrantes del Comité\nConsultivo Permanente para el análisis, estudio y aplicación del reglamento para el\ndiseño estructural panameño (REP-2014).",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 626,
+      "bottomRightX": 512,
+      "bottomRightY": 666,
+      "content": "Que en virtud de las nuevas tendencias constructivas y a las modificaciones y el\nestablecimiento de nuevas normativas, se hace necesario actualizar el Reglamento\npara el Diseño Estructural en la República de Panamá.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 677,
+      "bottomRightX": 512,
+      "bottomRightY": 731,
+      "content": "Que el Comité Consultivo Permanente entregó a la Junta Técnica de Ingeniería y\nArquitectura, el Reglamento para el Diseño Estructural en la República de Panamá\n2021 (REP-2021), el cual actualiza el Reglamento para el Diseño Estructural en la\nRepública de Panamá 2014 (REP-2014).",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 743,
+      "bottomRightX": 512,
+      "bottomRightY": 796,
+      "content": "Que en Reunión Extraordinaria del Pleno de la Junta Técnica de Ingeniería y\nArquitectura, celebrada el 22 de junio de 2022, se aprobó el Reglamento para el\nDiseño Estructural en la República de Panamá 2021 (REP-2021), presentado por el\nComité Consultivo Permanente.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 808,
+      "bottomRightX": 512,
+      "bottomRightY": 835,
+      "content": "Que en virtud de las consideraciones antes expuestas y en uso de sus facultades\nlegales y reglamentarias, el Pleno de la Junta Técnica de Ingeniería y Arquitectura,",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 269,
+      "topLeftY": 847,
+      "bottomRightX": 334,
+      "bottomRightY": 860,
+      "content": "# RESUELVE",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 873,
+      "bottomRightX": 512,
+      "bottomRightY": 900,
+      "content": "PRIMERO: APROBAR el Reglamento para el Diseño Estructural en la República\nde Panamá 2021 (REP-2021) contenido en el Anexo 1 de esta Resolución.",
+      "confidenceScores": null,
+      "type": "text"
+    }
+  ]
+}

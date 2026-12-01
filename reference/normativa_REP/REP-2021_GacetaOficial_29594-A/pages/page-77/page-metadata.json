@@ -1,0 +1,124 @@
+{
+  "index": 76,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 405,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 564,
+      "bottomRightY": 25,
+      "content": "77",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 489,
+      "topLeftY": 47,
+      "bottomRightX": 568,
+      "bottomRightY": 126,
+      "content": "![img-50.jpeg](img-50.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-50.jpeg"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 107,
+      "bottomRightX": 341,
+      "bottomRightY": 328,
+      "content": "![img-51.jpeg](img-51.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-51.jpeg"
+    },
+    {
+      "topLeftX": 357,
+      "topLeftY": 138,
+      "bottomRightX": 491,
+      "bottomRightY": 313,
+      "content": "![img-52.jpeg](img-52.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-52.jpeg"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 348,
+      "bottomRightX": 493,
+      "bottomRightY": 365,
+      "content": "FIG. 2 – Secciones transversales de cimientos de paredes exteriores",
+      "confidenceScores": null,
+      "type": "caption"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 386,
+      "bottomRightX": 298,
+      "bottomRightY": 589,
+      "content": "![img-53.jpeg](img-53.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-53.jpeg"
+    },
+    {
+      "topLeftX": 316,
+      "topLeftY": 394,
+      "bottomRightX": 491,
+      "bottomRightY": 534,
+      "content": "![img-54.jpeg](img-54.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-54.jpeg"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 609,
+      "bottomRightX": 498,
+      "bottomRightY": 625,
+      "content": "FIG. 3 – Secciones transversales de cimientos de paredes interiores",
+      "confidenceScores": null,
+      "type": "caption"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 696,
+      "bottomRightX": 284,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 7 - LA VIVIENDA UNIFAMILIAR",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 484,
+      "topLeftY": 696,
+      "bottomRightX": 497,
+      "bottomRightY": 705,
+      "content": "63",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

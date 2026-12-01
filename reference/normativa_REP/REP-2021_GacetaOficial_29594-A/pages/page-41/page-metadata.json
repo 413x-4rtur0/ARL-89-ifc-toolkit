@@ -1,0 +1,121 @@
+{
+  "index": 40,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 564,
+      "bottomRightY": 26,
+      "content": "41",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 473,
+      "topLeftY": 52,
+      "bottomRightX": 552,
+      "bottomRightY": 129,
+      "content": "![img-28.jpeg](img-28.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-28.jpeg"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 103,
+      "bottomRightX": 504,
+      "bottomRightY": 140,
+      "content": "modo que se pueda garantizar la seguridad durante la etapa constructiva.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 159,
+      "bottomRightX": 505,
+      "bottomRightY": 262,
+      "content": "La campaña de exploración tiene que caracterizar la rigidez y resistencia de los suelos y rocas en el sitio. En caso de proyectos que involucran sótanos profundos, la campaña de exploración también tiene que proporcionar los coeficientes de permeabilidad de las rocas que estarán en contacto con las estructuras de sótanos.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 278,
+      "bottomRightX": 507,
+      "bottomRightY": 427,
+      "content": "Los cimientos superficiales se utilizan cuando los estratos geológicos que se encuentran a pocos metros de profundidad cuentan con la capacidad portante adecuada para atender la demanda impuesta por la estructura. El cuadro 6.3.1 presenta criterios establecidos en la práctica para determinar los asentamientos tolerables de estructuras apoyadas en cimientos superficiales. Estos criterios, son indicativos de que la estructura tendrá un desempeño aceptable.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 442,
+      "bottomRightX": 504,
+      "bottomRightY": 479,
+      "content": "Tabla 6.3-1: Asentamiento vertical y distorsión angular permisible en edificaciones",
+      "confidenceScores": null,
+      "type": "caption"
+    },
+    {
+      "topLeftX": 133,
+      "topLeftY": 494,
+      "bottomRightX": 476,
+      "bottomRightY": 616,
+      "content": "|  Tipo de Suelo | Asentamiento vertical | Distorsión angular  |\n| --- | --- | --- |\n|  Arena (o suelos predominantemente granulares) | 25 mm | 1/500  |\n|  Arcilla (o suelos predominantemente cohesivos) | 50 mm | 1/500  |",
+      "confidenceScores": null,
+      "type": "table",
+      "tableId": null
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 647,
+      "bottomRightX": 505,
+      "bottomRightY": 684,
+      "content": "La distorsión angular ofrece una manera práctica de tomar en consideración los asentamientos diferenciales.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 696,
+      "bottomRightX": 221,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 6 - GEOTECNIA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 483,
+      "topLeftY": 696,
+      "bottomRightX": 496,
+      "bottomRightY": 706,
+      "content": "27",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

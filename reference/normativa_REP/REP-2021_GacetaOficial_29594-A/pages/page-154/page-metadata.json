@@ -1,0 +1,219 @@
+{
+  "index": 153,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "154",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 478,
+      "topLeftY": 38,
+      "bottomRightX": 558,
+      "bottomRightY": 119,
+      "content": "![img-109.jpeg](img-109.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-109.jpeg"
+    },
+    {
+      "topLeftX": 193,
+      "topLeftY": 70,
+      "bottomRightX": 417,
+      "bottomRightY": 82,
+      "content": "Manual de Diseño de Puentes de la República de Panamá",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 107,
+      "bottomRightX": 301,
+      "bottomRightY": 131,
+      "content": "Los criterios de esta norma aplicarán tanto a estructuras temporales como a estructuras permanentes.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 135,
+      "bottomRightX": 301,
+      "bottomRightY": 204,
+      "content": "Asimismo, los requisitos de este reglamento aplicarán a las comprobaciones correspondientes a la evaluación, rehabilitación, refuerzo, y ampliaciones de puentes y otras estructuras existentes, en adición a cualquiera especificación técnica suplementaria que el promotor de una obra establezca para cada caso.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 208,
+      "bottomRightX": 301,
+      "bottomRightY": 231,
+      "content": "El cumplimiento de este reglamento será condición necesaria para",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 237,
+      "bottomRightX": 301,
+      "bottomRightY": 323,
+      "content": "- Autorizar la aperture al tráfico o puesta en servicios de un puente o una estructura de paso\n- Habilitar el cruce de un puente o una estructura sobre áreas de uso o de circulación humana, tales como una carretera, un ferrocarril, ríos y canales navegables, itinerarios peatonales, ciclovías y/o otros elementos de infraestructura existentes.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 309,
+      "topLeftY": 107,
+      "bottomRightX": 530,
+      "bottomRightY": 152,
+      "content": "Obras de paso para cualquier tipo de vía (carretera, ferrocarril, ciclovía, peatonal) y sus obras de acompañamiento (escaleras, rampas de acceso y muros de contención)",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 324,
+      "topLeftY": 158,
+      "bottomRightX": 531,
+      "bottomRightY": 302,
+      "content": "- Obras de drenaje transversal tales como puentes, cajones, y alcantarillas pluviales\n- Cruces y obras de paso para cualquier tipo de conducción (agua, oleoductos, gasoductos, etc.)\n- Análisis y diseño de tabales\n- Estructuras temporales utilizadas en la construcción de cualquier puente o estructura permanente, tales como las cimbras, formaletas, carros de avance, vigas de lanzamiento, nariz de lanzamiento, elementos auxiliares de soporte y retenida, etc.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 377,
+      "bottomRightX": 240,
+      "bottomRightY": 390,
+      "content": "# 1.4. Estándares de Referencia",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 406,
+      "bottomRightX": 223,
+      "bottomRightY": 417,
+      "content": "# 1.4.1. Estándares de Diseño",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 439,
+      "bottomRightX": 299,
+      "bottomRightY": 506,
+      "content": "Si durante el proceso de diseño de puentes y otras estructuras se requiera aplicar algún concepto que no esté definido en este reglamento, se deberán aplicarle forma complementaria las normas y referencias listadas a continuación en conjunto con el resto de la normativa vigente de la República de Panamá.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 509,
+      "bottomRightX": 299,
+      "bottomRightY": 576,
+      "content": "Cuando no se indique la versión de la normativa (código, guía o reglamento), se utilizará la última versión a la fecha de entrada en vigor de este reglamento. Se deberán utilizar todas las adendas y fe de errata disponibles para cada referencia, incluyendo aquellas escritas posterior a la emisión de este manual.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 580,
+      "bottomRightX": 299,
+      "bottomRightY": 614,
+      "content": "En caso de conflictos con otras referencias y normativas, los criterios del AASHTO prevalecerán sobre los criterios de las otras normativas.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 619,
+      "bottomRightX": 299,
+      "bottomRightY": 642,
+      "content": "Las siguientes normativas se considerarán como parte integral de este documento.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 311,
+      "topLeftY": 390,
+      "bottomRightX": 335,
+      "bottomRightY": 401,
+      "content": "# C1.4",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 311,
+      "topLeftY": 406,
+      "bottomRightX": 342,
+      "bottomRightY": 418,
+      "content": "# C1.4.1",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 309,
+      "topLeftY": 440,
+      "bottomRightX": 530,
+      "bottomRightY": 486,
+      "content": "La normativa AASHTO rige la mayoría de los aspectos de diseño para los proyectos de infraestructura. Este artículo especifica cuales ediciones serán utilizadas durante el proceso de diseño.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 490,
+      "bottomRightX": 530,
+      "bottomRightY": 625,
+      "content": "Para ciertos elementos, el diseñador tendrá que consultar referencias suplementarias. Por ejemplo, el diseño de anclajes empotrados en concreto debe realizarse según el ACI y la verificación de rigidez mínima de un diafragma para puentes de acero debería realizarse según la AISC, ya que el AASHTO no provee ecuaciones para estas verificaciones. Al consultar estas referencias suplementarias, es posible encontrar conflictos entre estas (las cuales están orientadas a edificaciones) y las del AASHTO (las cuales están orientadas a obras de infraestructura). Este artículo especifica la resolución de estos conflictos.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 309,
+      "topLeftY": 630,
+      "bottomRightX": 530,
+      "bottomRightY": 676,
+      "content": "Las siguientes referencias no forman parte de este reglamento salvo que se indique lo contrario, pero se recomienda consultar estas referencias para la determinación de buenas prácticas de diseño.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 298,
+      "topLeftY": 710,
+      "bottomRightX": 312,
+      "bottomRightY": 720,
+      "content": "1-3",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

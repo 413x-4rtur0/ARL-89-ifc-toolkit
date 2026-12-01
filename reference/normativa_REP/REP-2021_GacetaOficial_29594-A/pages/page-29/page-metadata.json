@@ -1,0 +1,129 @@
+{
+  "index": 28,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "29",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 196,
+      "topLeftY": 103,
+      "bottomRightX": 321,
+      "bottomRightY": 119,
+      "content": "$$C_s = 0.044S_{DSI} \\geq 0.01$$",
+      "confidenceScores": null,
+      "type": "equation"
+    },
+    {
+      "topLeftX": 467,
+      "topLeftY": 70,
+      "bottomRightX": 544,
+      "bottomRightY": 147,
+      "content": "![img-19.jpeg](img-19.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-19.jpeg"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 136,
+      "bottomRightX": 504,
+      "bottomRightY": 173,
+      "content": "### 5.3 Requisitos de diseño sísmico para componentes no estructurales",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 190,
+      "bottomRightX": 505,
+      "bottomRightY": 293,
+      "content": "Los requisitos de diseño sísmico para componentes no estructurales se determinarán según el Capítulo 13 de Cargas de Diseño Mínimas para Edificios y Otras Estructuras (Minimum Design Loads for Buildings and Other Structures) ASCE/SEI 7-05. Se usará como referencia el Capítulo C13 de ASCE/SEI 7-05.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 311,
+      "bottomRightX": 505,
+      "bottomRightY": 348,
+      "content": "### 5.4 Requisitos de diseño sísmico según el tipo de material y requisitos de detalle",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 365,
+      "bottomRightX": 505,
+      "bottomRightY": 469,
+      "content": "Los requisitos de diseño sísmico según el tipo de material y requisitos de detalle se determinarán según el Capítulo 14 de Cargas de Diseño Mínimas para Edificios y otras Estructuras (Minimum Design Loads for Buildings and Other Structures) ASCE/SEI 7-05. Se usará como referencia el Capítulo C14 de ASCE/SEI 7-05.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 486,
+      "bottomRightX": 505,
+      "bottomRightY": 522,
+      "content": "### 5.5 Requisitos de diseño sísmico para estructuras distintas a edificios",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 540,
+      "bottomRightX": 507,
+      "bottomRightY": 666,
+      "content": "Los requisitos de diseño sísmico para estructuras distintas a edificios se determinarán según el Capítulo 15 de Cargas de Diseño Mínimas para Edificios y otras Estructuras (Minimum Design Loads for Buildings and Other Structures) ASCE/SEI 7-05. Se usará como referencia el Capítulo C15 de ASCE/SEI 7-05, incorporando el requisito de cortante sísmico basal mínimo según lo establece la sección 5.2.1 del REP-14.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 698,
+      "bottomRightX": 314,
+      "bottomRightY": 710,
+      "content": "CAPÍTULO 5 - REQUISITOS DE DISEÑO SÍSMICO",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 484,
+      "topLeftY": 698,
+      "bottomRightX": 496,
+      "bottomRightY": 708,
+      "content": "15",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

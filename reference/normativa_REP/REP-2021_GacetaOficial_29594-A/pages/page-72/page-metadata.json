@@ -1,0 +1,101 @@
+{
+  "index": 71,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "72",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 104,
+      "bottomRightX": 507,
+      "bottomRightY": 428,
+      "content": "La longitud maxima de paredes sin apoyo transversal no excedera 2750 mm cuando Sean paralelas a la direccion de las carriolas de techo, o perpendiculares a la direccion de las carriolas de techo que no les sirven de apoyo.\nEn caso de que el arriostramento en la direccion perpendicular al plano de la pared se haga mediante columnas de amarre, las mismas deben estar debidamente connectadas a la fundacion y al techo. Se deben demostrar, mediante analisis, que estas columnas tienen la calidad suficiente para absorber el momento de volteo causado por las fuerzas laterales. Este sistemasrequireira de vigas de amarre perpendicularares a la pared a nivel de techo, que garantien la transmisión de las fuerzas laterales a las paredes perpendiculares del resto de la vivienda, a trovés de la action de diafragma de techo.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 445,
+      "bottomRightX": 226,
+      "bottomRightY": 460,
+      "content": "# 7.3.3 Confinamiento",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 477,
+      "bottomRightX": 507,
+      "bottomRightY": 515,
+      "content": "Las paredes deberán ser confinadas por elementos de borde verticales (columnas de amarre) y horizontales (vigas de amarre).",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 531,
+      "bottomRightX": 270,
+      "bottomRightY": 547,
+      "content": "# 7.3.3.1 Vigas de amarre",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 564,
+      "bottomRightX": 508,
+      "bottomRightY": 667,
+      "content": "Se colocarán vigas de amarre sobre todas las paredes, interiores y exteriores. Las dimensiones y refuerzo mínimos de estas vigas serán de 100 mm de espesor y 250 mm de alto. En las vigas que sirven de apoyo al techo se utilizará un refuerzo de 2 No. 4 longitudinales y estribos abiertos de No. 3 a 200 mm de separación. En las vigas que",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 698,
+      "bottomRightX": 285,
+      "bottomRightY": 710,
+      "content": "CAPÍTULO 7 - LA VIVIENDA UNIFAMILIAR",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 485,
+      "topLeftY": 698,
+      "bottomRightX": 498,
+      "bottomRightY": 707,
+      "content": "58",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

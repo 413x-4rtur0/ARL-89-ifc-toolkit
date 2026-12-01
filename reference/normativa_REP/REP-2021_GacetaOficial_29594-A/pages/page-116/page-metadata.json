@@ -1,0 +1,93 @@
+{
+  "index": 115,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 551,
+      "topLeftY": 14,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "116",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 122,
+      "topLeftY": 101,
+      "bottomRightX": 487,
+      "bottomRightY": 144,
+      "content": "## CAPÍTULO 15 - REMODELACIÓN DE ESTRUCTURAS EXISTENTES",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 58,
+      "bottomRightX": 546,
+      "bottomRightY": 136,
+      "content": "![img-89.jpeg](img-89.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-89.jpeg"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 163,
+      "bottomRightX": 213,
+      "bottomRightY": 178,
+      "content": "### 15.1 Definiciones",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 196,
+      "bottomRightX": 508,
+      "bottomRightY": 676,
+      "content": "- • **Estructura existente.** Es aquella estructura construida con anterioridad a la entrada en vigencia del REP 2021, la cual va a ser objeto de estudio o cambio. Esta estructura puede estar construida cumpliendo códigos de diseño anteriores al REP 2021 o no tener código de diseño.\n- • **Evaluación de la estructura.** Proceso que debe seguirse para determinar el efecto que tiene en la estructura existente, las cargas del REP 2021 y los cambios que desean realizarse. El concepto de evaluación estructural también contempla los casos en los que se requiera estudiar la condición actual en la que se encuentra una estructura existente.\n- • **Remodelación no estructural.** Cambios en el interior de un edificio o alguna otra facilidad, tales como movimiento de paredes no estructurales, decoración interna o externa, o sistemas no estructurales, que no implica alteración estructural, incremento de área o peso, incremento de riesgo ocupacional ni cambio de uso. En estos casos no es necesario hacer una evaluación estructural.\n- • **Adiciones estructuralmente independientes.** Una adición que sea estructuralmente independiente es aquella que no produce efectos en la estructura existente.\n- • **Adiciones estructuralmente dependientes.** Una adición estructuralmente dependiente es aquella que produce acciones",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 695,
+      "bottomRightX": 390,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 15 - REMODELACIÓN DE ESTRUCTURAS EXISTENTES",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 478,
+      "topLeftY": 695,
+      "bottomRightX": 498,
+      "bottomRightY": 707,
+      "content": "102",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

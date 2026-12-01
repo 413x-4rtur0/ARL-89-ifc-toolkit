@@ -1,0 +1,174 @@
+{
+  "index": 162,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "163",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 193,
+      "topLeftY": 68,
+      "bottomRightX": 417,
+      "bottomRightY": 81,
+      "content": "Manual de Diseño de Puentes de la República de Panamá",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 478,
+      "topLeftY": 43,
+      "bottomRightX": 554,
+      "bottomRightY": 120,
+      "content": "![img-115.jpeg](img-115.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-115.jpeg"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 97,
+      "bottomRightX": 423,
+      "bottomRightY": 109,
+      "content": "### 3.3. Evaluación de la Sismo-resistencia de los Puentes Existentes",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 114,
+      "bottomRightX": 531,
+      "bottomRightY": 172,
+      "content": "La evaluación de la sismo-resistencia consiste en determinar la capacidad del puente para soportar los movimientos sísmicos sin que ocurra un desplome total o parcial de la estructura, permitiendo el uso de la vía como medio de enlace después de la ocurrencia de un sismo. El grado de vulnerabilidad sísmica de un puente es un índice que permite determinar aquellos puentes con mayor riesgo de sufrir daños bajo la acción de un movimiento sísmico, este depende de tres elementos",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 122,
+      "topLeftY": 177,
+      "bottomRightX": 318,
+      "bottomRightY": 226,
+      "content": "- Grado de vulnerabilidad de los componentes.\n- Sismicidad de la zona\n- Importancia de la estructura",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 246,
+      "bottomRightX": 305,
+      "bottomRightY": 259,
+      "content": "La evaluación de la sismo-resistencia contempla tres fases",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 122,
+      "topLeftY": 264,
+      "bottomRightX": 517,
+      "bottomRightY": 337,
+      "content": "- Fase inicial Registro de las características estructurales del puente y de las condiciones de sitio vulnerables ante las acciones sísmicas.\n- Fase intermedia Se evalúan en forma detallada los elementos seleccionados previamente y se determinan sus relaciones Capacidad / Demanda.\n- Fase final Análisis de los esquemas de restauración para proceder a su implementación.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 339,
+      "bottomRightX": 531,
+      "bottomRightY": 398,
+      "content": "La evaluación de la vulnerabilidad sísmica incluye actividades asociadas a la evaluación de la estabilidad global de la estructura y a la elaboración de modelos analíticos para determinar los efectos sobre los diferentes elementos estructurales originados por las diferentes cargas impuestas. Con base en los análisis de vulnerabilidad y de capacidad resistente se pueden establecer medidas y procedimientos de y rehabilitación y refuerzo estructural, con el objeto de minimizar la vulnerabilidad y el daño en los puentes.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 417,
+      "bottomRightX": 253,
+      "bottomRightY": 431,
+      "content": "### 3.4. Mantenimiento de Puentes",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 434,
+      "bottomRightX": 237,
+      "bottomRightY": 448,
+      "content": "#### 3.4.1. Tipos de Mantenimiento",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 450,
+      "bottomRightX": 531,
+      "bottomRightY": 488,
+      "content": "El mantenimiento de puentes es una de las actividades más importantes entre las que hay que realizar para llevar a cabo la conservación de una red de carreteras. La falta de mantenimiento adecuado da lugar a problemas de funcionalidad y seguridad que pueden ser graves como:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 122,
+      "topLeftY": 492,
+      "bottomRightX": 290,
+      "bottomRightY": 577,
+      "content": "- Limitaciones de cargas\n- Restricciones de paso\n- Riesgo de accidentes\n- Riesgo de interrupciones de la red vial\n- Acortamiento de la vida útil de la obra",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 597,
+      "bottomRightX": 531,
+      "bottomRightY": 633,
+      "content": "Su objetivo final, como la de toda labor de conservación, es la de preservar las condiciones de servicio de la carretera en el mejor nivel posible. Según la importancia del deterioro observado, las acciones para mantenimiento del puente se clasifican en tres grupos",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 122,
+      "topLeftY": 638,
+      "bottomRightX": 334,
+      "bottomRightY": 688,
+      "content": "- Mantenimiento rutinario o preventivo\n- Reparaciones o mantenimiento correctivo\n- Reforzamientos o mantenimientos de emergencia",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 297,
+      "topLeftY": 709,
+      "bottomRightX": 313,
+      "bottomRightY": 720,
+      "content": "3-6",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

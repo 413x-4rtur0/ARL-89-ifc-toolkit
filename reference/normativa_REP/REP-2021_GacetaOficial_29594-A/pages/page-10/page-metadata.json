@@ -1,0 +1,129 @@
+{
+  "index": 9,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "10",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 61,
+      "bottomRightX": 527,
+      "bottomRightY": 139,
+      "content": "![img-5.jpeg](img-5.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-5.jpeg"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 101,
+      "bottomRightX": 504,
+      "bottomRightY": 150,
+      "content": "7.2.4 Indice de densidad de paredes 54\n7.3 Requerimientos minimos para la construcción típica 54\n7.3.1 El sistema de fundaciones 55",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 139,
+      "topLeftY": 153,
+      "bottomRightX": 503,
+      "bottomRightY": 261,
+      "content": "7.3.1.1 Suelos 55\n7.3.1.2 Paredes perimetrales 55\n7.3.1.3 Paredes interiores 56\n7.3.1.4 Vigas de fundacion 56\n7.3.1.5 Fundaciones sobre suejo expansivo 57",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 270,
+      "bottomRightX": 503,
+      "bottomRightY": 301,
+      "content": "7.3.2 Estabilidad de paredes 57\n7.3.3 Confinamento 58",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 139,
+      "topLeftY": 305,
+      "bottomRightX": 503,
+      "bottomRightY": 342,
+      "content": "7.3.3.1 Vigas de amarre 58\n7.3.3.2 Columnas de amarre 59",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 352,
+      "bottomRightX": 503,
+      "bottomRightY": 503,
+      "content": "7.3.4 Bloques entrecruzados 59\n7.3.5 Refuerzo de aberturas 59\n7.3.6 Paredes con alta no mayor de 2750 mm. 59\n7.3.7 Paredes con alta entre 2750 mm y 3500 mm. 60\n7.3.8 Abertura de Puertas y Ventanas 60\n7.3.9 Vigas intermedias de amarre 61\n7.3.10 Anclajes del refuerzo 61\n7.3.11 El techo 61\n7.3.12 Detalles minimos para la construccion tipica 61",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 507,
+      "bottomRightX": 504,
+      "bottomRightY": 534,
+      "content": "7.4 Especificaciones generales de análisis y diseño para construcción no típica 68",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 537,
+      "bottomRightX": 504,
+      "bottomRightY": 550,
+      "content": "7.4.1 Criterios de diseño 68",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 139,
+      "topLeftY": 553,
+      "bottomRightX": 504,
+      "bottomRightY": 679,
+      "content": "7.4.1.1 Estado limite de falla 69\n7.4.1.2 Estado limite de service 69\n7.4.1.3 Diseño por durabilidad 69\n7.4.1.4 Hipótesis para la obtencion de la resistencia de Diseño a flexocompression 70\n7.4.1.5 Diseño de cimentaciones 71",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 484,
+      "topLeftY": 698,
+      "bottomRightX": 497,
+      "bottomRightY": 708,
+      "content": "viii",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

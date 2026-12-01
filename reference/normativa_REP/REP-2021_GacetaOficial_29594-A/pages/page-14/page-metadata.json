@@ -1,0 +1,66 @@
+{
+  "index": 13,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 27,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 407,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 566,
+      "bottomRightY": 27,
+      "content": "14",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 471,
+      "topLeftY": 57,
+      "bottomRightX": 548,
+      "bottomRightY": 135,
+      "content": "![img-8.jpeg](img-8.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-8.jpeg"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 101,
+      "bottomRightX": 505,
+      "bottomRightY": 281,
+      "content": "4.2. Composición del Comité Revisor ... 12\n4.3. Objetivo y alcance del proceso de revisión externa. ... 12\n5. Instrumentación Sísmica... 15\n5.1. Objetivos ... 15\n5.2. Planeación de la instrumentación, revisiones, instalación y\nmantenimiento ... 15\n5.3. Número mínimo de canales... 16\n5.4. Disposición de la instrumentación ... 16\n5.5. Documentación ... 16\n6. Requisitos para la determinación de la capacidad resistente en\nestructuras de hormigón... 17",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 482,
+      "topLeftY": 698,
+      "bottomRightX": 498,
+      "bottomRightY": 710,
+      "content": "xii",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

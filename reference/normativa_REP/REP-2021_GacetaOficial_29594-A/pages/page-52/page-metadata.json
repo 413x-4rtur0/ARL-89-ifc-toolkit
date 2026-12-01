@@ -1,0 +1,111 @@
+{
+  "index": 51,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "52",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 137,
+      "topLeftY": 101,
+      "bottomRightX": 466,
+      "bottomRightY": 193,
+      "content": "|  Puentes, viaductos y pasos elevados con tablero hiperestático | 15 mm  |\n| --- | --- |\n|  Resto de las estructuras | 25 mm  |",
+      "confidenceScores": null,
+      "type": "table",
+      "tableId": null
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 225,
+      "bottomRightX": 193,
+      "bottomRightY": 241,
+      "content": "# 6.8.2 Represas",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 257,
+      "bottomRightX": 503,
+      "bottomRightY": 296,
+      "content": "La seguridad de una represa es usualmente un tema complejo. Se requiere:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 115,
+      "topLeftY": 311,
+      "bottomRightX": 504,
+      "bottomRightY": 545,
+      "content": "(a)La caracterizacion de los parametros de rigidez, resistencia y permeabilidad de todos los materiales en el situque formara parte de la fundacion de la represa.\n(b)La caracterizacion de la estructura geologica primaria y secundaria de cada material presente en el situque formara parte de la fundacion de la represa.\n(c)La caracterizacion de los niveles freaticos y su variacion estacional estimada.\n(d)La evaluacion de la rigidez, resistencia y permeabilidad de los materiales de la represa.\n(e)La evaluacion de la interacion entre la represa y su fundacion.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 584,
+      "bottomRightX": 505,
+      "bottomRightY": 645,
+      "content": "En el caso de represas de tierra/roca la exploración del sitio debe proporcionar información para verificar los siguientes posibles mecanismos de falla:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 662,
+      "bottomRightX": 375,
+      "bottomRightY": 676,
+      "content": "(a)Erosión interna en el cuerpo de la represa.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 696,
+      "bottomRightX": 220,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 6 - GEOTECNIA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 482,
+      "topLeftY": 696,
+      "bottomRightX": 495,
+      "bottomRightY": 706,
+      "content": "38",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "index": 176,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "177",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 191,
+      "topLeftY": 68,
+      "bottomRightX": 415,
+      "bottomRightY": 82,
+      "content": "Manual de Diseño de Puentes de la República de Panamá",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 482,
+      "topLeftY": 64,
+      "bottomRightX": 559,
+      "bottomRightY": 143,
+      "content": "![img-129.jpeg](img-129.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-129.jpeg"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 215,
+      "bottomRightX": 195,
+      "bottomRightY": 278,
+      "content": "![img-130.jpeg](img-130.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-130.jpeg"
+    },
+    {
+      "topLeftX": 331,
+      "topLeftY": 219,
+      "bottomRightX": 506,
+      "bottomRightY": 269,
+      "content": "## 9. *Puentes Peatonales*",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 286,
+      "bottomRightX": 154,
+      "bottomRightY": 301,
+      "content": "### 9.1. General",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 307,
+      "topLeftY": 286,
+      "bottomRightX": 329,
+      "bottomRightY": 300,
+      "content": "C9.1",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 304,
+      "bottomRightX": 153,
+      "bottomRightY": 317,
+      "content": "#### 9.1.1. Alcance",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 307,
+      "topLeftY": 304,
+      "bottomRightX": 336,
+      "bottomRightY": 317,
+      "content": "C9.1.1",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 337,
+      "bottomRightX": 299,
+      "bottomRightY": 408,
+      "content": "Este capítulo contiene requisitos adicionales para aquellos puentes cuyo propósito principal consiste en permitir el paso de peatones, ciclistas o tráfico equino. Las provisiones de este capítulo no aplicarán para puentes de uso mixto en los cuales se anticipe el paso de tráfico vehicular regular sobre la estructura.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 307,
+      "topLeftY": 337,
+      "bottomRightX": 530,
+      "bottomRightY": 418,
+      "content": "Las provisiones de este capítulo buscan suplementar la norma para aquellos casos en los cuales el uso del código vehicular no es aplicable. Para efectos de la clasificación de una estructura, el posible tránsito de vehículos de mantenimiento livianos a través de una estructura (por ejemplo, un puente para una ciclovía) no afectará la clasificación de esta.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 460,
+      "bottomRightX": 206,
+      "bottomRightY": 474,
+      "content": "#### 9.1.2. Normativa de Diseño",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 307,
+      "topLeftY": 455,
+      "bottomRightX": 336,
+      "bottomRightY": 469,
+      "content": "C9.1.2",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 493,
+      "bottomRightX": 299,
+      "bottomRightY": 542,
+      "content": "El diseño de un puente peatonal o de una ciclovía se realizará según los lineamientos del *AASHTO LRFD Bridge Design Specification* con las modificaciones del *LRFD Guide Specifications for the Design of Pedestrian Bridges*.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 544,
+      "bottomRightX": 299,
+      "bottomRightY": 581,
+      "content": "No será necesario aumentar el galibo vertical sobre carreteras según lo establece el artículo 1.3 del *LRFD Guide Specifications for the Design of Pedestrian Bridges*.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 307,
+      "topLeftY": 489,
+      "bottomRightX": 531,
+      "bottomRightY": 569,
+      "content": "El *LRFD Guide Specifications for the Design of Pedestrian Bridges* modifica la carga viva, de viento y de fatiga con respecto a lo especificado en el *AASHTO LRFD Bridge Design Specification*. Adicionalmente, esta normativa especifica un criterio de deflexión mandatario para las deflexiones verticales y horizontales de la estructura.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 307,
+      "topLeftY": 589,
+      "bottomRightX": 530,
+      "bottomRightY": 683,
+      "content": "Esta normativa requiere que el galibo de los puentes peatonales sobre carreteras sea 0.30 m mayor que el galibo vial convencional, dado que los puentes peatonales son estructuras más vulnerables a impactos vehiculares en comparación con puentes vehiculares. Sin embargo, se considera que este criterio no es necesario en Panamá, ya que el galibo vial utilizado en nuestro país es mucho más alto que el de los Estados Unidos.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 295,
+      "topLeftY": 710,
+      "bottomRightX": 310,
+      "bottomRightY": 721,
+      "content": "9-1",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

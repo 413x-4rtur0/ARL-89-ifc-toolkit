@@ -1,0 +1,238 @@
+{
+  "index": 185,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "186",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 458,
+      "topLeftY": 43,
+      "bottomRightX": 536,
+      "bottomRightY": 123,
+      "content": "![img-141.jpeg](img-141.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-141.jpeg"
+    },
+    {
+      "topLeftX": 190,
+      "topLeftY": 69,
+      "bottomRightX": 415,
+      "bottomRightY": 81,
+      "content": "Manual de Diseño de Puentes de la República de Panamá",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 106,
+      "bottomRightX": 289,
+      "bottomRightY": 130,
+      "content": "Cuadro 12.3.4.1-1 Coeficiente de Geometría de la Pila Kt",
+      "confidenceScores": null,
+      "type": "caption"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 138,
+      "bottomRightX": 297,
+      "bottomRightY": 219,
+      "content": "|  Geometría de la Pila | Kt  |\n| --- | --- |\n|  Terminación Cuadrada | 1.10  |\n|  Terminación Redondeada | 1.00  |\n|  Columna Circular | 1.00  |\n|  Grupo de Columnas Circulares | 1.00  |\n|  Puntiaguda | 0.90  |",
+      "confidenceScores": null,
+      "type": "table",
+      "tableId": null
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 227,
+      "bottomRightX": 296,
+      "bottomRightY": 252,
+      "content": "El factor de corrección de ángulo de ataque del caudal es igual a",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 260,
+      "bottomRightX": 287,
+      "bottomRightY": 285,
+      "content": "$$K_2 = \\left(cos\\theta + \\frac{L}{a} sen\\theta\\right)^{0.65} \\tag{12.3.4.1-2}$$",
+      "confidenceScores": null,
+      "type": "equation"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 303,
+      "bottomRightX": 119,
+      "bottomRightY": 315,
+      "content": "En donde",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 319,
+      "bottomRightX": 262,
+      "bottomRightY": 334,
+      "content": "$\\theta$ = ángulo de sesgo del flujo de agua.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 337,
+      "bottomRightX": 241,
+      "bottomRightY": 357,
+      "content": "No es necesario tomar $\\frac{L}{a}$ como más de 12",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 373,
+      "bottomRightX": 286,
+      "bottomRightY": 386,
+      "content": "# 12.3.4.2 Socavación Local de los Estribos",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 391,
+      "bottomRightX": 300,
+      "bottomRightY": 450,
+      "content": "La socavación local de los estribos deberá ser determinada utilizando la formulación del *Estimation of Sour Depth at Bridge Abutments*, la ecuación de Froelich, o la ecuación de HIRE presentadas en el *Hydraulic Engineering Circular No. 18 Evaluating Sour at Bridge*.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 470,
+      "bottomRightX": 260,
+      "bottomRightY": 481,
+      "content": "# 12.4. Medidas contra la Socavación",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 487,
+      "bottomRightX": 296,
+      "bottomRightY": 509,
+      "content": "# 12.4.1. Medidas Contra la Socavación de los Estribos",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 514,
+      "bottomRightX": 228,
+      "bottomRightY": 528,
+      "content": "# 12.4.1.1 Escollera (Rip-Rap)",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 531,
+      "bottomRightX": 300,
+      "bottomRightY": 577,
+      "content": "La ecuación a utilizar para determinar el tamaño de las rocas de la escollera se determinará en base al número de Froude. Este deberá ser calculado en base a la velocidad característica del agua en los estribos.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 582,
+      "bottomRightX": 298,
+      "bottomRightY": 605,
+      "content": "Para $Fr \\le 0.80$, la mediana del tamaño de las rocas es igual a",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 609,
+      "bottomRightX": 297,
+      "bottomRightY": 637,
+      "content": "$$D_{50} = \\frac{k}{S_2 - 1} \\left[ \\frac{V^2}{g \\cdot y} \\right] y \\tag{12.4.1.1-1}$$",
+      "confidenceScores": null,
+      "type": "equation"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 654,
+      "bottomRightX": 117,
+      "bottomRightY": 666,
+      "content": "En donde",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 514,
+      "bottomRightX": 352,
+      "bottomRightY": 525,
+      "content": "# C12.4.1.1",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 305,
+      "topLeftY": 549,
+      "bottomRightX": 527,
+      "bottomRightY": 629,
+      "content": "La formulación provista para el cálculo de las escolleras de estribos proviene del *Hydraulic Engineering Circular No.23 Bridge Scour and Stream Stability Countermeasures, Volume 2*. El factor k en ambas ecuaciones consiste en un factor empírico que busca aproximar la aceleración local del fluido en el punto de falla del enrocado.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 305,
+      "topLeftY": 638,
+      "bottomRightX": 527,
+      "bottomRightY": 687,
+      "content": "Para aquellos puentes en los cuales el terraplén se extienda hasta el canal principal del cauce, se deberá considerar el uso de un diente que alcance una profundidad por debajo de la profundidad de socavación",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 292,
+      "topLeftY": 710,
+      "bottomRightX": 311,
+      "bottomRightY": 720,
+      "content": "12-8",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

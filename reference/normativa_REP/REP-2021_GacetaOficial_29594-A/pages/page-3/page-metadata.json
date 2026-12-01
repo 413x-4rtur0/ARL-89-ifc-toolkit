@@ -1,0 +1,102 @@
+{
+  "index": 2,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 39,
+      "topLeftY": 13,
+      "bottomRightX": 90,
+      "bottomRightY": 25,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 213,
+      "topLeftY": 13,
+      "bottomRightX": 405,
+      "bottomRightY": 26,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 557,
+      "bottomRightY": 25,
+      "content": "3",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 65,
+      "bottomRightX": 523,
+      "bottomRightY": 144,
+      "content": "![img-0.jpeg](img-0.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-0.jpeg"
+    },
+    {
+      "topLeftX": 188,
+      "topLeftY": 198,
+      "bottomRightX": 407,
+      "bottomRightY": 260,
+      "content": "# Junta Técnica de Ingeniería\ny Arquitectura",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 143,
+      "topLeftY": 381,
+      "bottomRightX": 455,
+      "bottomRightY": 448,
+      "content": "# Reglamento de Diseño Estructural\npara la República de Panamá - 2021",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 256,
+      "topLeftY": 512,
+      "bottomRightX": 343,
+      "bottomRightY": 529,
+      "content": "REP 2021",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 275,
+      "topLeftY": 549,
+      "bottomRightX": 324,
+      "bottomRightY": 563,
+      "content": "Versión 01",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 382,
+      "topLeftY": 533,
+      "bottomRightX": 563,
+      "bottomRightY": 643,
+      "content": "",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 224,
+      "topLeftY": 643,
+      "bottomRightX": 377,
+      "bottomRightY": 661,
+      "content": "Panamá, octubre de 2021.",
+      "confidenceScores": null,
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "index": 60,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 564,
+      "bottomRightY": 26,
+      "content": "61",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 472,
+      "topLeftY": 33,
+      "bottomRightX": 548,
+      "bottomRightY": 110,
+      "content": "![img-40.jpeg](img-40.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-40.jpeg"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 100,
+      "bottomRightX": 490,
+      "bottomRightY": 241,
+      "content": "|  Separación máxima entre prospecciones en el apoyo de rellenos: suelos blandos. | ≤ 150.0  |\n| --- | --- |\n|  Profundidad mínima de calicatas en la parte superior de cortes. | ≥ 1.5  |\n|  Profundidad mínima de calicatas bajo el terreno natural en rellenos. | ≥ 1.5  |\n|  Profundidad mínima de sondeos bajo la subrasante en cortes. | ≥ 3.0  |",
+      "confidenceScores": null,
+      "type": "table",
+      "tableId": null
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 274,
+      "bottomRightX": 505,
+      "bottomRightY": 444,
+      "content": "Estudios adicionales que incluyan métodos avanzados de investigación de sitio no destructivos (ejemplo: métodos geofísicos, tomografía eléctrica, otros) u otros métodos de perforación (ejemplo: SPT, DCP, otros) pueden ser utilizados para obtener directamente la respuesta de los geo-materiales en diversas situaciones de carga y condiciones de drenaje. La selección y uso de estos métodos dependerá de la complejidad geológica del área, magnitud y condiciones de diseño de la obra.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 459,
+      "bottomRightX": 505,
+      "bottomRightY": 521,
+      "content": "En el caso de diseños preliminares o estudios previos, el alcance de exploración geotécnica mínima para este tipo de estructuras debe incluir al menos lo siguiente:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 536,
+      "bottomRightX": 506,
+      "bottomRightY": 684,
+      "content": "- (a) Una perforación corta (sondeo) o calicata cada 500 m, siempre que las condiciones del sitio sean uniformes. Esta separación puede disminuir cuando se detecte un cambio de condiciones identificable.\n- (b) La profundidad mínima de la perforación será de 1.5 m por debajo de la elevación de subrasante propuesta del proyecto, aumentando en profundidad cuando se presenten circunstancias",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 695,
+      "bottomRightX": 220,
+      "bottomRightY": 709,
+      "content": "CAPÍTULO 6 - GEOTECNIA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 479,
+      "topLeftY": 695,
+      "bottomRightX": 497,
+      "bottomRightY": 707,
+      "content": "47",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

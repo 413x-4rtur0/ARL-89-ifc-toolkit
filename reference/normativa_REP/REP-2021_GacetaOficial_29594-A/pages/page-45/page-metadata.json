@@ -1,0 +1,84 @@
+{
+  "index": 44,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "45",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 482,
+      "topLeftY": 47,
+      "bottomRightX": 559,
+      "bottomRightY": 125,
+      "content": "![img-31.jpeg](img-31.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-31.jpeg"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 101,
+      "bottomRightX": 505,
+      "bottomRightY": 248,
+      "content": "Las estructuras de retén deberán ser diseñadas con un sistema adecuado de drenajes, con el objetivo de evitar la concentración de presiones hidrostáticas que puedan mermar tanto la capacidad como el desempeño de este. Si no es factible mantener condiciones drenadas, la estructura debe diseñarse para las presiones de tierra en condiciones sumergidas, sumadas a las presiones hidrostáticas del agua sobre la estructura de retén.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 265,
+      "bottomRightX": 507,
+      "bottomRightY": 587,
+      "content": "Las consideraciones para evaluar el efecto de cargas sísmicas sobre las presiones laterales de tierra son diferentes dependiendo del tipo de estructura de retén que se considere y las condiciones prevalentes en el sitio. Se debe utilizar una metodología aceptada para cada caso. Las cargas sísmicas obtenidas de los mapas de aceleración máxima del terreno del REP, deben ser multiplicadas por un factor de $(2/3)$ para el diseño de estructuras geotécnicas. Este factor fue incluido en las ecuaciones de diseño estructural para compensar el cambio en los niveles de riesgo, cuando los mapas cambiaron de periodos de recurrencia de 475 años, a periodos de recurrencia de 2,475 años. Como la práctica geotécnica no tiene ecuaciones similares, el ingeniero geotécnico debe aplicar dicho factor en sus cálculos con cargas sísmicas. Este factor no debe ser usado en el caso de estructuras vitales para las cuales se requiere utilizar un nivel de riesgo menor, realmente correspondiente a 2,475 o más años.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 695,
+      "bottomRightX": 221,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 6 - GEOTECNIA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 480,
+      "topLeftY": 695,
+      "bottomRightX": 497,
+      "bottomRightY": 707,
+      "content": "31",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

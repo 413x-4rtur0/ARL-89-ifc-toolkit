@@ -1,0 +1,93 @@
+{
+  "index": 124,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 92,
+      "bottomRightY": 27,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 407,
+      "bottomRightY": 28,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 551,
+      "topLeftY": 14,
+      "bottomRightX": 571,
+      "bottomRightY": 27,
+      "content": "125",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 480,
+      "topLeftY": 56,
+      "bottomRightX": 557,
+      "bottomRightY": 135,
+      "content": "![img-95.jpeg](img-95.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-95.jpeg"
+    },
+    {
+      "topLeftX": 273,
+      "topLeftY": 135,
+      "bottomRightX": 333,
+      "bottomRightY": 152,
+      "content": "## **ANEXOS**",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 168,
+      "bottomRightX": 507,
+      "bottomRightY": 208,
+      "content": "Anexo 1. Procedimiento para el Diseño Sísmico de Edificios Basado en Desempeño",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 222,
+      "bottomRightX": 499,
+      "bottomRightY": 240,
+      "content": "Anexo 2 Manual De Diseño De Puentes De La República De Panamá",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 255,
+      "bottomRightX": 209,
+      "bottomRightY": 272,
+      "content": "Anexo 3. MAPAS",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 485,
+      "topLeftY": 697,
+      "bottomRightX": 494,
+      "bottomRightY": 708,
+      "content": "---^{}[] 1",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

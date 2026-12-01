@@ -1,0 +1,173 @@
+{
+  "index": 159,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "160",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 193,
+      "topLeftY": 70,
+      "bottomRightX": 417,
+      "bottomRightY": 82,
+      "content": "Manual de Diseño de Puentes de la República de Panamá",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 99,
+      "bottomRightX": 299,
+      "bottomRightY": 178,
+      "content": "el sitio de cimentación. A fin de proporcionar los datos y la caracterización del sitio requerida para completar todos los aspectos geotécnicos necesarios para el diseño sísmico, la exploración sub-superficial, los ensayos de laboratorio, las pruebas en sitio y las pruebas geofísicas de definición de los parámetros geotécnicos deberán ser utilizadas.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 99,
+      "bottomRightX": 531,
+      "bottomRightY": 178,
+      "content": "para cerciorarse de que estos no fallen durante un evento sísmico. El método de Bishop modificado y el método de Spencer son los modelos matemáticos recomendados para realizar esta verificación. El artículo 11.6.3.7 del AASHTO establece los factores de resistencia que deberán ser empleados para la verificación de estabilidad de taludes.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 199,
+      "bottomRightX": 268,
+      "bottomRightY": 223,
+      "content": "# 2.4. Determinación del Espectro de Diseño",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 243,
+      "bottomRightX": 231,
+      "bottomRightY": 256,
+      "content": "# 2.4.1. Procedimiento General",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 277,
+      "bottomRightX": 287,
+      "bottomRightY": 357,
+      "content": "El procedimiento general consistirá en el uso de la aceleración horizontal pico y los coeficientes de aceleración espectral $S_0$ y $S_1$ para calcular el espectro de respuesta sísmico. La construcción del espectro elástico se determinará según los lineamientos del AASHTO LRFD Bridge Design Specification artículo 3.10.4.1.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 362,
+      "bottomRightX": 287,
+      "bottomRightY": 397,
+      "content": "La clasificación de sitio deberá realizarse según los requisitos del artículo 3.10.3.1 del AASHTO a través de los lineamientos de la tabla 3.4.10.3-1.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 435,
+      "bottomRightX": 241,
+      "bottomRightY": 448,
+      "content": "# 2.4.2. Procedimiento Específico",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 451,
+      "bottomRightX": 301,
+      "bottomRightY": 509,
+      "content": "Se deberá realizar un estudio específico de sitio de acuerdo con lo estipulado en el artículo 3.10.2 del AASHTO LRFD Bridge Design Specifications artículo 3.10.4.1. cuando se cumpla con cualquiera de los siguientes criterios",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 531,
+      "bottomRightX": 300,
+      "bottomRightY": 664,
+      "content": "- El situó se encuentra a no más de 6 millas de una falla activa\n- La clasificacion de situ del suelo es tipo F segun los criterios del articulo 3.10.5 del AASHTO.\nSe anticipan sismos de larga duracion en la segion\n- La importancia del puente es tal que se considera apropiado el uso de una probabilitad de exceedencia más baja (y por ende un periodo de returno más alto) de la realizada convencionalmente.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 310,
+      "topLeftY": 199,
+      "bottomRightX": 334,
+      "bottomRightY": 211,
+      "content": "# C2.4",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 310,
+      "topLeftY": 243,
+      "bottomRightX": 341,
+      "bottomRightY": 256,
+      "content": "# C2.4.1",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 261,
+      "bottomRightX": 532,
+      "bottomRightY": 319,
+      "content": "El procedimiento a utilizar para la elaboración de un espectro sísmico para puentes es similar al utilizado para edificaciones. Sin embargo, es importante notar que existen diferencias entre el método del AASHTO y el procedimiento del ASCE, estas son",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 315,
+      "topLeftY": 341,
+      "bottomRightX": 531,
+      "bottomRightY": 428,
+      "content": "- El espectro de responsa sismica del AASHTO utilizes la acceleracion pico horizontal para definirla magnitud del espectro para los periodos cortos.\n- El periodo de recurrencia del sismo de diseño corresponde a una probabilitad de exceedencia de 7% en 75 años, la cuales es distincta al periodo de recurrencia realizado para edificaciones.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 297,
+      "topLeftY": 711,
+      "bottomRightX": 312,
+      "bottomRightY": 721,
+      "content": "2-3",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "index": 12,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 26,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "13",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 488,
+      "topLeftY": 61,
+      "bottomRightX": 565,
+      "bottomRightY": 138,
+      "content": "![img-7.jpeg](img-7.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-7.jpeg"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 101,
+      "bottomRightX": 504,
+      "bottomRightY": 185,
+      "content": "14.3 Normas de Diseño para Obras de Infraestructura del Grupo 1... 98\n14.4 Normas de Diseño para Obras de Infraestructura del Grupo 2... 99\n14.4.1 Velocidad del Viento para Puentes y Obras de Vialidad ... 99\n14.4.2 Aceleración Sísmica... 99\n14.5 Normas de Diseño para Obras de Infraestructura del Grupo 3... 100",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 192,
+      "bottomRightX": 504,
+      "bottomRightY": 208,
+      "content": "# CAPÍTULO 15 - REMODELACIÓN DE ESTRUCTURAS EXISTENTES... 102",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 223,
+      "bottomRightX": 504,
+      "bottomRightY": 366,
+      "content": "15.1 Definiciones ... 102\n15.2 Alcance ... 103\n15.3 Procedimiento de evaluación estructural ... 105\n15.3.1 Modelo Estructural ... 105\n15.3.2 Análisis estructural y verificación de la resistencia de los elementos 106\n15.3.3 Consideraciones especiales para la evaluación de las cargas sísmicas en la estructura. ... 107\n15.4 Diseño de la rehabilitación para una estructura existente... 109",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 374,
+      "bottomRightX": 504,
+      "bottomRightY": 409,
+      "content": "# ANEXO 1: Procedimiento para el Diseño Sísmico de Edificios Basado en Desempeño... 1",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 424,
+      "bottomRightX": 504,
+      "bottomRightY": 684,
+      "content": "1. Antecedentes ... 2\n2. Introducción ... 3\n2.1. Diseño prescriptivo basado en el documento ASCE 7-05. Alcance y limitaciones. ... 3\n2.2. Aspectos relevantes y contenido del diseño por desempeño. ... 4\n2.3. ¿Por qué utilizar el Diseño Basado en Desempeño (DBD) en Panamá?... 5\n2.4. Requerimientos de Aplicación y Limitaciones del Procedimiento de Diseño Basado en Desempeño ... 6\n2.5. Reflexiones finales ... 7\n3. Demanda Sísmica... 9\n3.1. Espectro de respuesta a nivel de colapso MCE. ... 9\n3.2. Espectro de respuesta a nivel de servicio (SLE). ... 9\n3.3. Registro de aceleraciones ... 10\n4. Revisión externa del diseño estructural ... 12\n4.1. Comité Revisor ... 12",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 484,
+      "topLeftY": 698,
+      "bottomRightX": 497,
+      "bottomRightY": 708,
+      "content": "xi",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

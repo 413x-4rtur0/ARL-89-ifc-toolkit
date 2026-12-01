@@ -1,0 +1,120 @@
+{
+  "index": 19,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "20",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 76,
+      "bottomRightX": 490,
+      "bottomRightY": 154,
+      "content": "![img-12.jpeg](img-12.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-12.jpeg"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 102,
+      "bottomRightX": 386,
+      "bottomRightY": 119,
+      "content": "# 1.8 Análisis y Diseño Mediante Computadoras",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 135,
+      "bottomRightX": 184,
+      "bottomRightY": 150,
+      "content": "# 1.8.1 General",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 168,
+      "bottomRightX": 499,
+      "bottomRightY": 316,
+      "content": "Los métodos de análisis y diseño estructural por computadora no son un sustituto para la competencia y buen juicio del ingeniero. Consecuentemente, estos métodos deberán emplearse de una manera responsable. El Ingeniero deberá tener control total de sus decisiones, comprender las bases técnicas de las mismas, y evaluar de una manera independiente y personal cada renglón de información en el cual base su diseño.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 366,
+      "bottomRightX": 300,
+      "bottomRightY": 382,
+      "content": "# 1.8.2 Consideraciones Generales",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 398,
+      "bottomRightX": 493,
+      "bottomRightY": 415,
+      "content": "Es responsabilidad del Ingeniero Estructural cumplir con lo siguiente:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 463,
+      "bottomRightX": 500,
+      "bottomRightY": 665,
+      "content": "1. Emplear solo aquellos programas de computadora bajo unicontamento y limitaciones son conocidas.\n2. Basar sus decisiones de diseño solo en aquellos programas de computadora y datos numéricos cuya validez haya sido verificada.\n3. Emplear en sus calculos solo aquellos programas de computadora aplicables al tipo de problema que analiza.\n4. Asegurar que las aplicaciones commerciales que usa tengan la documentacion adecuada. En particular, la documentacion debe",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 698,
+      "bottomRightX": 280,
+      "bottomRightY": 710,
+      "content": "CAPÍTULO 1 - REQUISITOS GENERALES",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 488,
+      "topLeftY": 697,
+      "bottomRightX": 497,
+      "bottomRightY": 707,
+      "content": "6",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

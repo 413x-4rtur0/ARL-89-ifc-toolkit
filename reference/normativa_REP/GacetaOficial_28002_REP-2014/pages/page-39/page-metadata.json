@@ -1,0 +1,156 @@
+{
+  "index": 38,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 13,
+      "bottomRightX": 81,
+      "bottomRightY": 24,
+      "content": "No. 28002",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 221,
+      "topLeftY": 13,
+      "bottomRightX": 397,
+      "bottomRightY": 25,
+      "content": "Gaceta Oficial Digital, lunes 04 de abril de 2016",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 13,
+      "bottomRightX": 564,
+      "bottomRightY": 24,
+      "content": "39",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 258,
+      "topLeftY": 57,
+      "bottomRightX": 350,
+      "bottomRightY": 74,
+      "content": "# EDICTO No. 15",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 80,
+      "bottomRightX": 548,
+      "bottomRightY": 119,
+      "content": "# DIRECCION DE INGENIERIA MUNICIPAL DE LA CHORRERA - SECCION DE CATASTRO",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 126,
+      "bottomRightX": 498,
+      "bottomRightY": 217,
+      "content": "ALCALDIA MUNICIPAL DEL DISTRITO DE LA CHORRERA,\nEL SUSCRITO ALCALDE DEL DISTRITO DE LA CHORRERA, HACE SABER:\nQUE EL SEÑOR (A) CHUIN FA CHONG WONG, varon, naturalizado\npanameno, casado, mayor de edad, con cedula de identidad\npersonal No. N-20-558",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 278,
+      "bottomRightX": 554,
+      "bottomRightY": 379,
+      "content": "En la presente sobre en representación de LA FUNDACION CHONG WONG\nHa solicitado a este Despacho que se le adjudique a título de plena propiedad, en\nconcepto de venta de un lote de terreno Municipal Urbano, localizado en el lugar\ndenominado CALLE MANUEL VICTORIO de la Barriada BARRIO COLON\nCorregimiento ALVENDAS donde HAY CASA\ndistingue con el numero y cuyo linderos y medidas\nson los siguiente:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 372,
+      "bottomRightX": 550,
+      "bottomRightY": 487,
+      "content": "|  NORTE: | FINCA 5028 FOLIO 104 TOMO 194 OCUPADO POR ANTONIO GOMEZ | CON. 23.65 MTS  |\n| --- | --- | --- |\n|  SUR: | FINCA 6028 FOLIO 104 TOMO 194 OCUPADO POR RITA VDA. DE GEZNER | CON. 23.33 MTS  |\n|  ESTE: | FINCA 6028 FOLIO 104 TOMO 194 OCUPADO POR GUILLERMO LEBLANC | CON 11.47 MTS  |\n|  OESTE: | CALLE MANUEL VICTORIO ALVENDAS | CON. 12.30 MTS  |",
+      "confidenceScores": null,
+      "type": "table",
+      "tableId": null
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 485,
+      "bottomRightX": 556,
+      "bottomRightY": 661,
+      "content": "AREA TOTAL DE TERRENO DOCIENTOS SETENTA Y CINCO METROS CUADRADO\nCON CURRENTA Y CINCO DECIMETROS CUADRADOS (275.00 MTS.2)\ncon base a lo que dispone el Artículo 14 del Acuerdo Municipal No.11-A, del 6 de marzo de 1969,\nse fija el presente Edicto en un lugar visible al lote de terreno solicitado, por el término de DIEZ\n(10) dias, para que dentro dicho plazo o termino pueda oponerse la (s) que se encuentran afectadas.\nEntregueseles senda copia del presente Edicto al interesado, para su publicación por una sola vez.\nEn un periódico de gran circulación y en La Gaceta Oficial\nLa Chorrera, 25 de febrero de dos mil dieciseis",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 703,
+      "bottomRightX": 518,
+      "bottomRightY": 729,
+      "content": "ALCALDE : (fdo.) SR. TOMAS VELASQUEZ CORREA",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 759,
+      "bottomRightX": 540,
+      "bottomRightY": 787,
+      "content": "JEFA DE LA SECCION DE CATASTRO. (fdo.) LICDA. IRISCELYS DIAZ G.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 788,
+      "bottomRightX": 319,
+      "bottomRightY": 830,
+      "content": "Es fiel copia de su original\nla chorrera, veinticinco (25)\nde febrero de dos mil dieciseis",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 127,
+      "topLeftY": 848,
+      "bottomRightX": 241,
+      "bottomRightY": 869,
+      "content": "GACETA OFICIAL",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 879,
+      "bottomRightX": 258,
+      "bottomRightY": 899,
+      "content": "Liquidación 201-438315",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 275,
+      "topLeftY": 847,
+      "bottomRightX": 548,
+      "bottomRightY": 862,
+      "content": "JEFA DE LA SECCION DE CATASTRO MUNICIPAL",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 348,
+      "topLeftY": 782,
+      "bottomRightX": 525,
+      "bottomRightY": 897,
+      "content": "LICDA. IRISCELYS DIAZ G.  \nJEFE DE LA SECCION DE CATASTRO MUNICIPAL",
+      "confidenceScores": null,
+      "type": "signature"
+    }
+  ]
+}

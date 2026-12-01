@@ -1,0 +1,75 @@
+{
+  "index": 114,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 92,
+      "bottomRightY": 28,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 407,
+      "bottomRightY": 29,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 14,
+      "bottomRightX": 575,
+      "bottomRightY": 28,
+      "content": "115",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 479,
+      "topLeftY": 47,
+      "bottomRightX": 559,
+      "bottomRightY": 125,
+      "content": "![img-88.jpeg](img-88.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-88.jpeg"
+    },
+    {
+      "topLeftX": 135,
+      "topLeftY": 103,
+      "bottomRightX": 508,
+      "bottomRightY": 143,
+      "content": "expertos en la materia, de acuerdo con el tipo de estructura que se está diseñando.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 695,
+      "bottomRightX": 264,
+      "bottomRightY": 711,
+      "content": "---^{}[] CAPÍTULO 14 - INFRAESTRUCTURA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 477,
+      "topLeftY": 695,
+      "bottomRightX": 499,
+      "bottomRightY": 711,
+      "content": "101",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

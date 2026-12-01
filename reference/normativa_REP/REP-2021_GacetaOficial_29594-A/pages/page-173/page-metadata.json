@@ -1,0 +1,184 @@
+{
+  "index": 172,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "173",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 191,
+      "topLeftY": 68,
+      "bottomRightX": 416,
+      "bottomRightY": 82,
+      "content": "Manual de Diseño de Puentes de la República de Panamá",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 480,
+      "topLeftY": 58,
+      "bottomRightX": 557,
+      "bottomRightY": 136,
+      "content": "![img-124.jpeg](img-124.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-124.jpeg"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 162,
+      "bottomRightX": 195,
+      "bottomRightY": 226,
+      "content": "![img-125.jpeg](img-125.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-125.jpeg"
+    },
+    {
+      "topLeftX": 239,
+      "topLeftY": 169,
+      "bottomRightX": 521,
+      "bottomRightY": 222,
+      "content": "## 4. *Clasificación de las Estructuras*",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 237,
+      "bottomRightX": 182,
+      "bottomRightY": 251,
+      "content": "### 4.1. Introducción",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 256,
+      "bottomRightX": 300,
+      "bottomRightY": 312,
+      "content": "Toda estructura de una obra de infraestructura deberá ser clasificada en base a su permanencia y su importancia. La clasificación de una estructura afecta las demandas sísmicas y de viento que se consideran para la misma.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 316,
+      "bottomRightX": 300,
+      "bottomRightY": 353,
+      "content": "Los lineamientos de este capítulo establecen los criterios a seguir para la determinar la categoría mínima que se le deberá asignar a una estructura.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 237,
+      "bottomRightX": 331,
+      "bottomRightY": 251,
+      "content": "### C4.1",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 256,
+      "bottomRightX": 531,
+      "bottomRightY": 336,
+      "content": "Los lineamientos de este capítulo establecen la categoría mínima que se le debe asignar a una estructura. El dueño del proyecto y/o el ingeniero diseñador tendrán la libertad de asignar categorías más conservadoras cuando, en base al criterio profesional, se considere que una categoría más conservadora refleja más cercanamente la importancia operacional de la estructura.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 372,
+      "bottomRightX": 180,
+      "bottomRightY": 385,
+      "content": "### 4.2. Definiciones",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 406,
+      "bottomRightX": 300,
+      "bottomRightY": 452,
+      "content": "Estructural Temporal Cualquiera estructura, formaleta, cimbra, o elemento parcialmente construido cuyo tiempo de vida útil esperado en esa configuración es inferior a los cinco años.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 456,
+      "bottomRightX": 300,
+      "bottomRightY": 491,
+      "content": "Estructural Permanente Cualquiera estructura (ya sea completa o parcialmente construida) para la cual la vida útil de esta exceda los cinco años.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 495,
+      "bottomRightX": 300,
+      "bottomRightY": 554,
+      "content": "Estructural Crítica Aquella estructura de alta importancia, la cual debe ser completamente operacional luego de un evento sísmico. Cualquier daño que sufra una estructura crítica durante un evento sísmico debe poder ser reparado sin interrumpir el uso de la estructura.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 559,
+      "bottomRightX": 300,
+      "bottomRightY": 616,
+      "content": "Estructural Esencial Aquella estructura de importancia moderada, la cual no debe experimentar daños graves durante un sismo, y que debe poder ser puesta en operación luego de un evento sísmico una vez se realicen las inspecciones y reparaciones pertinentes.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 618,
+      "bottomRightX": 300,
+      "bottomRightY": 688,
+      "content": "Otras Estructuras Cualquiera estructura que no cumpla los requisitos de estructuras crítica o de estructura esenciales, para la cual se requiere que esta salvaguarda la vida de los usuarios durante un evento sísmico, pero no se requiere que esta se encuentre en estado operacional luego del mismo.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 295,
+      "topLeftY": 710,
+      "bottomRightX": 315,
+      "bottomRightY": 721,
+      "content": "4-16",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

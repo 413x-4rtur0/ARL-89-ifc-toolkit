@@ -1,0 +1,101 @@
+{
+  "index": 69,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "70",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 103,
+      "bottomRightX": 507,
+      "bottomRightY": 252,
+      "content": "tiene la capacidad requerida a una menor profundidad, y no se compromete la estabilidad lateral de la vivienda. Las dimensiones y refuerzo de la fundación dependerán de la capacidad de soporte del suelo y de las consideraciones de desempeño requeridas. Las dimensiones y refuerzo mínimos de la fundación serán de 300 mm de ancho y 200 mm de espesor, reforzada con dos barras longitudinales No. 4, con anillos de No. 3 a 200 mm de separación.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 268,
+      "bottomRightX": 279,
+      "bottomRightY": 282,
+      "content": "# 7.3.1.3 Paredes interiores",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 300,
+      "bottomRightX": 507,
+      "bottomRightY": 471,
+      "content": "Se permitirá el uso de fundaciones superficiales en las paredes interiores siempre y cuando no formen parte del sistema de resistencia lateral. Las dimensiones y refuerzo de la fundación dependerán de la capacidad de soporte del suelo, y de las consideraciones de resistencia y de servicio que sean necesarios. Las dimensiones y refuerzo mínimos de la fundación serán de 300 mm de ancho y 200 mm de espesor, reforzada con dos barras longitudinales No. 4, con anillos No. 3 a 200 mm de separación.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 487,
+      "bottomRightX": 285,
+      "bottomRightY": 503,
+      "content": "# 7.3.1.4 Vigas de fundación",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 518,
+      "bottomRightX": 507,
+      "bottomRightY": 687,
+      "content": "Se permitirá el uso de vigas de fundación superficiales en las paredes perimetrales, en lugar de fundación de paredes perimetrales, si se demuestra mediante análisis que se satisfacen los requisitos de resistencia y asentamientos, y no se compromete la estabilidad lateral de la vivienda. La dimensiones y refuerzo de estas vigas serán obtenidas mediante análisis. Las dimensiones y refuerzo mínimos de la fundación serán de 300 mm de ancho y 400 mm de alto, reforzada con cuatro barras longitudinales No. 4, y anillos No. 3 a 200 mm de",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 698,
+      "bottomRightX": 282,
+      "bottomRightY": 710,
+      "content": "CAPÍTULO 7 - LA VIVIENDA UNIFAMILIAR",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 482,
+      "topLeftY": 698,
+      "bottomRightX": 496,
+      "bottomRightY": 708,
+      "content": "56",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

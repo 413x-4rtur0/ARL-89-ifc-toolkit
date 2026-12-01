@@ -1,0 +1,74 @@
+{
+  "index": 62,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 551,
+      "topLeftY": 14,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "63",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 101,
+      "bottomRightX": 502,
+      "bottomRightY": 162,
+      "content": "composición estratigráfica, ubicación de cuerpos de agua, y cualquiera otra característica del sitio que pueda tener impacto sobre el proyecto.\nEl informe geotécnico contendrá los siguientes componentes:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 179,
+      "bottomRightX": 505,
+      "bottomRightY": 679,
+      "content": "- Una introducción que proporcione información general sobre proyecto, ubicación y una visión general de las estructuras del proyecto. También describirá brevemente el alcance de la investigación.\n- Descripción de las condiciones del sitio, la cual incluye información general del terreno y del entorno geológico del área.\n- Descripción del trabajo realizado y los registros de campo y laboratorio de toda la exploración.\n- Recomendaciones para el diseño de la estructura y/o de los elementos geotécnicos que forman parte de la misma. Estas recomendaciones pueden incluir:\n  - Clasificación del perfil sísmico del sitio en campo libre, siguiendo las recomendaciones establecidas por ASCE 7-05. El Ingeniero Estructural, puede solicitar un análisis de respuesta específica del sitio, el cual permite determinar el papel que desempeñan las propiedades dinámicas del suelo, el perfil geológico y la topografía en la respuesta sísmica del sitio en estudio.\n  - Recomendaciones para el diseño de cimientos, lo cual incluye toda la información que el ingeniero estructural requiera de los materiales encontrados en el proceso de exploración para que el diseño pueda lograr los requerimientos de seguridad establecidos en el",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 695,
+      "bottomRightX": 220,
+      "bottomRightY": 709,
+      "content": "CAPÍTULO 6 - GEOTECNIA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 480,
+      "topLeftY": 695,
+      "bottomRightX": 496,
+      "bottomRightY": 707,
+      "content": "49",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

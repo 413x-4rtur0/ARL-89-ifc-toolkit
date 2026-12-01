@@ -1,0 +1,128 @@
+{
+  "index": 26,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 407,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "27",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 101,
+      "bottomRightX": 504,
+      "bottomRightY": 139,
+      "content": "### 4.3 Limitaciones para las deformaciones producidas por las acciones de viento.",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 155,
+      "bottomRightX": 399,
+      "bottomRightY": 172,
+      "content": "#### 4.3.1 Deformación en la parte superior del edificio",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 189,
+      "bottomRightX": 506,
+      "bottomRightY": 228,
+      "content": "La máxima deformación en la parte superior del edificio, dividida entre la altura total del edificio, no será mayor de 1/400.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 243,
+      "bottomRightX": 175,
+      "bottomRightY": 260,
+      "content": "#### 4.3.2 Deriva",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 276,
+      "bottomRightX": 506,
+      "bottomRightY": 315,
+      "content": "La máxima deriva o deformación entre pisos, dividida entre la altura del piso correspondiente (drift), no será mayor de 1/300.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 330,
+      "bottomRightX": 257,
+      "bottomRightY": 347,
+      "content": "#### 4.3.3 Aceleración máxima",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 363,
+      "bottomRightX": 506,
+      "bottomRightY": 403,
+      "content": "La máxima aceleración producida por el efecto del viento, no podrá ser mayor de 0.2 m/s².",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 418,
+      "bottomRightX": 506,
+      "bottomRightY": 502,
+      "content": "Para el cálculo de las deformaciones, derivas y aceleraciones producidas por el viento, se debe utilizar las cargas sin mayorar. La rigidez de los elementos se debe considerar también como aquella que tengan los elementos bajo el nivel de carga de servicio.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 695,
+      "bottomRightX": 257,
+      "bottomRightY": 710,
+      "content": "CAPÍTULO 4 - CARGAS DE VIENTO",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 481,
+      "topLeftY": 695,
+      "bottomRightX": 498,
+      "bottomRightY": 708,
+      "content": "13",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

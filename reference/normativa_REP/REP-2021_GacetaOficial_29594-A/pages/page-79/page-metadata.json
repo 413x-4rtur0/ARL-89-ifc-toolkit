@@ -1,0 +1,85 @@
+{
+  "index": 78,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 405,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 564,
+      "bottomRightY": 26,
+      "content": "79",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 491,
+      "topLeftY": 36,
+      "bottomRightX": 569,
+      "bottomRightY": 116,
+      "content": "![img-57.jpeg](img-57.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-57.jpeg"
+    },
+    {
+      "topLeftX": 120,
+      "topLeftY": 108,
+      "bottomRightX": 487,
+      "bottomRightY": 572,
+      "content": "![img-58.jpeg](img-58.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-58.jpeg"
+    },
+    {
+      "topLeftX": 166,
+      "topLeftY": 602,
+      "bottomRightX": 443,
+      "bottomRightY": 617,
+      "content": "FIG. 5 – Detalles típicos de columnas de amarre",
+      "confidenceScores": null,
+      "type": "caption"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 696,
+      "bottomRightX": 284,
+      "bottomRightY": 709,
+      "content": "CAPÍTULO 7 - LA VIVIENDA UNIFAMILIAR",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 484,
+      "topLeftY": 696,
+      "bottomRightX": 497,
+      "bottomRightY": 706,
+      "content": "65",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

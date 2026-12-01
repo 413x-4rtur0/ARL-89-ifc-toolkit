@@ -1,0 +1,238 @@
+{
+  "index": 186,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 569,
+      "bottomRightY": 25,
+      "content": "187",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 474,
+      "topLeftY": 59,
+      "bottomRightX": 551,
+      "bottomRightY": 137,
+      "content": "![img-142.jpeg](img-142.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-142.jpeg"
+    },
+    {
+      "topLeftX": 191,
+      "topLeftY": 70,
+      "bottomRightX": 417,
+      "bottomRightY": 82,
+      "content": "# Manual de Diseño de Puentes de la República de Panamá",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 105,
+      "bottomRightX": 301,
+      "bottomRightY": 140,
+      "content": "$D_{50}$ = la mediana del tamaño de las rocas, en m.\n$V$ = la velocidad característica de la corriente,\nen m/s",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 144,
+      "bottomRightX": 273,
+      "bottomRightY": 159,
+      "content": "$S_g$ = la gravedad específica de las piedras.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 163,
+      "bottomRightX": 284,
+      "bottomRightY": 175,
+      "content": "$g$ = la aceleración gravitacional, 9.81 m/s².",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 175,
+      "bottomRightX": 295,
+      "bottomRightY": 196,
+      "content": "$y$ = la profundidad del flujo en la sección bajo\nla estructura, en m",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 196,
+      "bottomRightX": 267,
+      "bottomRightY": 210,
+      "content": "$k$ = 0.89 para estribos \"spill-through\"",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 131,
+      "topLeftY": 213,
+      "bottomRightX": 274,
+      "bottomRightY": 226,
+      "content": "1.02 para estribos de muro vertical.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 237,
+      "bottomRightX": 300,
+      "bottomRightY": 259,
+      "content": "Para $Fr > 0.80$, la mediana del tamaño de las rocas es\nigual a",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 122,
+      "topLeftY": 262,
+      "bottomRightX": 301,
+      "bottomRightY": 294,
+      "content": "$$D_{50} = \\frac{k}{S_g - 1} \\left[ \\frac{V^2}{g \\cdot y} \\right]^{0.14} y \\quad (12.4.1.1-2)$$",
+      "confidenceScores": null,
+      "type": "equation"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 299,
+      "bottomRightX": 121,
+      "bottomRightY": 310,
+      "content": "En donde",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 314,
+      "bottomRightX": 267,
+      "bottomRightY": 328,
+      "content": "$k$ = 0.61 para estribos \"spill-through\"",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 131,
+      "topLeftY": 332,
+      "bottomRightX": 274,
+      "bottomRightY": 345,
+      "content": "0.69 para estribos de muro vertical.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 360,
+      "bottomRightX": 286,
+      "bottomRightY": 396,
+      "content": "El espesor de la escollera deberá ser el mayor de\n1.5$D_{50}$ y $D_{100}$. El zampeado deberá sobresalir 0.60 m\npor encima del nivel de aguas máximas.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 406,
+      "bottomRightX": 266,
+      "bottomRightY": 418,
+      "content": "Figura 12.4.1.1-1 Sección de Escollera",
+      "confidenceScores": null,
+      "type": "caption"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 429,
+      "bottomRightX": 293,
+      "bottomRightY": 536,
+      "content": "![img-143.jpeg](img-143.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-143.jpeg"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 551,
+      "bottomRightX": 250,
+      "bottomRightY": 564,
+      "content": "# 12.4.1.2 Zampeado de Hormigón",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 568,
+      "bottomRightX": 300,
+      "bottomRightY": 592,
+      "content": "Un zampeado de hormigón rígido deberá\nsatisfacer los siguientes requisitos prescriptivos mínimos",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 596,
+      "bottomRightX": 298,
+      "bottomRightY": 707,
+      "content": "- Espesor minimo de 0.15 m\n- Pendiente maxima 1V 1.5H\n- Francobordo (\"Freeboard\") de 0.60m\n- Un diente que se enquiry por debajo de la profundidad de socavacion\n- Drenajes de 0.076 m espaciados horizontalmente 1.8 m y verticalmente a 3.0 m.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 310,
+      "topLeftY": 551,
+      "bottomRightX": 354,
+      "bottomRightY": 563,
+      "content": "# C12.4.1.2",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 309,
+      "topLeftY": 568,
+      "bottomRightX": 518,
+      "bottomRightY": 624,
+      "content": "Los requisitos prescriptivos presentados en este\nartículo son consistentes con aquellos presentados en\nel Hydraulic Engineering Circular No 11 Design of\nRipRap Resettment. La sección típica presentada en\ndicha referencia se puede observar a continuación.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 295,
+      "topLeftY": 711,
+      "bottomRightX": 315,
+      "bottomRightY": 721,
+      "content": "12-9",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

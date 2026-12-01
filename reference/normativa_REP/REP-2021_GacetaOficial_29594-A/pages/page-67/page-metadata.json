@@ -1,0 +1,165 @@
+{
+  "index": 66,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "67",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 487,
+      "topLeftY": 54,
+      "bottomRightX": 566,
+      "bottomRightY": 133,
+      "content": "![img-43.jpeg](img-43.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-43.jpeg"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 103,
+      "bottomRightX": 504,
+      "bottomRightY": 141,
+      "content": "y alto del muro y las celdas que contienen barras deberán rellenarse con mortero.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 158,
+      "bottomRightX": 370,
+      "bottomRightY": 174,
+      "content": "# 7.2.3.2 Muros de mampostería confinada",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 190,
+      "bottomRightX": 505,
+      "bottomRightY": 251,
+      "content": "Se considera mampostería confinada a la que está reforzada con vigas y columnas de amarre. Para ser considerados como confinados los muros deben cumplir con los requisitos de este capítulo.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 267,
+      "bottomRightX": 318,
+      "bottomRightY": 283,
+      "content": "# 7.2.4 Índice de densidad de paredes",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 300,
+      "bottomRightX": 505,
+      "bottomRightY": 382,
+      "content": "Relación entre el área ocupada por las paredes con respecto al área del piso de la planta de la vivienda. El índice de densidad de paredes se calcula en el plano horizontal en cada una de las dos direcciones principales de la vivienda, de acuerdo con la siguiente fórmula:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 132,
+      "topLeftY": 398,
+      "bottomRightX": 203,
+      "bottomRightY": 415,
+      "content": "$$d = Aw / Ap$$",
+      "confidenceScores": null,
+      "type": "equation"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 431,
+      "bottomRightX": 145,
+      "bottomRightY": 446,
+      "content": "donde:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 463,
+      "bottomRightX": 226,
+      "bottomRightY": 480,
+      "content": "Ap: área de la planta.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 496,
+      "bottomRightX": 507,
+      "bottomRightY": 579,
+      "content": "Aw: área de la sección transversal de las paredes en la dirección de la carga sísmica. Se determina mediante el producto de la longitud de la pared por su espesor. No es necesario sustraer el área de las columnas de borde ni el área de los agujeros de los bloques.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 594,
+      "bottomRightX": 323,
+      "bottomRightY": 610,
+      "content": "No se debe incluir en el cálculo de Aw:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 150,
+      "topLeftY": 626,
+      "bottomRightX": 507,
+      "bottomRightY": 687,
+      "content": "- Paredes con aberturas, en las cuales el área de una abertura no confinada sea mayor que el 10% del área de la superficie de la pared.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 696,
+      "bottomRightX": 283,
+      "bottomRightY": 709,
+      "content": "CAPÍTULO 7 - LA VIVIENDA UNIFAMILIAR",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 484,
+      "topLeftY": 696,
+      "bottomRightX": 497,
+      "bottomRightY": 706,
+      "content": "53",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

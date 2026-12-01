@@ -1,0 +1,120 @@
+{
+  "index": 24,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "25",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 186,
+      "topLeftY": 102,
+      "bottomRightX": 415,
+      "bottomRightY": 120,
+      "content": "# CAPÍTULO 4 - CARGAS DE VIENTO",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 468,
+      "topLeftY": 76,
+      "bottomRightX": 546,
+      "bottomRightY": 155,
+      "content": "![img-16.jpeg](img-16.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-16.jpeg"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 139,
+      "bottomRightX": 223,
+      "bottomRightY": 154,
+      "content": "# 4.1 Procedimiento",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 171,
+      "bottomRightX": 507,
+      "bottomRightY": 275,
+      "content": "Las cargas de viento se determinarán según el Capítulo 6 de Cargas de Diseño Mínimas para Edificios y otras Estructuras (Minimum Design Loads for Buildings and Other Structures) ASCE/SEI 7-05, con excepción de la Figura 6.1. Se usará como referencia el Capítulo C6 de ASCE/SEI 7-05.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 292,
+      "bottomRightX": 295,
+      "bottomRightY": 307,
+      "content": "# 4.2 Velocidad básica de viento",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 324,
+      "bottomRightX": 507,
+      "bottomRightY": 515,
+      "content": "La velocidad básica de viento, tal como se define en el documento Cargas de Diseño Mínimas para Edificios y otras Estructuras (Minimum Design Loads for Buildings and Other Structures) ASCE/SEI 7-05 sección 6.5.4, para regiones no expuestas a huracanes, se tomará de la tabla 4.1. Estas son velocidades de ráfaga sostenida de 3 segundos, medidas a una altura de 10 m sobre el nivel del suelo en exposición tipo C, con una probabilidad de ocurrencia anual de 0.01, 0.02, 0.05 y 0.1, es decir, con un periodo de retorno de 100, 50, 20 y 10 años, respectivamente.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 532,
+      "bottomRightX": 507,
+      "bottomRightY": 658,
+      "content": "Para determinar las cargas de diseño y las deformaciones con el ASCE 7-05 debe utilizarse la velocidad de viento para un periodo de retorno de 50 años. Para determinar las aceleraciones en servicio para edificios, se utilizará la velocidad de viento para un periodo de retorno de 10 años. Para el diseño de puentes, de acuerdo con el AASHTO se debe utilizar un periodo de retorno de 100 años.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 697,
+      "bottomRightX": 255,
+      "bottomRightY": 709,
+      "content": "CAPÍTULO 4 - CARGAS DE VIENTO",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 483,
+      "topLeftY": 697,
+      "bottomRightX": 495,
+      "bottomRightY": 707,
+      "content": "11",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

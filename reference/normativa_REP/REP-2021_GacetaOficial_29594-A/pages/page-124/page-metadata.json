@@ -1,0 +1,83 @@
+{
+  "index": 123,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 407,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 551,
+      "topLeftY": 14,
+      "bottomRightX": 570,
+      "bottomRightY": 26,
+      "content": "124",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 102,
+      "bottomRightX": 510,
+      "bottomRightY": 164,
+      "content": "y procedimientos avalados por resultados experimentales o rehabilitaciones anteriores. En la memoria de cálculo deberá entregarse toda la documentación de respaldo.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 177,
+      "bottomRightX": 510,
+      "bottomRightY": 238,
+      "content": "Será necesario una inspección rigurosa por personal calificado durante el periodo de construcción. La inspección debe quedar debidamente documentada.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 254,
+      "bottomRightX": 510,
+      "bottomRightY": 338,
+      "content": "Si la inspección detecta durante la ejecución del proyecto deterioro importante en los materiales, tales como corrosión, ataques químicos o daños accidentales en la estructura, deberán informar al ingeniero civil diseñador para su evaluación.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 695,
+      "bottomRightX": 392,
+      "bottomRightY": 710,
+      "content": "CAPÍTULO 15 - REMODELACIÓN DE ESTRUCTURAS EXISTENTES",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 478,
+      "topLeftY": 695,
+      "bottomRightX": 500,
+      "bottomRightY": 710,
+      "content": "110",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

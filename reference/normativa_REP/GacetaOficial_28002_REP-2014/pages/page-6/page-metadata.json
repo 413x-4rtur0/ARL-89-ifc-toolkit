@@ -1,0 +1,129 @@
+{
+  "index": 5,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 39,
+      "topLeftY": 13,
+      "bottomRightX": 81,
+      "bottomRightY": 24,
+      "content": "No. 28002",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 221,
+      "topLeftY": 13,
+      "bottomRightX": 397,
+      "bottomRightY": 25,
+      "content": "Gaceta Oficial Digital, lunes 04 de abril de 2016",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 559,
+      "bottomRightY": 24,
+      "content": "6",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 54,
+      "bottomRightX": 512,
+      "bottomRightY": 107,
+      "content": "aplicación de las normas contenidas en el REP-2014, que comprendan su importancia en garantizar la seguridad humana, estructuras y orienten sus esfuerzos a la pronta y efectiva aplicación del mencionado Reglamento.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 140,
+      "bottomRightX": 511,
+      "bottomRightY": 172,
+      "content": "**TERCERO:** Esta Resolución entrara en vigencia a partir de la fecha de su publicación en Gaceta Oficial.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 184,
+      "bottomRightX": 384,
+      "bottomRightY": 199,
+      "content": "COMUNÍQUESE Y CÚMPLASE:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 195,
+      "topLeftY": 220,
+      "bottomRightX": 413,
+      "bottomRightY": 312,
+      "content": "Ing. José Tuñón M.  \nPresidente",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 312,
+      "bottomRightX": 270,
+      "bottomRightY": 406,
+      "content": "Ing. Omar González B.  \nRepresentante del Colegio  \nde Ingenieros Electricistas,  \nMecánicos y de la Industria, y  \nSecretario",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 336,
+      "topLeftY": 297,
+      "bottomRightX": 476,
+      "bottomRightY": 383,
+      "content": "Ing. Nicolás Real  \nRepresentante del Colegio  \nde Ingenieros Civiles",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 404,
+      "bottomRightX": 269,
+      "bottomRightY": 506,
+      "content": "Arq. Lizandro Castellón  \nRepresentante de la  \nUniversidad de Panamá",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 347,
+      "topLeftY": 401,
+      "bottomRightX": 485,
+      "bottomRightY": 496,
+      "content": "Arq. Magda Bernard  \nRepresentante del  \nColegio de Arquitectos",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 528,
+      "bottomRightX": 278,
+      "bottomRightY": 604,
+      "content": "Ing. Amador Hassell  \nRepresentante de la Universidad  \nTecnológica de Panamá",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 320,
+      "topLeftY": 525,
+      "bottomRightX": 450,
+      "bottomRightY": 660,
+      "content": "![img-3.jpeg](img-3.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-3.jpeg"
+    }
+  ]
+}

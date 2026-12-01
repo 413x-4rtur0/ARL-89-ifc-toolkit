@@ -1,0 +1,110 @@
+{
+  "index": 93,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "94",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 101,
+      "bottomRightX": 506,
+      "bottomRightY": 138,
+      "content": "la serviciabilidad y la resistencia última de sus componentes y conexiones.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 154,
+      "bottomRightX": 508,
+      "bottomRightY": 325,
+      "content": "Con base en los resultados de las pruebas experimentales, se preparará un manual de diseño con la información necesaria para que el ingeniero estructural pueda llevar a cabo el diseño estructural del sistema alternativo. Se presentará un ejemplo de diseño estructural que muestre el uso del manual en el diseño de un proyecto de vivienda unifamiliar. El manual debe incluir la evaluación de la suficiencia del sistema constructivo frente a demandas por cargas de gravedad, viento y sismo.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 341,
+      "bottomRightX": 507,
+      "bottomRightY": 380,
+      "content": "# **c. Pruebas de elementos individuales sometidos a flexión, cortante y compresión**",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 396,
+      "bottomRightX": 508,
+      "bottomRightY": 500,
+      "content": "El ensayo de los elementos individuales consiste en probar por lo menos nueve especímenes de paredes: tres a compresión, tres a flexión transversal y tres a cortante. Las pruebas se llevarán a cabo según la norma ASTM E72-15: *Standard Test Methods of Conducting Strength Tests of Panels for Building Construction*.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 516,
+      "bottomRightX": 508,
+      "bottomRightY": 621,
+      "content": "Si el ingeniero idóneo representante del laboratorio considera que la capacidad del sistema constructivo es sensible a sus dimensiones o a su relación de aspecto, podrá solicitar la realización de pruebas adicionales, realizadas a especímenes de distintas geometrías o configuraciones.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 636,
+      "bottomRightX": 508,
+      "bottomRightY": 676,
+      "content": "El procedimiento para el desarrollo de los ensayos de laboratorio es el siguiente:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 694,
+      "bottomRightX": 285,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 7 - LA VIVIENDA UNIFAMILIAR",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 481,
+      "topLeftY": 694,
+      "bottomRightX": 499,
+      "bottomRightY": 707,
+      "content": "80",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

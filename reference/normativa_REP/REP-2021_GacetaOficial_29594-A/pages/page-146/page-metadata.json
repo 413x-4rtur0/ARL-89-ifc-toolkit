@@ -1,0 +1,93 @@
+{
+  "index": 145,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 92,
+      "bottomRightY": 27,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 407,
+      "bottomRightY": 28,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 551,
+      "topLeftY": 14,
+      "bottomRightX": 571,
+      "bottomRightY": 27,
+      "content": "146",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 492,
+      "topLeftY": 58,
+      "bottomRightX": 569,
+      "bottomRightY": 135,
+      "content": "![img-102.jpeg](img-102.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-102.jpeg"
+    },
+    {
+      "topLeftX": 176,
+      "topLeftY": 188,
+      "bottomRightX": 435,
+      "bottomRightY": 230,
+      "content": "# MANUAL DE DISEÑO DE PUENTES\nDE LA REPÚBLICA DE PANAMÁ",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 125,
+      "topLeftY": 294,
+      "bottomRightX": 479,
+      "bottomRightY": 319,
+      "content": "REQUISITOS Y RECOMENDACIONES PARA EL DISEÑO DE PUENTES Y OTROS\nELEMENTOS DE INFRAESTRUCTURA",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 266,
+      "topLeftY": 384,
+      "bottomRightX": 336,
+      "bottomRightY": 397,
+      "content": "EDITADO POR",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 199,
+      "topLeftY": 460,
+      "bottomRightX": 405,
+      "bottomRightY": 475,
+      "content": "Comisión del Manual de Puentes de Panamá",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 288,
+      "topLeftY": 673,
+      "bottomRightX": 314,
+      "bottomRightY": 686,
+      "content": "2021",
+      "confidenceScores": null,
+      "type": "text"
+    }
+  ]
+}

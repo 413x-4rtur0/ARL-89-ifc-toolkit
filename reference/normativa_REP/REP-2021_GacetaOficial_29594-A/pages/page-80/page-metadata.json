@@ -1,0 +1,94 @@
+{
+  "index": 79,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 13,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 213,
+      "topLeftY": 13,
+      "bottomRightX": 405,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 13,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "80",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 478,
+      "topLeftY": 57,
+      "bottomRightX": 559,
+      "bottomRightY": 136,
+      "content": "![img-59.jpeg](img-59.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-59.jpeg"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 102,
+      "bottomRightX": 484,
+      "bottomRightY": 449,
+      "content": "![img-60.jpeg](img-60.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-60.jpeg"
+    },
+    {
+      "topLeftX": 188,
+      "topLeftY": 476,
+      "bottomRightX": 415,
+      "bottomRightY": 494,
+      "content": "FIG. 6 – Refuerzo alrededor de puertas",
+      "confidenceScores": null,
+      "type": "caption"
+    },
+    {
+      "topLeftX": 336,
+      "topLeftY": 552,
+      "bottomRightX": 520,
+      "bottomRightY": 657,
+      "content": "Junta Técnica de Ingeniería y Arquitectura\nEste documento es fiel copia de su original\nemitido por la JTIA\nPanamá, 08/08/2022\nSecretario del Pleno de la JTIA",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 693,
+      "bottomRightX": 282,
+      "bottomRightY": 707,
+      "content": "CAPÍTULO 7 - LA VIVIENDA UNIFAMILIAR",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 479,
+      "topLeftY": 693,
+      "bottomRightX": 496,
+      "bottomRightY": 706,
+      "content": "66",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "index": 143,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "144",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 109,
+      "topLeftY": 70,
+      "bottomRightX": 499,
+      "bottomRightY": 85,
+      "content": "# Procedimiento para el Diseño Sísmico de Edificios Basado en Desempeño",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 102,
+      "bottomRightX": 507,
+      "bottomRightY": 129,
+      "content": "administrado por la UTP, según lo establecido en la Resolución de la JTIA 060 de 26 de junio de 2013.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 140,
+      "bottomRightX": 310,
+      "bottomRightY": 154,
+      "content": "# 5.3. Número mínimo de canales",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 167,
+      "bottomRightX": 507,
+      "bottomRightY": 221,
+      "content": "El edificio deberá contar con una instrumentación mínima, según lo establecido en la Resolución de la JTIA 060 de 26 de junio de 2013. En edificaciones irregulares y/o complejas el número de canales requeridos puede ser aumentado a discreción de Panel Revisor y/o de la UTP, durante el proceso de revisiones.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 230,
+      "bottomRightX": 351,
+      "bottomRightY": 246,
+      "content": "# 5.4. Disposición de la instrumentación",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 258,
+      "bottomRightX": 507,
+      "bottomRightY": 352,
+      "content": "La disposición de la instrumentación requerida debe diseñarse con el objetivo de monitorear las cantidades de respuesta más significativas (ejemplo: movimiento horizontal y/o torsional, tensiones en la base del edificio, derivas, entre otras cantidades). Los sensores se ubicarán en puntos claves en el edificio, según sea apropiado para lograr los objetivos de medición y monitoreo. La interconexión de los sensores deberá ser ejecutada por el personal especializado de la UTP, siguiendo lo establecido en la Resolución de la JTIA 060 de 26 de junio de 2013.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 362,
+      "bottomRightX": 243,
+      "bottomRightY": 376,
+      "content": "# 5.5. Documentación",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 389,
+      "bottomRightX": 507,
+      "bottomRightY": 456,
+      "content": "El personal especializado de la UTP deberá documentar adecuadamente la ubicación de los sensores instalados en la edificación, como referencia a utilizarse durante el análisis de los movimientos sísmicos registrados. La documentación deberá contener un registro fotográfico digital sobre ubicación y la orientación de los sensores instalados, los cuales deberán ser debidamente etiquetados.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 466,
+      "bottomRightX": 507,
+      "bottomRightY": 506,
+      "content": "El análisis de los registros sísmicos será ejecutado por el personal especializado de la UTP, siguiendo lo establecido en la Resolución de la JTIA 060 de 26 de junio de 2013.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 695,
+      "bottomRightX": 185,
+      "bottomRightY": 707,
+      "content": "REP-2021: Anexo 1",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 482,
+      "topLeftY": 697,
+      "bottomRightX": 495,
+      "bottomRightY": 707,
+      "content": "16",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

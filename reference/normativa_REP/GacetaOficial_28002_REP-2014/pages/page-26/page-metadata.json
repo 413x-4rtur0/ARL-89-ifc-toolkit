@@ -1,0 +1,228 @@
+{
+  "index": 25,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 39,
+      "topLeftY": 13,
+      "bottomRightX": 80,
+      "bottomRightY": 24,
+      "content": "No. 28002",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 221,
+      "topLeftY": 13,
+      "bottomRightX": 397,
+      "bottomRightY": 24,
+      "content": "Gaceta Oficial Digital, lunes 04 de abril de 2016",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 13,
+      "bottomRightX": 564,
+      "bottomRightY": 24,
+      "content": "26",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 78,
+      "bottomRightX": 402,
+      "bottomRightY": 123,
+      "content": "# República de Panamá\nSuperintendencia de Bancos",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 232,
+      "topLeftY": 135,
+      "bottomRightX": 384,
+      "bottomRightY": 161,
+      "content": "RESOLUCIÓN SBP-0058-2016\n(de 2 de marzo de 2016)",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 213,
+      "topLeftY": 169,
+      "bottomRightX": 403,
+      "bottomRightY": 194,
+      "content": "EL SUPERINTENDENTE DE BANCOS,\nEn uso de sus facultades legales y,",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 261,
+      "topLeftY": 215,
+      "bottomRightX": 354,
+      "bottomRightY": 227,
+      "content": "CONSIDERANDO:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 235,
+      "bottomRightX": 522,
+      "bottomRightY": 282,
+      "content": "Que, BANCO GENERAL, S.A. es una entidad bancaria autorizada para ejercer el negocio de Banca en o desde la República de Panamá, al amparo de una Licencia General, otorgada por la Comisión Bancaria Nacional, hoy Superintendencia de Bancos, mediante Resolución CBN No. 26-71 de 6 de julio de 1971;",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 291,
+      "bottomRightX": 522,
+      "bottomRightY": 350,
+      "content": "Que, BANCO GENERAL, S.A. en atención a lo establecido en el Numeral 2 del Artículo 58 de la Ley Bancaria, solicitó a esta Superintendencia autorización para llevar a cabo el cierre temporal de la Sucursal ubicada en Costa del Este, Avenida Centenario y Avenida Marina Sur, Edificio PH Centro Comercial del Este, Local No. 2, corregimiento de Juan Díaz, distrito de Panamá, ciudad de Panamá, por motivos de reparaciones en el establecimiento;",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 360,
+      "bottomRightX": 522,
+      "bottomRightY": 395,
+      "content": "Que BANCO GENERAL, S.A. ha previsto atender las operaciones de sus clientes en las sucursales que mantiene en Avenida Centenario, Business Park, Chanis y Versalles, así como a través de su red de sucursales, ATMs y Banca en Línea;",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 403,
+      "bottomRightX": 522,
+      "bottomRightY": 439,
+      "content": "Que, de conformidad con lo dispuesto en el Numeral 2, Literal I, del Artículo 16 de la Ley Bancaria, corresponde al Superintendente de Bancos autorizar el cierre de establecimientos bancarios, y,",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 447,
+      "bottomRightX": 522,
+      "bottomRightY": 472,
+      "content": "Que, efectuados los análisis correspondientes, la solicitud de BANCO GENERAL, S.A no merece objeciones.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 266,
+      "topLeftY": 492,
+      "bottomRightX": 329,
+      "bottomRightY": 505,
+      "content": "RESUELVE:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 513,
+      "bottomRightX": 522,
+      "bottomRightY": 561,
+      "content": "ARTÍCULO ÚNICO: Autorizar a BANCO GENERAL, S.A. a cerrar temporalmente la Sucursal ubicada en Costa del Este, Avenida Centenario y Avenida Marina Sur, Edificio PH Centro Comercial del Este, Local No. 2, corregimiento de Juan Díaz, distrito de Panamá, ciudad de Panamá.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 570,
+      "bottomRightX": 522,
+      "bottomRightY": 594,
+      "content": "FUNDAMENTO DE DERECHO: Artículo 58, Numeral 2, y Artículo 16, Literal I, Numeral 2, de la Ley Bancaria.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 615,
+      "bottomRightX": 518,
+      "bottomRightY": 629,
+      "content": "Dada en la ciudad de Panamá, a los dos (2) días del mes de marzo de dos mil dieciséis (2016).",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 45,
+      "topLeftY": 649,
+      "bottomRightX": 304,
+      "bottomRightY": 663,
+      "content": "TT COMUNÍQUESE, PUBLÍQUESE Y CÚMPLASE.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 202,
+      "topLeftY": 682,
+      "bottomRightX": 391,
+      "bottomRightY": 697,
+      "content": "EL SUPERINTENDENTE DE BANCOS,",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 656,
+      "bottomRightX": 446,
+      "bottomRightY": 791,
+      "content": "",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 788,
+      "bottomRightX": 206,
+      "bottomRightY": 890,
+      "content": "![img-27.jpeg](img-27.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-27.jpeg"
+    },
+    {
+      "topLeftX": 352,
+      "topLeftY": 813,
+      "bottomRightX": 511,
+      "bottomRightY": 839,
+      "content": "SUPERINTENDENCIA DE BANCOS\nSECRETARÍA DE DESPACHO",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 369,
+      "topLeftY": 843,
+      "bottomRightX": 495,
+      "bottomRightY": 859,
+      "content": "Es fiel copia de su original",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 352,
+      "topLeftY": 861,
+      "bottomRightX": 505,
+      "bottomRightY": 890,
+      "content": "Secretaría de Despacho",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 348,
+      "topLeftY": 894,
+      "bottomRightX": 505,
+      "bottomRightY": 912,
+      "content": "Panamá, 14 de marzo 2016",
+      "confidenceScores": null,
+      "type": "text"
+    }
+  ]
+}

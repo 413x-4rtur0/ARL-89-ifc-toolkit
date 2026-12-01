@@ -1,0 +1,211 @@
+{
+  "index": 32,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 39,
+      "topLeftY": 12,
+      "bottomRightX": 80,
+      "bottomRightY": 24,
+      "content": "No. 28002",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 221,
+      "topLeftY": 12,
+      "bottomRightX": 397,
+      "bottomRightY": 25,
+      "content": "Gaceta Oficial Digital, lunes 04 de abril de 2016",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 12,
+      "bottomRightX": 564,
+      "bottomRightY": 24,
+      "content": "33",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 285,
+      "topLeftY": 35,
+      "bottomRightX": 335,
+      "bottomRightY": 48,
+      "content": "# EDICTOS",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 199,
+      "topLeftY": 66,
+      "bottomRightX": 389,
+      "bottomRightY": 104,
+      "content": "![img-32.jpeg](img-32.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-32.jpeg"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 109,
+      "bottomRightX": 467,
+      "bottomRightY": 166,
+      "content": "REPUBLICA DE PANAMA\nDIRECCIÓN NACIONAL DE ADMINISTRACIÓN DE TIERRAS\nDIRECCION NACIONAL DE TITULACIÓN Y REGULARIZACIÓN\nPROVINCIA DE COLON",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 225,
+      "topLeftY": 191,
+      "bottomRightX": 371,
+      "bottomRightY": 210,
+      "content": "# **EDICTO NO. 3-24-16**",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 230,
+      "bottomRightX": 508,
+      "bottomRightY": 264,
+      "content": "El Suscrito Director Provincial de la Autoridad Nacional de Administración de Tierras, en la Provincia de Colón al Público.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 246,
+      "topLeftY": 286,
+      "bottomRightX": 347,
+      "bottomRightY": 301,
+      "content": "# **HACE CONSTAR:**",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 309,
+      "bottomRightX": 507,
+      "bottomRightY": 542,
+      "content": "Que los señores **GUSTAVO GARIBALDI BROWN**, con Cédula de Identidad Personal No. 3-94-102 y **GERMAN JAVIER GARIBALDI BROWN**, con Cédula de Identidad Personal No.3-87-32. El Señor **GUSTAVO GARIBALDI BROWN** Residente en **VILLA LUCRE**, Corregimiento de **JOSÉ DOMINGO ESPINAR**, Distrito **SAN MIGUELITO** y Provincia de **PANAMÁ** y el Señor **GERMAN JAVIER GARIBALDI BROWN**, residente en **CHANIS**, Corregimiento de **JUAN DÍAZ**, Distrito y Provincia de **PANAMÁ**, ha solicitado a la Autoridad Nacional de Administración de Tierras, mediante solicitud de adjudicación No. 3-01-11 del 04 de Enero del 2011, y según plano aprobado No. 302-05-6759 del 27 de Marzo del 2015, la adjudicación a título oneroso de una parcela de terreno Nacional, con una superficie de 0Has. + 8,656.00 Mts., El terreno está ubicado en la localidad de **LOMA EL PANAMÁ**, Corregimiento de **PALMAS BELLAS**, Distrito **CHAGRES** y Provincia de **COLÓN**, comprendido dentro de los siguientes linderos:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 551,
+      "bottomRightX": 503,
+      "bottomRightY": 585,
+      "content": "**NORTE:** TERRENOS NACIONALES OCUPADOS POR: PETRA MONTERROSA NIÑO.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 586,
+      "bottomRightX": 502,
+      "bottomRightY": 620,
+      "content": "**SUR:** CARRETERA NACIONAL DE 30.00 MTS DE ANCHO, HACIA CHAGRES Y HACIA SALUD.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 621,
+      "bottomRightX": 466,
+      "bottomRightY": 655,
+      "content": "**ESTE:** TERRENOS NACIONALES OCUPADOS POR:CECILIO CEBALLOS.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 657,
+      "bottomRightX": 448,
+      "bottomRightY": 691,
+      "content": "**OESTE:** TERRENOS NACIONALES OCUPADOS POR: PETRA MONTERROSA NIÑO.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 705,
+      "bottomRightX": 502,
+      "bottomRightY": 797,
+      "content": "Para los efectos legales se fija este edicto en lugar visible de este Despacho, en la Alcaldía de Colón y/o en la Corregiduría y copia del mismo se entregarán al interesado para que los haga publicar en los órganos de publicidad correspondientes, tal como lo ordena el artículo 108 del Código Agrario. Este edicto tendrá una vigencia de quince (15) días a partir de la última publicación.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 809,
+      "bottomRightX": 331,
+      "bottomRightY": 828,
+      "content": "Dado en Sabanitas a los 02 de Marzo del 2016.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 863,
+      "bottomRightX": 172,
+      "bottomRightY": 890,
+      "content": "Licdo. Juan Álvarez  \nSecretario Ad-Hoc",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 301,
+      "topLeftY": 867,
+      "bottomRightX": 416,
+      "bottomRightY": 894,
+      "content": "Licdo. Joel Pitti Espinoza  \nDirector Regional Anal",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 192,
+      "topLeftY": 894,
+      "bottomRightX": 306,
+      "bottomRightY": 910,
+      "content": "GACETA OFICIAL",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 178,
+      "topLeftY": 929,
+      "bottomRightX": 227,
+      "bottomRightY": 941,
+      "content": "Liquidación",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 227,
+      "topLeftY": 910,
+      "bottomRightX": 335,
+      "bottomRightY": 935,
+      "content": "201-438659",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 400,
+      "topLeftY": 799,
+      "bottomRightX": 512,
+      "bottomRightY": 910,
+      "content": "![img-33.jpeg](img-33.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-33.jpeg"
+    }
+  ]
+}

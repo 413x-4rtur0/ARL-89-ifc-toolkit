@@ -1,0 +1,120 @@
+{
+  "index": 73,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "74",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 464,
+      "topLeftY": 54,
+      "bottomRightX": 541,
+      "bottomRightY": 132,
+      "content": "![img-47.jpeg](img-47.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-47.jpeg"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 102,
+      "bottomRightX": 505,
+      "bottomRightY": 141,
+      "content": "longitud mínima de 300 mm más allá de cada lado de la abertura de la ventana o puerta.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 158,
+      "bottomRightX": 404,
+      "bottomRightY": 173,
+      "content": "# 7.3.7 Paredes con altura entre 2750 mm y 3500 mm",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 190,
+      "bottomRightX": 507,
+      "bottomRightY": 338,
+      "content": "Se permitirá el uso de un dintel con dimensiones y refuerzo mínimos de 100 mm de espesor y 250 mm de altura, con 2 No. 3 y estribos abiertos de No. 3 a 200 mm de separación. El dintel se extenderá una longitud mínima de 300 mm más allá de cada lado de la abertura. Se deberá demostrar mediante análisis que las dimensiones y refuerzo de este dintel tiene la resistencia a flexión y cortante necesarios para soportar el peso del segmento de pared entre el dintel y la viga de amarre.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 355,
+      "bottomRightX": 324,
+      "bottomRightY": 370,
+      "content": "# 7.3.8 Abertura de Puertas y Ventanas",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 387,
+      "bottomRightX": 507,
+      "bottomRightY": 468,
+      "content": "Se colocarán alféizares de 100 mm de espesor y 100 mm de altura con refuerzo longitudinal de 1 No. 3 en toda abertura de ventana. El alféizar se extenderá una longitud mínima de 300 mm más allá de cada lado de la abertura de la ventana.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 485,
+      "bottomRightX": 508,
+      "bottomRightY": 632,
+      "content": "- Se colocará refuerzo vertical de 1 No. 3 en los bordes verticales de las aberturas de puertas y ventanas, incrustadas en celdas rellenas de mortero. El refuerzo se extenderá desde la losa de piso si es ventana y desde el cimiento de la pared si es puerta. El refuerzo se extenderá hasta la viga de amarre para paredes con altura hasta 2750 mm y hasta el dintel para paredes con altura entre 2750 y 3500 mm.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 697,
+      "bottomRightX": 283,
+      "bottomRightY": 709,
+      "content": "CAPÍTULO 7 - LA VIVIENDA UNIFAMILIAR",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 484,
+      "topLeftY": 697,
+      "bottomRightX": 497,
+      "bottomRightY": 707,
+      "content": "60",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

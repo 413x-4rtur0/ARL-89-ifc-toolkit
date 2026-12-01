@@ -1,0 +1,237 @@
+{
+  "index": 29,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 39,
+      "topLeftY": 13,
+      "bottomRightX": 80,
+      "bottomRightY": 24,
+      "content": "No. 28002",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 221,
+      "topLeftY": 13,
+      "bottomRightX": 397,
+      "bottomRightY": 25,
+      "content": "Gaceta Oficial Digital, lunes 04 de abril de 2016",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 13,
+      "bottomRightX": 564,
+      "bottomRightY": 24,
+      "content": "30",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 195,
+      "topLeftY": 61,
+      "bottomRightX": 394,
+      "bottomRightY": 106,
+      "content": "# República de Panamá\nSuperintendencia de Bancos",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 219,
+      "topLeftY": 114,
+      "bottomRightX": 370,
+      "bottomRightY": 141,
+      "content": "RESOLUCIÓN SBP-0064-2016\n(de 10 de marzo de 2016)",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 200,
+      "topLeftY": 149,
+      "bottomRightX": 389,
+      "bottomRightY": 178,
+      "content": "EL SUPERINTENDENTE DE BANCOS\nen uso de sus facultades legales, y",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 247,
+      "topLeftY": 186,
+      "bottomRightX": 341,
+      "bottomRightY": 198,
+      "content": "CONSIDERANDO:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 209,
+      "bottomRightX": 518,
+      "bottomRightY": 297,
+      "content": "Que, SCOTIABANK (PANAMÁ), S.A. (antes BANCO CITIBANK (PANAMÁ), S.A.) es una sociedad anónima constituida bajo las Leyes de la República de Panamá, autorizada para ejercer el Negocio de Banca en o desde la República de Panamá al amparo de Licencia Bancaria General, otorgada mediante Resolución S. B. No. 101-2002 de 10 de diciembre de 2002 y para ejercer el Negocio de Fideicomiso en o desde la República de Panamá al amparo de Licencia Fiduciaria, otorgada por la Comisión Bancaria Nacional (ahora Superintendencia de Bancos) mediante Resolución FID No. 4-94 de 25 de noviembre de 1994;",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 305,
+      "bottomRightX": 518,
+      "bottomRightY": 356,
+      "content": "Que, mediante Resolución SBP-0186-2015 de 9 de diciembre de 2015, esta Superintendencia autorizó el traspaso del 100% de las acciones emitidas y en circulación de BANCO CITIBANK (PANAMÁ), S.A. y subsidiaria, conforme a los términos establecidos en la transacción propuesta, a favor de SCOTIABANK CARIBBEAN HOLDINGS LTD.;",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 364,
+      "bottomRightX": 517,
+      "bottomRightY": 402,
+      "content": "Que, mediante Resolución SBP-0036-2016 de 1 de febrero de 2016, esta Superintendencia autorizó a BANCO CITIBANK (PANAMÁ), S.A. a cambiar su razón social por la de SCOTIABANK (PANAMÁ), S.A.;",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 410,
+      "bottomRightX": 516,
+      "bottomRightY": 461,
+      "content": "Que, de conformidad con el Artículo 13 del Decreto Ejecutivo No.16 de 3 de octubre de 1984, por el cual se reglamenta la Ley 1 de 1984 que regula el ejercicio del negocio de fideicomiso, toda reforma al pacto constitutivo de las empresas fiduciarias requerirá de la aprobación de esta Superintendencia;",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 471,
+      "bottomRightX": 381,
+      "bottomRightY": 486,
+      "content": "Que, efectuados los análisis correspondientes, el Superintendente.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 259,
+      "topLeftY": 495,
+      "bottomRightX": 323,
+      "bottomRightY": 508,
+      "content": "RESUELVE:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 518,
+      "bottomRightX": 515,
+      "bottomRightY": 582,
+      "content": "ARTÍCULO ÚNICO: Autorizar el cambio de nombre de la Licencia Fiduciaria de BANCO CITIBANK (PANAMÁ), S.A. por la de SCOTIABANK (PANAMÁ), S.A. otorgada mediante Resolución FID No. 4-94 de 25 de noviembre de 1994, en virtud de la Resolución SBP-0036-2016 de 1 de febrero de 2016 que autorizó a BANCO CITIBANK (PANAMÁ), S.A. a cambiar su razón social por la de SCOTIABANK (PANAMÁ), S.A.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 590,
+      "bottomRightX": 515,
+      "bottomRightY": 617,
+      "content": "FUNDAMENTO DE DERECHO: Ley 1 de 5 de enero de 1984, Artículo 13 del Decreto Ejecutivo No. 16 de 3 de octubre de 1984.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 631,
+      "bottomRightX": 515,
+      "bottomRightY": 658,
+      "content": "Dada en la ciudad de Panamá, a los diez (10) días del mes de marzo de dos mil dieciséis (2016).",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 37,
+      "topLeftY": 676,
+      "bottomRightX": 292,
+      "bottomRightY": 694,
+      "content": "NOTIFÍQUESE, PUBLÍQUESE Y CÚMPLASE.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 195,
+      "topLeftY": 718,
+      "bottomRightX": 381,
+      "bottomRightY": 732,
+      "content": "EL SUPERINTENDENTE DE BANCOS,",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 229,
+      "topLeftY": 767,
+      "bottomRightX": 346,
+      "bottomRightY": 781,
+      "content": "Ricardo G. Fernández II.",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 801,
+      "bottomRightX": 78,
+      "bottomRightY": 814,
+      "content": "/cj",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 817,
+      "bottomRightX": 222,
+      "bottomRightY": 921,
+      "content": "![img-31.jpeg](img-31.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-31.jpeg"
+    },
+    {
+      "topLeftX": 375,
+      "topLeftY": 841,
+      "bottomRightX": 534,
+      "bottomRightY": 867,
+      "content": "SUPERINTENDENCIA DE BANCOS\nSECRETARÍA DE DESPACHO",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 392,
+      "topLeftY": 872,
+      "bottomRightX": 517,
+      "bottomRightY": 887,
+      "content": "Es fiel copia de su original",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 905,
+      "bottomRightX": 500,
+      "bottomRightY": 918,
+      "content": "Secretaría de Despacho",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 370,
+      "topLeftY": 923,
+      "bottomRightX": 530,
+      "bottomRightY": 941,
+      "content": "Panamá, 16 de marzo de 2016",
+      "confidenceScores": null,
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "index": 3,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 561,
+      "bottomRightY": 26,
+      "content": "4",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 487,
+      "topLeftY": 39,
+      "bottomRightX": 565,
+      "bottomRightY": 118,
+      "content": "![img-1.jpeg](img-1.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-1.jpeg"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 102,
+      "bottomRightX": 504,
+      "bottomRightY": 164,
+      "content": "Agradecimiento a los profesionales que participaron en la elaboración del REGLAMENTO DE DISEÑO ESTRUCTURAL EN LA REPÚBLICA DE PANAMÁ. REP2021",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 180,
+      "bottomRightX": 454,
+      "bottomRightY": 197,
+      "content": "# MIEMBROS DEL COMITÉ CONSULTIVO PERMANENTE:",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 216,
+      "bottomRightX": 264,
+      "bottomRightY": 246,
+      "content": "Ing. César Kiamco, (QEPD)\nCoordinador",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 260,
+      "bottomRightX": 267,
+      "bottomRightY": 394,
+      "content": "Ing. Luis Alfaro\nIng. Alejandro Avendaño\nIng. George Berman\nDr. Eduardo Camacho\nIng. Maximiliano De Puy\nArq. Humberto Echeverría\nIng. Rogelio Dumanoir\nIng. Luis García\nIng. Francisco J. Grajales S.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 322,
+      "topLeftY": 216,
+      "bottomRightX": 460,
+      "bottomRightY": 393,
+      "content": "Ing. Fernando Guerra\nIng. Amador Hassell\nIng. Edwin Lewis\nIng. Ernesto Ng\nIng. Ramiro Parada\nIng. Alan Pinzón\nIng. Jorge Luis Quirós\nIng. Deeyvid Sáez\nIng. Daniel Ulloa\nIng. Ramiro Vargas\nIng. Rutilio Villarreal\nIng. Juan Yinh, (QEPD)",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 410,
+      "bottomRightX": 289,
+      "bottomRightY": 427,
+      "content": "# EXMIEMBROS DEL CCP-REP:",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 441,
+      "bottomRightX": 239,
+      "bottomRightY": 487,
+      "content": "Ing. Antonio Abrego\nIng. Pastora Franceschi\nIng. Oscar Ramírez",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 499,
+      "bottomRightX": 358,
+      "bottomRightY": 516,
+      "content": "# CONSULTORES EXTERNOS AL COMITÉ:",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 530,
+      "bottomRightX": 400,
+      "bottomRightY": 634,
+      "content": "Ing. Jorge Espinosa – Capítulo 4\nIng. Javier Beitia – Manual de Diseño de Puentes\nIng. Michael Chen – Manual de Diseño de Puentes\nIng. Luis G. Muñoz S. – Manual de Diseño de\nPuentes Ing. Ignacio Prieto – Manual de Diseño de\nPuentes Ing. Porfirio Rangel – Manual de Diseño de\nPuentes",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 489,
+      "topLeftY": 698,
+      "bottomRightX": 497,
+      "bottomRightY": 708,
+      "content": "ii",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

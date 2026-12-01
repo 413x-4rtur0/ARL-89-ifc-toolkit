@@ -1,0 +1,146 @@
+{
+  "index": 72,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "73",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 103,
+      "bottomRightX": 504,
+      "bottomRightY": 141,
+      "content": "no sirven de apoyo al techo se utilizará un refuerzo de 2 No. 3 longitudinales y estribos abiertos de No. 3 a 250 mm de separación.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 159,
+      "bottomRightX": 294,
+      "bottomRightY": 173,
+      "content": "# 7.3.3.2 Columnas de amarre",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 191,
+      "bottomRightX": 505,
+      "bottomRightY": 272,
+      "content": "Se colocarán columnas de amarre con dimensiones mínimas de 100 mm de espesor y 250 mm de longitud, con refuerzo de 2 No. 4 verticales y estribos abiertos No. 3 a 200 mm de separación, en las siguientes ubicaciones:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 292,
+      "bottomRightX": 449,
+      "bottomRightY": 350,
+      "content": "- En las esquinas.\n- En las intersecciones de paredes interiores y exteriores.\n- En los extremos de toda pared aislada, interior o exterior.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 369,
+      "bottomRightX": 275,
+      "bottomRightY": 385,
+      "content": "# 7.3.4 Bloques entrecruzados",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 402,
+      "bottomRightX": 505,
+      "bottomRightY": 460,
+      "content": "Se permitirá el uso de bloques entrecruzados en la intersección de paredes interiores. Las celdas compartidas se reforzarán con 1 No. 4 y se rellenarán con mortero.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 479,
+      "bottomRightX": 269,
+      "bottomRightY": 493,
+      "content": "# 7.3.5 Refuerzo de aberturas",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 509,
+      "bottomRightX": 505,
+      "bottomRightY": 546,
+      "content": "Toda abertura será reforzada perimetralmente. Este requisito excluye las aberturas con dimensiones no mayores de 600 mm.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 565,
+      "bottomRightX": 384,
+      "bottomRightY": 580,
+      "content": "# 7.3.6 Paredes con altura no mayor de 2750 mm",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 596,
+      "bottomRightX": 507,
+      "bottomRightY": 657,
+      "content": "Se permitirá proyectar la viga de amarre superior hacia abajo para crear el dintel de ventanas o puertas. El dintel llevará refuerzo adicional de una barra No. 4 con anillos de No. 3 a 200 mm, y se extenderá una",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 697,
+      "bottomRightX": 285,
+      "bottomRightY": 709,
+      "content": "CAPÍTULO 7 - LA VIVIENDA UNIFAMILIAR",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 485,
+      "topLeftY": 697,
+      "bottomRightX": 498,
+      "bottomRightY": 707,
+      "content": "59",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "index": 178,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "179",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 190,
+      "topLeftY": 68,
+      "bottomRightX": 415,
+      "bottomRightY": 82,
+      "content": "Manual de Diseño de Puentes de la República de Panamá",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 482,
+      "topLeftY": 54,
+      "bottomRightX": 559,
+      "bottomRightY": 132,
+      "content": "![img-131.jpeg](img-131.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-131.jpeg"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 227,
+      "bottomRightX": 191,
+      "bottomRightY": 291,
+      "content": "![img-132.jpeg](img-132.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-132.jpeg"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 234,
+      "bottomRightX": 518,
+      "bottomRightY": 285,
+      "content": "## 12. Socavación",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 304,
+      "bottomRightX": 180,
+      "bottomRightY": 317,
+      "content": "### 12.1. Introducción",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 320,
+      "bottomRightX": 300,
+      "bottomRightY": 413,
+      "content": "El contenido de este capítulo establece las consideraciones mínimas que se deben tomar en cuenta contra la socavación. Se hace referencia a ecuaciones empínicas, respaldadas por estudios realizados por entidades relevantes. Se podrá hacer uso de procedimientos más sofisticados para el estudio de estos fenómenos, siempre y cuando se cuente con un sustento científico adecuado.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 416,
+      "bottomRightX": 300,
+      "bottomRightY": 452,
+      "content": "Se deberá coordinar con las autoridades pertinentes para asegurar que las medidas seleccionadas cumplan con sus objetivos.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 455,
+      "bottomRightX": 153,
+      "bottomRightY": 469,
+      "content": "#### 12.1.1. Alcance",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 473,
+      "bottomRightX": 300,
+      "bottomRightY": 520,
+      "content": "Para todos los puentes nuevos o existentes, se deberá realizar un análisis de socavación en la cual se determine la profundidad de socavación a la cual se expondrá los distintos elementos de la estructura.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 539,
+      "bottomRightX": 246,
+      "bottomRightY": 553,
+      "content": "#### 12.1.2. Consideraciones Generales",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 574,
+      "bottomRightX": 300,
+      "bottomRightY": 598,
+      "content": "El análisis de socavación deberá contener los siguientes elementos",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 619,
+      "bottomRightX": 300,
+      "bottomRightY": 667,
+      "content": "- Se debe estimar la degradación o agradación del río, la socavación por contracción y la socavación local. El reporte deberá contener el estimado de la profundidad de socavación total del puente",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 307,
+      "topLeftY": 304,
+      "bottomRightX": 340,
+      "bottomRightY": 317,
+      "content": "#### C12.1.1",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 307,
+      "topLeftY": 320,
+      "bottomRightX": 530,
+      "bottomRightY": 391,
+      "content": "El análisis de socavación preferiblemente será realizado por el diseñador hidráulico en coordinación con el ingeniero estructural y geotécnico del proyecto. Los resultados del análisis de socavación serán utilizados para determinar las medidas de protección necesarias para asegurar la integridad estructural de los cimientos.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 307,
+      "topLeftY": 455,
+      "bottomRightX": 341,
+      "bottomRightY": 469,
+      "content": "#### C12.1.2",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 307,
+      "topLeftY": 473,
+      "bottomRightX": 530,
+      "bottomRightY": 508,
+      "content": "La profundidad de socavación total se calcula como la suma de los tres componentes de socavación que afectan a un puente. Estos son",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 314,
+      "topLeftY": 530,
+      "bottomRightX": 530,
+      "bottomRightY": 659,
+      "content": "- Degradación/agradación del cauce: Este componente se refiere al sedimento que se erosiona o acumula a lo largo del cauce, irrespectivo de la presencia o ausencia del puente.\n- Socavación por contracción: Este componente consiste en la socavación adicional causada por la contracción del flujo de agua al acercarse al puente. Este componente es particularmente importante en puentes con planicies de inundación anchas.\n- Socavación local: Este componente consiste en",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 292,
+      "topLeftY": 709,
+      "bottomRightX": 313,
+      "bottomRightY": 721,
+      "content": "12-1",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

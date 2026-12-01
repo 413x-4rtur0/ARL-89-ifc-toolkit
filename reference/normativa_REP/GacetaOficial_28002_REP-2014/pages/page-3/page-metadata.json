@@ -1,0 +1,65 @@
+{
+  "index": 2,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 39,
+      "topLeftY": 14,
+      "bottomRightX": 84,
+      "bottomRightY": 27,
+      "content": "No. 28002",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 222,
+      "topLeftY": 14,
+      "bottomRightX": 399,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, lunes 04 de abril de 2016",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 551,
+      "topLeftY": 14,
+      "bottomRightX": 563,
+      "bottomRightY": 27,
+      "content": "3",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 240,
+      "topLeftY": 76,
+      "bottomRightX": 381,
+      "bottomRightY": 90,
+      "content": "(De jueves 10 de marzo de 2016)",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 101,
+      "bottomRightX": 581,
+      "bottomRightY": 166,
+      "content": "POR LA CUAL SE AUTORIZA EL CAMBIO DE NOMBRE DE LA LICENCIA FIDUCIARIA DE BANCO CITIBANK (PANAMÁ), S.A. POR LA DE SCOTIABANK (PANAMÁ), S.A. OTORGADA MEDIANTE RESOLUCIÓN FID NO. 4-94 DE 25 DE NOVIEMBRE DE 1994, EN VIRTUD DE LA RESOLUCIÓN SBP-0036-2016 DE 1 DE FEBRERO DE 2016 QUE AUTORIZO A BANCO CITIBANK (PANAMÁ), S.A. A CAMBIAR SU RAZÓN SOCIAL POR LA DE SCOTIABANK (PANAMÁ), S.A.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 261,
+      "topLeftY": 203,
+      "bottomRightX": 359,
+      "bottomRightY": 217,
+      "content": "**AVISOS / EDICTOS**",
+      "confidenceScores": null,
+      "type": "text"
+    }
+  ]
+}

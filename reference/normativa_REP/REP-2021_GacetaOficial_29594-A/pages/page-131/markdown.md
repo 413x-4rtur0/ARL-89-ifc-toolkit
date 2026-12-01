@@ -1,0 +1,14 @@
+# Procedimiento para el Diseño Sísmico de Edificios Basado en Desempeño
+
+# 2. Introducción
+
+# 2.1. Diseño prescriptivo basado en el documento ASCE 7-05. Alcance y limitaciones.
+
+El diseño estructural en Panamá, desde 1984, es regulado por el Reglamento de Diseño Estructural de la República de Panamá (REP), un documento de provisiones para el diseño estructural basado en normativas de diseño sísmico estadounidenses. Su versión más reciente, REP-2021, adopta la norma ASCE/SEI 7-05 "Minimum Design Loads for Buildings and Other Structures" para el diseño sísmico de estructuras.
+
+Los códigos sísmicos tradicionales estadounidenses, así como de otras regiones del mundo, contienen procedimientos prescriptivos de diseño sísmico basados en métodos de reducción de las fuerzas laterales. Es reconocido que la aplicación de estos métodos en el diseño de edificios flexibles puede resultar en formas estructurales inadecuadas, diseños costosos y, en algunos casos, en edificios que no presentarán un comportamiento adecuado durante sismos moderados o severos. Esto se debe a las siguientes razones:
+
+1. Estos@c Rodrigos fueron desarrollados para ser aplicados en el diseño de edificios rigidos con estrucuraciones no apropiadas para la nuevo generation de edificios flexibles.
+2. Estos@codigos prescriben sistemas estrukturales que generalmente no resultan apropiados para garantizar un buen comportamento, y factibilidad economica para su uso en edificios flexibles.
+3. Las reglas sobre las cuales se basan thesec Rodrigos para edificios con alta menor a \(49\mathrm{m}\) no son aplicables a edificios con alturas de \(100\mathrm{m}\) o mayores.
+4. Estos@codigos reconocen la habilidad del systeme estructural para disipar la energia sismica mediante la action inelástica en secciones preseleccionadas del edificio (en las cuales exista una adecuada ductilidad), introduciendo factores de reduccion de las fuerzas elásticas (factores "R" en la norma estadounidense). Se analiza la estructura bajo conditiones elásticas para el diseño por resistencia, se aproxima la respuesta de desplazimiento lateral inelástico mediante factores de desplazimiento (factores "Cd" en la norma estadounidense), y se exige el detallado por ductilidad en todas las zonas probables de desarrollaraxonies inelásticas (puntos de formacion de articulaciones plácicas) durante el sismo de diseño. En terminos generales, este procedimiento no es apropiado, especially para edificios flexibles, ya que no se verifica la suposión basia de ductilidad, y no se toma en cuenta el efecto de los modos superiores de vibracion en la respuesta sismica.

@@ -1,0 +1,111 @@
+{
+  "index": 13,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 39,
+      "topLeftY": 13,
+      "bottomRightX": 80,
+      "bottomRightY": 24,
+      "content": "No. 28002",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 221,
+      "topLeftY": 13,
+      "bottomRightX": 397,
+      "bottomRightY": 24,
+      "content": "Gaceta Oficial Digital, lunes 04 de abril de 2016",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 13,
+      "bottomRightX": 563,
+      "bottomRightY": 24,
+      "content": "14",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 43,
+      "bottomRightX": 493,
+      "bottomRightY": 70,
+      "content": "personalizada estará impresa de tal forma que sea legible una vez la calcomanía esté colocada en el parabrisas.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 70,
+      "bottomRightX": 493,
+      "bottomRightY": 231,
+      "content": "- Para mayor seguridad, la información en el área de personalización estará cubierta con una lámina protectora color blanco con efecto de evidencia de manipulación.\n- El tamaño de la lámina protectora será de sesenta milímetros (60mm) de ancho por cuarenta milímetros (40mm) de alto.\n- El adhesivo para la aplicación de la calcomanía en el parabrisas estará aplicado en el anverso de la calcomanía.\n- El papel portador de la calcomanía llevará las instrucciones de aplicación.\n- La correspondiente numeración estará impresa en color negro y llevará su respectivo código óptico.\n- Todas las medidas anteriormente mencionadas podrán tener una tolerancia de +/- un milímetro (1mm).",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 242,
+      "bottomRightX": 493,
+      "bottomRightY": 273,
+      "content": "En los casos de Motocicletas y remolques la calcomanía de revisado será adherible en la parte delantera de éstos y sus características serán:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 283,
+      "bottomRightX": 494,
+      "bottomRightY": 841,
+      "content": "- Cada calcomanía deberá tener un tamaño de ochenta milímetros (80mm) de ancho por sesenta y cinco milímetros (65mm) de alto, que se aplicará en el exterior de las motocicletas y vehículos similares para hacer constancia del revisado vehicular vigente. Dicha calcomanía contendrá un área de personalización con fondo blanco y con un tamaño de aproximadamente cincuenta y tres milímetros (53mm) de ancho por treinta y siete milímetros (37mm) de alto. La impresión de la información personalizada se realizará por impresión de termo-transferencia.\n- Diseño de la calcomanía: contendrá el logo actualizado de la Autoridad de Tránsito y Transporte Terrestre; dicho logo deberá estar ubicado en la parte superior izquierda de la calcomanía y la misma deberá llevar en la parte superior centrada las palabras REPÚBLICA DE PANAMÁ.\n- Seguridad de la calcomanía: Contendrá un diseño de seguridad con líneas difíciles de reproducir (Guilloches) en color azul Reflex Blue U; líneas verticales de estrellas impresas con tinta ópticamente variable, que deberán cambiar de color según el ángulo de observación. Además contendrá un holograma de alta seguridad en forma de una franja vertical, que atraviesa la calcomanía verticalmente en su lado derecho. El holograma contendrá efectos difractivos de color arco iris. El holograma será de ocho milímetros (8mm) de ancho por sesenta milímetros (60mm) de alto. La calcomanía contendrá un efecto de rotura controlada en determinados puntos para garantizar que al intentar removerla de la motocicleta se autodestruya, lo cual deberá suceder con un efecto que dejará rastro en forma de círculos y las palabras NULO y ANULADO, con partes de los colores de la calcomanía y partes de las letras impresas.\n- Información impresa: Esta calcomanía de alta seguridad deberá tener impreso en color negro, como mínimo el alfanumérico de la placa, mes y año de validez y un código óptico que deberá repetir el alfanumérico de la placa. La información personalizada estará impresa de tal forma que sea legible una vez la calcomanía esté colocada en el exterior de la motocicleta.\n- El papel portador de la calcomanía llevará las instrucciones de aplicación.\n- El adhesivo para la aplicación de la calcomanía sobre la motocicleta deberá estar aplicado en reverso de la calcomanía.\n- Para mayor seguridad, la información en el área de personalización estará cubierta con una lámina protectora transparente con efecto de evidencia de manipulación.\n- El tamaño de la lámina protectora será de sesenta milímetros (60mm) de ancho por cuarenta milímetros (40mm) de alto.\n- La correspondiente numeración estará impresa en color negro y llevará su respectivo código de barra.\n- Todas las medidas anteriormente mencionadas podrán tener una tolerancia de +/- un milímetro (1mm).",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 27,
+      "topLeftY": 826,
+      "bottomRightX": 125,
+      "bottomRightY": 924,
+      "content": "![img-14.jpeg](img-14.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-14.jpeg"
+    },
+    {
+      "topLeftX": 253,
+      "topLeftY": 836,
+      "bottomRightX": 444,
+      "bottomRightY": 861,
+      "content": "AUTORIDAD DEL TRANSITO Y TRANSPORTE TERRESTRE\ncertifico que lo anterior es fiel como de su original",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 239,
+      "topLeftY": 851,
+      "bottomRightX": 503,
+      "bottomRightY": 892,
+      "content": "Secretario General",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 247,
+      "topLeftY": 902,
+      "bottomRightX": 443,
+      "bottomRightY": 918,
+      "content": "Panamá, 1 de Abril, Dó 2016",
+      "confidenceScores": null,
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "index": 177,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "178",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 193,
+      "topLeftY": 70,
+      "bottomRightX": 418,
+      "bottomRightY": 82,
+      "content": "Manual de Diseño de Puentes de la República de Panamá",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 98,
+      "bottomRightX": 162,
+      "bottomRightY": 109,
+      "content": "# 9.2. Geometría",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 311,
+      "topLeftY": 98,
+      "bottomRightX": 333,
+      "bottomRightY": 109,
+      "content": "C9.2",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 131,
+      "bottomRightX": 231,
+      "bottomRightY": 143,
+      "content": "# 9.2.1. Ancho Mínimo del Puente",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 311,
+      "topLeftY": 131,
+      "bottomRightX": 338,
+      "bottomRightY": 143,
+      "content": "C9.2.1",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 148,
+      "bottomRightX": 300,
+      "bottomRightY": 184,
+      "content": "El ancho libre mínimo para estructuras para uso exclusivo de los peatones es de 2.40 m. El ancho libre mínimo para estructuras de uso mixto es de 3.60 m.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 310,
+      "topLeftY": 148,
+      "bottomRightX": 531,
+      "bottomRightY": 184,
+      "content": "Los anchos mínimos especificados en este artículo son consistentes con los requeridos en los Departamentos de Transporte de los Estados Unidos",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 220,
+      "bottomRightX": 210,
+      "bottomRightY": 232,
+      "content": "# 9.2.2. Altura Mínima",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 311,
+      "topLeftY": 220,
+      "bottomRightX": 339,
+      "bottomRightY": 232,
+      "content": "C9.2.2",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 237,
+      "bottomRightX": 300,
+      "bottomRightY": 283,
+      "content": "La altura libre mínima entre el piso y la proyección del techo sobre este es de 2.10m para estructuras de uso peatonal, de 2.60m para ciclovías y de 2.75m para puentes con tráfico equino.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 310,
+      "topLeftY": 237,
+      "bottomRightX": 531,
+      "bottomRightY": 306,
+      "content": "La altura mínima especificada de 2.10m para estructuras peatonales es consistente con la práctica local. La altura mínima especificada para ciclovías y para estructuras con tráfico equino es consistente con la requerida en los Departamentos de Transporte de los Estados Unidos.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 344,
+      "bottomRightX": 132,
+      "bottomRightY": 355,
+      "content": "# Referencias",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 360,
+      "bottomRightX": 512,
+      "bottomRightY": 384,
+      "content": "1. AASHTO. AASHTO LRFD Bridge Design Specification. 8a ed. American Association of Highway and Transportation Officials. 2017. ISBN 978-1-56051-654-2.",
+      "confidenceScores": null,
+      "type": "references"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 391,
+      "bottomRightX": 526,
+      "bottomRightY": 415,
+      "content": "2. AASHTO. LRFD Guide Specifications for the Design of Pedestrian Bridges. 2.ª ed. American Association of Highway and Transportation Officials. 2009. ISBN 978-1-56051-469-5.",
+      "confidenceScores": null,
+      "type": "references"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 419,
+      "bottomRightX": 406,
+      "bottomRightY": 433,
+      "content": "3. CDOT. Bridge Design Manual. Colorado Department of Transportation. 2018.",
+      "confidenceScores": null,
+      "type": "references"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 436,
+      "bottomRightX": 407,
+      "bottomRightY": 449,
+      "content": "4. FDOT. Plan Preparation Manual. Florida Department of Transportation. 2017.",
+      "confidenceScores": null,
+      "type": "references"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 452,
+      "bottomRightX": 417,
+      "bottomRightY": 465,
+      "content": "5. WSDOT. Design Manual. Washington State Department of Transportation. 2019.",
+      "confidenceScores": null,
+      "type": "references"
+    },
+    {
+      "topLeftX": 297,
+      "topLeftY": 710,
+      "bottomRightX": 313,
+      "bottomRightY": 720,
+      "content": "9-2",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

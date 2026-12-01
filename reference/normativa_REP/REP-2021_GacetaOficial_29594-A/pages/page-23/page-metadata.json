@@ -1,0 +1,120 @@
+{
+  "index": 22,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "23",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 458,
+      "topLeftY": 57,
+      "bottomRightX": 537,
+      "bottomRightY": 136,
+      "content": "![img-14.jpeg](img-14.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-14.jpeg"
+    },
+    {
+      "topLeftX": 177,
+      "topLeftY": 102,
+      "bottomRightX": 428,
+      "bottomRightY": 120,
+      "content": "# CAPÍTULO 2 - CARGAS DE GRAVEDAD",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 139,
+      "bottomRightX": 232,
+      "bottomRightY": 154,
+      "content": "# 2.1 Cargas Muertas",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 171,
+      "bottomRightX": 507,
+      "bottomRightY": 254,
+      "content": "Las cargas muertas serán las que especifica el Capítulo 3 de Cargas de Diseño Mínimas para Edificios y otras Estructuras (Minimum Design Loads for Buildings and Other Structures) ASCE/SEI 7-05. Se usará como referencia el Capítulo C3 de ASCE/SEI 7-05.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 270,
+      "bottomRightX": 508,
+      "bottomRightY": 441,
+      "content": "Las cargas muertas adicionales al peso propio de la estructura, deberán determinarse a partir de los acabados y materiales que se indican en los planos arquitectónicos del proyecto en cálculo, considerando tanto su distribución como cantidad en la planta, de tal forma que los valores utilizados en el diseño del edificio, reflejen una distribución lo más aproximada posible de la misma. Se debe tener especial cuidado con la concentración de paredes. La carga mínima de para paredes será de 0.75 kPa, si la carga viva es menor de 4 kPa. (ASCE 7-05. Sec. 4.2.2).",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 456,
+      "bottomRightX": 218,
+      "bottomRightY": 474,
+      "content": "# 2.2 Cargas Vivas",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 489,
+      "bottomRightX": 508,
+      "bottomRightY": 572,
+      "content": "Las cargas vivas se determinarán según el Capítulo 4 de Cargas de Diseño Mínimas para Edificios y otras Estructuras (Minimum Design Loads for Buildings and Other Structures) ASCE/SEI 7-05. Se usará como referencia el Capítulo C4 de ASCE/SEI 7-05.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 698,
+      "bottomRightX": 276,
+      "bottomRightY": 710,
+      "content": "CAPÍTULO 2 - CARGAS DE GRAVEDAD",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 489,
+      "topLeftY": 698,
+      "bottomRightX": 497,
+      "bottomRightY": 707,
+      "content": "9",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

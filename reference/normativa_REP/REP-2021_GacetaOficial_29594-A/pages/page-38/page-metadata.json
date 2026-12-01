@@ -1,0 +1,121 @@
+{
+  "index": 37,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 564,
+      "bottomRightY": 26,
+      "content": "38",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 124,
+      "topLeftY": 101,
+      "bottomRightX": 505,
+      "bottomRightY": 206,
+      "content": "P = número mínimo de perforaciones profundas, las cuales deberán penetrar al menos 10.0 m en roca sana o bien deberán alcanzar una profundidad total de al menos 30.0 m (la menor de estas longitudes). Aplicable solo a edificios con más de 10 plantas. (Ver Cuadro 6.2.3 y Cuadro 6.2.4).",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 164,
+      "topLeftY": 223,
+      "bottomRightX": 439,
+      "bottomRightY": 239,
+      "content": "Tabla 6.2-2: Factor de complejidad geológica",
+      "confidenceScores": null,
+      "type": "caption"
+    },
+    {
+      "topLeftX": 187,
+      "topLeftY": 254,
+      "bottomRightX": 418,
+      "bottomRightY": 316,
+      "content": "|  Condición geológica | G  |\n| --- | --- |\n|  uniforme | 0.70  |\n|  algo variable | 1.00  |\n|  muy variable | 1.30  |",
+      "confidenceScores": null,
+      "type": "table",
+      "tableId": null
+    },
+    {
+      "topLeftX": 134,
+      "topLeftY": 317,
+      "bottomRightX": 469,
+      "bottomRightY": 347,
+      "content": "Nota: el factor G corresponde a las condiciones geológicas encontradas al finalizar la exploración geológica",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 389,
+      "bottomRightX": 503,
+      "bottomRightY": 426,
+      "content": "Tabla 6.2-3: Factores que corresponden a las características de la estructura",
+      "confidenceScores": null,
+      "type": "caption"
+    },
+    {
+      "topLeftX": 127,
+      "topLeftY": 442,
+      "bottomRightX": 480,
+      "bottomRightY": 520,
+      "content": "|  Características de la estructura | E | P  |\n| --- | --- | --- |\n|  1 o 2 plantas, galeras | 1.0 | 0  |\n|  3 a 9 plantas | 1.5 | 0  |\n|  10 a 19 plantas | 2.5 | 1  |\n|  20 plantas o más | 3.8 | Tabla 6.2.4  |",
+      "confidenceScores": null,
+      "type": "table",
+      "tableId": null
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 551,
+      "bottomRightX": 507,
+      "bottomRightY": 611,
+      "content": "Para edificios con 20 plantas o más, el número de perforaciones profundas, denotadas por el factor P, se establece de acuerdo con el Cuadro 6.2.4.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 696,
+      "bottomRightX": 221,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 6 - GEOTECNIA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 482,
+      "topLeftY": 696,
+      "bottomRightX": 496,
+      "bottomRightY": 706,
+      "content": "24",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

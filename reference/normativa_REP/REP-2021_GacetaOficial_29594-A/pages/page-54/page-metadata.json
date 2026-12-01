@@ -1,0 +1,92 @@
+{
+  "index": 53,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "54",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 103,
+      "bottomRightX": 507,
+      "bottomRightY": 251,
+      "content": "altura de la presa tenga un francobordo apropiado para evitar el flujo de agua por encima de la presa. Esta es una de las modalidades de falla más frecuentes en represas de tierra. Similarmente, deberá verificar que no ocurra una falla estructural en el cuerpo de la represa, como consecuencia de condiciones de esfuerzos internos, que superan la resistencia de los materiales de esta. Estos esfuerzos pueden ser causados por asentamientos diferenciales o por otras condiciones.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 267,
+      "bottomRightX": 507,
+      "bottomRightY": 524,
+      "content": "No es recomendable emitir recomendaciones genéricas para el alcance de una exploración geológica en este tipo de estructuras. Por lo tanto, la definición de cantidad, distribución y profundidad de los sondeos dependerá de las dimensiones de la represa y las características geométricas y geológicas del sitio. La exploración debe describir todas las características de los materiales geológicos que puedan tener impacto sobre los mecanismos de falla potenciales. Para represas de gran tamaño, se debe planificar el alcance de la exploración con la participación del equipo de profesionales que participará en el diseño. Esto asegura la identificación de todas las condiciones a las cuales podrá estar sometida dicha represa durante su construcción y operación.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 540,
+      "bottomRightX": 188,
+      "bottomRightY": 557,
+      "content": "# 6.8.3 Tanques",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 572,
+      "bottomRightX": 507,
+      "bottomRightY": 678,
+      "content": "Tanques apoyados directamente sobre grado son susceptibles a asentamientos diferenciales. La campaña de exploración correspondiente tiene que definir la geometría de los estratos y sus variaciones de espesor y de propiedades en la huella del tanque. De particular importancia son los parámetros de rigidez de los materiales",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 697,
+      "bottomRightX": 219,
+      "bottomRightY": 709,
+      "content": "CAPÍTULO 6 - GEOTECNIA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 482,
+      "topLeftY": 697,
+      "bottomRightX": 495,
+      "bottomRightY": 707,
+      "content": "40",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

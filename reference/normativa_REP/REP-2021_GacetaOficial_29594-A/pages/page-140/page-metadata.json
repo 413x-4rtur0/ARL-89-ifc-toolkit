@@ -1,0 +1,173 @@
+{
+  "index": 139,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "140",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 70,
+      "bottomRightX": 500,
+      "bottomRightY": 85,
+      "content": "Procedimiento para el Diseño Sísmico de Edificios Basado en Desempeño",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 102,
+      "bottomRightX": 364,
+      "bottomRightY": 118,
+      "content": "# 4. Revisión externa del diseño estructural",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 129,
+      "bottomRightX": 241,
+      "bottomRightY": 144,
+      "content": "# 4.1. Comité Revisor",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 155,
+      "bottomRightX": 508,
+      "bottomRightY": 237,
+      "content": "El desarrollo del procedimiento de Diseño por Desempeño incluye la constitución de un equipo revisor independiente formado por ingenieros estructurales, geotécnicos, sismólogos y cualquier otro especialista en el tema que se requiera, denominado Comité Revisor. El objetivo de este comité es asesorar, revisar y validar todos los criterios, procedimientos, cálculos y documentos de obra del sistema sismorresistente del proyecto.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 248,
+      "bottomRightX": 508,
+      "bottomRightY": 315,
+      "content": "El Comité Revisor interactúa con el ingeniero responsable del desarrollo del proyecto hasta que se satisfacen todas las observaciones de común acuerdo entre las partes. Una vez subsanadas todas las observaciones, el Comité Revisor emitirá un Informe de revisión acompañado de un Acta de Validación del Diseño, dirigida a la Oficina de Ingeniería Municipal respectiva",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 325,
+      "bottomRightX": 346,
+      "bottomRightY": 341,
+      "content": "# 4.2. Composición del Comité Revisor",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 352,
+      "bottomRightX": 507,
+      "bottomRightY": 379,
+      "content": "En su conjunto, los miembros del comité revisor, como mínimo, deberán reunir las siguientes especialidades:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 389,
+      "bottomRightX": 507,
+      "bottomRightY": 430,
+      "content": "Especialistas en ingeniería estructural con experiencia en: modelización y diseño de edificios, diseño por desempeño, análisis dinámico no lineal de estructuras y diseño de edificios en zonas sísmicas.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 441,
+      "bottomRightX": 507,
+      "bottomRightY": 481,
+      "content": "Especialistas en geotecnia y amenaza sísmica, con experiencia en los procedimientos de diseño por desempeño, selección y calibración de registros de aceleración y modelización de suelos.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 492,
+      "bottomRightX": 507,
+      "bottomRightY": 545,
+      "content": "La selección del Comité Revisor es realizada por el ingeniero de diseño quien propondrá a los especialistas. Estos especialistas, deberán acreditar experiencia en el diseño y/o revisión de al menos 5 proyectos similares, de igual o mayor magnitud y con no menos de 5 años de experiencia en diseño por desempeño.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 556,
+      "bottomRightX": 454,
+      "bottomRightY": 571,
+      "content": "# 4.3. Objetivo y alcance del proceso de revisión externa.",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 582,
+      "bottomRightX": 507,
+      "bottomRightY": 623,
+      "content": "El objetivo del proceso de revisión externa es verificar que el diseño por desempeño realizado dentro del marco del REP 2021, cumple con los requisitos que se especifican en los apartados 1 a 5 de este procedimiento.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 633,
+      "bottomRightX": 507,
+      "bottomRightY": 687,
+      "content": "El Acta de Revisión del Diseño con su correspondiente Informe del Comité Revisor, mencionados en la sección 3.1, serán parte integral de la documentación que se entregará a Ingeniería Municipal. En particular, se hace énfasis en los siguientes puntos, en lo que respecta al diseño estructural:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 698,
+      "bottomRightX": 185,
+      "bottomRightY": 709,
+      "content": "REP-2021: Anexo 1",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 484,
+      "topLeftY": 699,
+      "bottomRightX": 497,
+      "bottomRightY": 709,
+      "content": "12",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

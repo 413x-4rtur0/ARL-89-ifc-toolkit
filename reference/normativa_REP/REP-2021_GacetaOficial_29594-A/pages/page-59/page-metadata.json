@@ -1,0 +1,111 @@
+{
+  "index": 58,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 407,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "59",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 101,
+      "bottomRightX": 504,
+      "bottomRightY": 141,
+      "content": "parámetros pueden ser utilizados como mínimo para investigación geotécnica en construcción de puertos:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 173,
+      "topLeftY": 188,
+      "bottomRightX": 431,
+      "bottomRightY": 206,
+      "content": "**Tabla 6.8-2: Cantidad de pruebas por área**",
+      "confidenceScores": null,
+      "type": "caption"
+    },
+    {
+      "topLeftX": 136,
+      "topLeftY": 220,
+      "bottomRightX": 462,
+      "bottomRightY": 346,
+      "content": "|  Tipo de prueba | Cantidad de pruebas por área de extensión horizontal  |\n| --- | --- |\n|  Perforaciones convencionales con recobro para pruebas de laboratorio | 1 cada 2000 m²  |\n|  Pruebas de resistencia in-situ. | 1 cada 500 m²  |",
+      "confidenceScores": null,
+      "type": "table",
+      "tableId": null
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 376,
+      "bottomRightX": 505,
+      "bottomRightY": 438,
+      "content": "Los asentamientos permisibles para estas estructuras dependerán de los valores que se hayan considerado límites en el diseño estructural correspondiente.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 484,
+      "bottomRightX": 323,
+      "bottomRightY": 500,
+      "content": "#### 6.8.5 Pavimento y alcantarillas viales",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 516,
+      "bottomRightX": 506,
+      "bottomRightY": 686,
+      "content": "El propósito de la campaña de exploración geológica para pavimentos y alcantarillas viales requiere una comprensión básica de la profundidad a la que las condiciones del subsuelo influirán en el diseño, construcción y desempeño de la estructura de pavimento. De particular importancia es la determinación de los parámetros de diseño para pavimentos, la identificación del impacto en las condiciones del subgrado durante la etapa de construcción y operación y la caracterización de las secciones de cortes que podrían ser usadas como rellenos del subgrado.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 695,
+      "bottomRightX": 220,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 6 - GEOTECNIA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 479,
+      "topLeftY": 695,
+      "bottomRightX": 496,
+      "bottomRightY": 707,
+      "content": "45",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

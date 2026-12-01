@@ -1,0 +1,48 @@
+{
+  "index": 191,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 405,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "192",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 47,
+      "topLeftY": 98,
+      "bottomRightX": 575,
+      "bottomRightY": 774,
+      "content": "![img-151.jpeg](img-151.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-151.jpeg"
+    }
+  ]
+}

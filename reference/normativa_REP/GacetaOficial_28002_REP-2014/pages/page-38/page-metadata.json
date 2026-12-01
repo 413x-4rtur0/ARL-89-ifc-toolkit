@@ -1,0 +1,220 @@
+{
+  "index": 37,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 13,
+      "bottomRightX": 80,
+      "bottomRightY": 24,
+      "content": "No. 28002",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 221,
+      "topLeftY": 13,
+      "bottomRightX": 397,
+      "bottomRightY": 24,
+      "content": "Gaceta Oficial Digital, lunes 04 de abril de 2016",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 13,
+      "bottomRightX": 563,
+      "bottomRightY": 24,
+      "content": "38",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 238,
+      "topLeftY": 41,
+      "bottomRightX": 377,
+      "bottomRightY": 56,
+      "content": "REPÚBLICA DE PANAMÁ",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 244,
+      "topLeftY": 61,
+      "bottomRightX": 370,
+      "bottomRightY": 95,
+      "content": "![img-42.jpeg](img-42.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-42.jpeg"
+    },
+    {
+      "topLeftX": 219,
+      "topLeftY": 98,
+      "bottomRightX": 391,
+      "bottomRightY": 113,
+      "content": "REGION No.5, PANAMA OESTE",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 225,
+      "topLeftY": 140,
+      "bottomRightX": 385,
+      "bottomRightY": 155,
+      "content": "# **EDICTO N°. 069- ANATI-2016**",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 167,
+      "bottomRightX": 507,
+      "bottomRightY": 197,
+      "content": "El Suscrito Funcionario Sustanciador de la autoridad Nacional de Administración de Tierras, en la provincia de Panamá al público.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 254,
+      "topLeftY": 211,
+      "bottomRightX": 354,
+      "bottomRightY": 225,
+      "content": "# **HACE CONSTAR:**",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 237,
+      "bottomRightX": 362,
+      "bottomRightY": 255,
+      "content": "Que el (los) Señor (a) **ALEJANDRO SALAS MADRID**",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 255,
+      "bottomRightX": 528,
+      "bottomRightY": 374,
+      "content": "Vecino (a) de **SECTOR 8, LAS CUMBRES** Corregimiento: **ALCALDES DIAZ** del Distrito de **PANAMA** Provincia de **PANAMA** Portador de la cédula de identidad personal N° **9-138-214** ha solicitado a la Autoridad Nacional de Administración de Tierras mediante solicitud N° **8-5-207-2013** del **30** de **MAYO** De **2013** según plano aprobado N° **804-11-25053** la adjudicación del título oneroso de una parcela de tierra baldía nacional adjudicable con una superficie de **0 HAS + 1,546.23 M2** propiedad de la Autoridad Nacional de Administración de Tierras.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 401,
+      "bottomRightX": 528,
+      "bottomRightY": 432,
+      "content": "El terreno esta ubicado en la localidad de **LA HUACA** Corregimiento **SORA** Distrito de **CHAME** Provincia de **PANAMA** comprendida d",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 435,
+      "bottomRightX": 528,
+      "bottomRightY": 463,
+      "content": "**NORTE:** CALLE DE ASFALTO DE 12.80 MTS. DE ANCHO HACIA BUENA VISTA, HACIA BEJUCO.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 469,
+      "bottomRightX": 528,
+      "bottomRightY": 497,
+      "content": "**SUR:** TERRENOS NACIONALES OCUPADOS POR: ANA MARIA BUSTAMENTE CEDEÑO.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 503,
+      "bottomRightX": 525,
+      "bottomRightY": 521,
+      "content": "**ESTE:** TERRENOS NACIONALES OCUPADOS POR: NELSON MENCHACA MORAN.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 524,
+      "bottomRightX": 528,
+      "bottomRightY": 552,
+      "content": "**OESTE:** TERRENOS NACIONALES OCUPADOS POR: MABEL ALICIA GUTIERREZ CASTILLO DE QUINTERO.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 578,
+      "bottomRightX": 528,
+      "bottomRightY": 652,
+      "content": "Para los efectos legales se fija el presente Edicto en lugar visible de este Despacho, en la Alcaldía del Distrito de **CHAME** o en la corregiduria de **SORA** copia del mismo se le entregará al interesado para que los haga publicar en los órganos de publicidad correspondientes, tal como lo ordena el artículo 108 del Código Agrario. Este Edicto tendrá una vigencia de quince (15) días a partir de la última publicación.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 675,
+      "bottomRightX": 451,
+      "bottomRightY": 692,
+      "content": "Dado en **CAPIRA** a los **16** días del mes de **MARZO** de **2016**.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 750,
+      "bottomRightX": 216,
+      "bottomRightY": 794,
+      "content": "Firma: *Elba de Jaén*  \nNombre: **ELBA DE JAÉN**  \nSecretaria Ad – Hoc",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 236,
+      "topLeftY": 743,
+      "bottomRightX": 335,
+      "bottomRightY": 852,
+      "content": "![img-43.jpeg](img-43.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-43.jpeg"
+    },
+    {
+      "topLeftX": 326,
+      "topLeftY": 750,
+      "bottomRightX": 492,
+      "bottomRightY": 810,
+      "content": "Firma: *MAGISTER ABDEL A. RIVERA*  \nJefe Sustanciador  \nANATI-Panamá Oeste",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 370,
+      "topLeftY": 836,
+      "bottomRightX": 485,
+      "bottomRightY": 854,
+      "content": "GACETA OFICIAL",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 355,
+      "topLeftY": 863,
+      "bottomRightX": 503,
+      "bottomRightY": 886,
+      "content": "Liquidación: 201-438887",
+      "confidenceScores": null,
+      "type": "text"
+    }
+  ]
+}

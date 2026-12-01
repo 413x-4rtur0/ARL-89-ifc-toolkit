@@ -1,0 +1,138 @@
+{
+  "index": 111,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "112",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 478,
+      "topLeftY": 43,
+      "bottomRightX": 556,
+      "bottomRightY": 122,
+      "content": "![img-85.jpeg](img-85.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-85.jpeg"
+    },
+    {
+      "topLeftX": 172,
+      "topLeftY": 103,
+      "bottomRightX": 436,
+      "bottomRightY": 120,
+      "content": "# CAPÍTULO 14 - INFRAESTRUCTURA",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 139,
+      "bottomRightX": 285,
+      "bottomRightY": 155,
+      "content": "# 14.1 Obras de Infraestructura",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 172,
+      "bottomRightX": 507,
+      "bottomRightY": 232,
+      "content": "Se denominan obras de infraestructura a toda construcción que no sea edificaciones o viviendas y que sirven a un propósito de utilidad pública o servicios particulares conexos.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 248,
+      "bottomRightX": 216,
+      "bottomRightY": 264,
+      "content": "# 14.2 Clasificación",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 281,
+      "bottomRightX": 505,
+      "bottomRightY": 320,
+      "content": "Las obras de infraestructura se podrán clasificar en los siguientes grupos:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 118,
+      "topLeftY": 336,
+      "bottomRightX": 505,
+      "bottomRightY": 462,
+      "content": "- Grupo 1: Tuberías de Acueductos, Tuberías de Alcantarillado, Plantas de Tratimiento de Agua y Aguas Residuales, Tanques de Almacenimiento, Muelles y Obras Portuarias, Muros Costeros, Obras para Lineas de Transmisión.\n- Grupo 2: Puentes y Obras de Vialidad\n- Grupo 3: Otras obras no listadas en los grupos anteriores",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 480,
+      "bottomRightX": 497,
+      "bottomRightY": 496,
+      "content": "# 14.3 Normas de Diseño para Obras de Infraestructura del Grupo 1",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 512,
+      "bottomRightX": 507,
+      "bottomRightY": 639,
+      "content": "Los diseños de obras de infraestructuras contenidas en el Grupo 1 se regirán como mínimo por lo establecido en el documento Cargas de Diseño Mínimas para Edificios y otras Estructuras (Minimum Design Loads for Buildings and Other Structures) ASCE/SEI 7-05, excepto que la velocidad del viento y la aceleración sísmica serán las que se definen en los Capítulos 4 y 5 del REP-2021.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 695,
+      "bottomRightX": 264,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 14 - INFRAESTRUCTURA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 484,
+      "topLeftY": 696,
+      "bottomRightX": 497,
+      "bottomRightY": 706,
+      "content": "98",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

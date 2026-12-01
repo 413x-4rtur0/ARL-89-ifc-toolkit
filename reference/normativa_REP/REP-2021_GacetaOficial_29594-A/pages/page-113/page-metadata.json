@@ -1,0 +1,129 @@
+{
+  "index": 112,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "113",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 463,
+      "topLeftY": 37,
+      "bottomRightX": 541,
+      "bottomRightY": 113,
+      "content": "![img-86.jpeg](img-86.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-86.jpeg"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 102,
+      "bottomRightX": 502,
+      "bottomRightY": 119,
+      "content": "# 14.4 Normas de Diseño para Obras de Infraestructura del Grupo 2",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 135,
+      "bottomRightX": 508,
+      "bottomRightY": 300,
+      "content": "Los diseños de obras de infraestructuras contenidas en el Grupo 2 se regirán por lo establecido en el Anexo 2 del presente reglamento. en el documento Manual De Diseño De Puentes De La República De Panamá, que se adjunta a este reglamento, excepto que la velocidad del viento y la aceleración sísmica serán las que se definen en los Capítulos 4 y 5 del REP-2021. Este documento está basado en las Especificaciones AASHTO para el Diseño de Puentes LRFD (AASHTO LRFD Bridge Design Specifications, 8th Edition, 2017).",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 314,
+      "bottomRightX": 494,
+      "bottomRightY": 330,
+      "content": "# 14.4.1 Velocidad del Viento para Puentes y Obras de Vialidad",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 348,
+      "bottomRightX": 507,
+      "bottomRightY": 407,
+      "content": "Las velocidades de viento para el Diseño de Puentes y Obras de Vialidad serán las obtenidas para un Período de Retorno de 1 en 100 años, las cuales se presentan en el Capítulo 4 del REP 2021.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 424,
+      "bottomRightX": 508,
+      "bottomRightY": 593,
+      "content": "Para la combinación de carga del estado límite denominado \"Resistencia III\", se deberá utilizar un factor de carga de 1.4 en lugar de 1.0 como se indica en AASHTO. Este ajuste es necesario toda vez que en AASHTO se define la velocidad de viento como aquella correspondiente a una ráfaga de viento de 3 segundos, con una probabilidad de excedencia de 7% en 50 años (período de retorno aproximado de 700 años) y esto difiere de la definición plasmada en el capítulo 4 de este reglamento.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 609,
+      "bottomRightX": 295,
+      "bottomRightY": 624,
+      "content": "# 14.4.2 Aceleración Sísmica.",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 641,
+      "bottomRightX": 507,
+      "bottomRightY": 681,
+      "content": "Los parámetros de aceleración espectral para el Diseño de Puentes y Obras de Vialidad serán los obtenidos para un Período de Retorno de 1",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 696,
+      "bottomRightX": 264,
+      "bottomRightY": 710,
+      "content": "CAPÍTULO 14 - INFRAESTRUCTURA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 484,
+      "topLeftY": 697,
+      "bottomRightX": 497,
+      "bottomRightY": 708,
+      "content": "99",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

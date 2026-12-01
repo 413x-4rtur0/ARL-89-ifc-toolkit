@@ -1,0 +1,9 @@
+![img-27.jpeg](img-27.jpeg)
+
+exploración del sitio), tal como presencia de estratos débiles, zonas con suelos expansivos, suelos licuables, zonas con un nivel freático muy elevado, o zonas con potencial de erosión, o bien, si las condiciones geotécnicas encontradas en campo difieren de las plasmadas en el estudio inicial, la investigación debe ampliarse hasta que ofrezca al diseñador la información requerida para que se mantenga la seguridad e integridad de las edificaciones ante estas amenazas.
+
+En estos casos se deberán realizar ensayos geotécnicos adicionales los cuales podrán incluir (sin estar limitados a): perforaciones, ensayos de resistencia in-situ (penetración estándar, penetración de cono, ensayo presiométrico, dilatómetro plano, u otra metodología requerida), ensayos de laboratorio o ensayos geofísicos. El ingeniero idóneo es responsable de definir la cantidad y el tipo de pruebas adicionales requeridas.
+
+### 6.3 Cimientos Superficiales
+
+El diseño de cimientos de una estructura debe garantizar que las cargas impuestas sobre el suelo subyacente no causen fallas por esfuerzos cortantes, o daños debido a asentamientos excesivos. Por lo tanto, estos diseños tienen que ir acompañados de una exploración de sitio que permita caracterizar de manera confiable y sistemática el área de construcción, tanto en extensión lateral como de profundidad. Basado en lo anterior, el diseño debe considerar la información geotécnica disponible, y una estimación del comportamiento esperado de la estructura cuando se someta a la variedad de demandas esperadas. De igual modo, el diseño deberá ponderar la constructibilidad, de tal

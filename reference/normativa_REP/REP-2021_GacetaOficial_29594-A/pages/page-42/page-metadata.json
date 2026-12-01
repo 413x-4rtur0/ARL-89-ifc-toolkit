@@ -1,0 +1,111 @@
+{
+  "index": 41,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 407,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 551,
+      "topLeftY": 14,
+      "bottomRightX": 566,
+      "bottomRightY": 26,
+      "content": "42",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 44,
+      "bottomRightX": 546,
+      "bottomRightY": 122,
+      "content": "![img-29.jpeg](img-29.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-29.jpeg"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 101,
+      "bottomRightX": 505,
+      "bottomRightY": 205,
+      "content": "Adicionalmente, la exploración geológica para un proyecto que involucra cimientos superficiales debe incluir una caracterización del potencial expansivo de los suelos en que se apoyarán los cimientos. El Manual De Práctica ligado a este capítulo brinda más información para la caracterización de estos materiales.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 221,
+      "bottomRightX": 505,
+      "bottomRightY": 324,
+      "content": "Para ciertas estructuras, especialmente con cimientos flexibles, el ingeniero estructural puede requerir coeficientes de reacción de los materiales que soportarán los cimientos para realizar análisis de interacción suelo-estructura que garanticen un desempeño adecuado de la misma.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 341,
+      "bottomRightX": 262,
+      "bottomRightY": 358,
+      "content": "#### **6.4 Cimientos Profundos**",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 373,
+      "bottomRightX": 505,
+      "bottomRightY": 456,
+      "content": "Los cimientos profundos se utilizan cuando los estratos geológicos con la capacidad portante adecuada para la estructura propuesta se encuentran a profundidades que no son de fácil acceso para los equipos convencionales de excavación superficial.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 473,
+      "bottomRightX": 506,
+      "bottomRightY": 686,
+      "content": "Los cimientos profundos deberán ser diseñados e instalados con base en los resultados obtenidos de la investigación del sitio del proyecto. Esta debe incluir una adecuada exploración geológica de los materiales, hasta una cobertura de extensión lateral y profundidad que sean suficientes para garantizar el desempeño del suelo y/o roca en el que se cimentará la estructura. Cuando los cimientos profundos proyectan alcanzar la profundidad de los estratos de rocas, la exploración debe incluir al menos uno de los procedimientos establecidos para la caracterización de la calidad de la masa de roca. El Manual De Práctica brinda más información al respecto.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 695,
+      "bottomRightX": 219,
+      "bottomRightY": 709,
+      "content": "CAPÍTULO 6 - GEOTECNIA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 479,
+      "topLeftY": 695,
+      "bottomRightX": 496,
+      "bottomRightY": 708,
+      "content": "28",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

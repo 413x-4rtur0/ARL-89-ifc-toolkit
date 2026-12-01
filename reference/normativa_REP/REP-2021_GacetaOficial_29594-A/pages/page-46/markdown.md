@@ -1,0 +1,9 @@
+![img-32.jpeg](img-32.jpeg)
+
+# 6.6 Estabilidad de Taludes
+
+Un talud o ladera se define como una masa de tierra o roca que no es plana, sino que presenta una pendiente o cambios significativos de altura en su extensión horizontal. Los taludes deberán ser diseñados de modo que se pueda garantizar su estabilidad ante los distintos factores, ya sea de origen natural o antrópico, a los cuales el mismo esté sometido.
+
+Previo a la ejecución de un análisis de estabilidad de taludes, es importante comprender la formación y evolución de estos y los procesos (identificables) que hayan podido afectarlos. Por esta razón, la ejecución de análisis de estabilidad de taludes requiere una comprensión de la topografía, geología, condiciones hidrológicas e hidráulicas, la distribución y características geomecánicas de los materiales del subsuelo que conforman el talud, las sobrecargas vecinas, los sistemas y procesos constructivos y la sismicidad del área.
+
+La estabilidad de taludes deberá ser realizada para condiciones de corto, mediano y largo plazo. Los análisis de estabilidad deberán basarse en modelos que representen adecuadamente la topografía, las condiciones del suelo y/o roca, su comportamiento ante las condiciones ambientales prevalentes y las cargas a que esté o estará sometido. Adicionalmente, los resultados de los análisis deberán ser evaluados utilizando criterios de mitigación de riesgos que sean aceptables para el proyecto a que corresponden. Para el diseño de excavaciones o terraplenes, la configuración definida debe proporcionar un factor de seguridad contra deslizamientos de 1.5, bajo las condiciones más

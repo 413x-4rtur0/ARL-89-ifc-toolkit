@@ -1,0 +1,156 @@
+{
+  "index": 103,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "104",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 471,
+      "topLeftY": 62,
+      "bottomRightX": 550,
+      "bottomRightY": 141,
+      "content": "![img-78.jpeg](img-78.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-78.jpeg"
+    },
+    {
+      "topLeftX": 208,
+      "topLeftY": 103,
+      "bottomRightX": 399,
+      "bottomRightY": 120,
+      "content": "# CAPÍTULO 10 - MADERA",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 139,
+      "bottomRightX": 249,
+      "bottomRightY": 154,
+      "content": "# 10.1 Diseño estructural",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 172,
+      "bottomRightX": 485,
+      "bottomRightY": 188,
+      "content": "Las estructuras de madera se diseñarán con las siguientes normas:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 132,
+      "topLeftY": 205,
+      "bottomRightX": 507,
+      "bottomRightY": 286,
+      "content": "Norma para el diseño mediante factores de carga y resistencia (LRFD) para construcción de madera ASCE (Standard for Load and Resistance Factor Design (LRFD) for Engineered Wood Construction), ASCE 16-95.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 303,
+      "bottomRightX": 347,
+      "bottomRightY": 319,
+      "content": "# 10.2 Protección estructural contra fuego",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 336,
+      "bottomRightX": 505,
+      "bottomRightY": 374,
+      "content": "La resistencia al fuego de estructuras de madera se determinará según la siguiente norma:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 132,
+      "topLeftY": 390,
+      "bottomRightX": 507,
+      "bottomRightY": 449,
+      "content": "Métodos estándar de cálculo para protección estructural contra el fuego (Standard Calculation Methods for Structural Fire Protection), ASCE/SEI 29-05.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 466,
+      "bottomRightX": 279,
+      "bottomRightY": 481,
+      "content": "# 10.3 Propiedades Mecánicas",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 499,
+      "bottomRightX": 297,
+      "bottomRightY": 515,
+      "content": "# 10.3.1 Propiedades básicas.",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 532,
+      "bottomRightX": 507,
+      "bottomRightY": 614,
+      "content": "Los valores de resistencia de la madera se determinarán mediante la norma Métodos estándar de ensayo para establecer los valores de resistencia de madera limpia (Standard Practice for Establishing Clear Wood Strength Values), ASTM D2555-17.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 696,
+      "bottomRightX": 211,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 10 - MADERA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 483,
+      "topLeftY": 697,
+      "bottomRightX": 497,
+      "bottomRightY": 707,
+      "content": "90",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

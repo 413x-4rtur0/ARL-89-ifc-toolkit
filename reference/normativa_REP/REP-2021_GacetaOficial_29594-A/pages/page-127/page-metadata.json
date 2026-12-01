@@ -1,0 +1,155 @@
+{
+  "index": 126,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "127",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 70,
+      "bottomRightX": 499,
+      "bottomRightY": 84,
+      "content": "# Procedimiento para el Diseño Sísmico de Edificios Basado en Desempeño",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 103,
+      "bottomRightX": 218,
+      "bottomRightY": 122,
+      "content": "# Presentación",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 135,
+      "bottomRightX": 505,
+      "bottomRightY": 189,
+      "content": "El presente documento presenta un procedimiento para aplicar el método de diseño sísmico basado en desempeño (DSBD), de acuerdo con el el estado actual de conocimiento, pero adaptándolo al reglamento estructural REP 2021, las leyes y la práctica profesional del Panamá.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 199,
+      "bottomRightX": 505,
+      "bottomRightY": 254,
+      "content": "Este procedimiento tiene su base en el artículo 1.10 del REP 2014 que establece el diseño por desempeño como una alternativa para el diseño de estructuras sometidas a cargas sísmicas. Para cargas que no son sísmicas debe cumplirse con los procedimientos normales prescriptivos del reglamento.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 264,
+      "bottomRightX": 505,
+      "bottomRightY": 318,
+      "content": "El procedimiento de diseño por desempeño presentado a continuación intenta ser aplicado a estructuras de edificios solamente. Para aplicar DPD a otros tipos de estructura, como puentes, presas, puertos y otros, se deben desarrollar procedimientos alternos similares.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 328,
+      "bottomRightX": 505,
+      "bottomRightY": 368,
+      "content": "El procedimiento de diseño por desempeño no pretende ser un método que permita el desarrollo de estructuras que no cumplan los requisitos de seguridad para el diseño sísmico.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 380,
+      "bottomRightX": 505,
+      "bottomRightY": 434,
+      "content": "El nivel de amenaza sísmica definido en los mapas de aceleraciones del REP 2021, deben cumplirse para el caso de DSBD, además, el diseño estructural se debe realizar con los mismos códigos de diseño como el ACI 318-19 o el AISC 360, para estructuras de hormigón o de acero respectivamente.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 444,
+      "bottomRightX": 505,
+      "bottomRightY": 484,
+      "content": "La diferencia fundamental entre los procedimientos normales y el diseño por desempeño están en la forma en que se toma en cuenta el comportamiento no lineal de la estructura diseñada.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 495,
+      "bottomRightX": 505,
+      "bottomRightY": 548,
+      "content": "En los procedimientos normales, se disminuye la carga sísmica por un factor de respuesta R, que depende de la tipología y detallado estructural, que toma de una forma simplificada el comportamiento no lineal. A continuación, se realiza un análisis elástico lineal y un diseño convencional.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 559,
+      "bottomRightX": 505,
+      "bottomRightY": 626,
+      "content": "En el caso de DSBD se debe hacer un modelo estructural del comportamiento no lineal de la estructura previamente diseñada, que debe ser sometido a las acciones sísmicas sin disminución de la respuesta, es decir con un factor R=1. El resultado de este análisis es la demanda en forma de fuerzas, rotaciones y desplazamientos inelásticos, que deben ser verificados contra los que la estructura puede soportar.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 635,
+      "bottomRightX": 505,
+      "bottomRightY": 691,
+      "content": "Se podría decir, que el DSBD es una verificación explícita de la ductilidad de la estructura, sin tener que asumir un comportamiento predefinido y esperado, pero no verificado, que es lo que se hace cuando se aplica el factor de modificación de respuesta R.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 696,
+      "bottomRightX": 183,
+      "bottomRightY": 708,
+      "content": "REP-2021: Anexo 1",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 487,
+      "topLeftY": 698,
+      "bottomRightX": 495,
+      "bottomRightY": 707,
+      "content": "ii",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

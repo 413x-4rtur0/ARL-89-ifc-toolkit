@@ -1,0 +1,202 @@
+{
+  "index": 34,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 39,
+      "topLeftY": 13,
+      "bottomRightX": 80,
+      "bottomRightY": 24,
+      "content": "No. 28002",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 221,
+      "topLeftY": 13,
+      "bottomRightX": 397,
+      "bottomRightY": 24,
+      "content": "Gaceta Oficial Digital, lunes 04 de abril de 2016",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 13,
+      "bottomRightX": 564,
+      "bottomRightY": 24,
+      "content": "35",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 149,
+      "topLeftY": 43,
+      "bottomRightX": 424,
+      "bottomRightY": 79,
+      "content": "![img-36.jpeg](img-36.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-36.jpeg"
+    },
+    {
+      "topLeftX": 178,
+      "topLeftY": 84,
+      "bottomRightX": 411,
+      "bottomRightY": 133,
+      "content": "REPUBLICA DE PANAMÁ\nAUTORIDAD NACIONAL DE ADMINISTRACIÓN DE TIERRAS\nDIRECCION NACIONAL DE TITULACION Y REGULARIZACION\nANATI, CHIRIQUI",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 229,
+      "topLeftY": 146,
+      "bottomRightX": 343,
+      "bottomRightY": 161,
+      "content": "# **EDICTO N° 052 -2016**",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 187,
+      "bottomRightX": 520,
+      "bottomRightY": 213,
+      "content": "El Suscrito Funcionario Sustanciador de la Autoridad Nacional de Administración de Tierras, en la provincia de Chiriquí al público.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 249,
+      "topLeftY": 226,
+      "bottomRightX": 338,
+      "bottomRightY": 238,
+      "content": "# **HACE CONSTAR:**",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 251,
+      "bottomRightX": 534,
+      "bottomRightY": 326,
+      "content": "Que el (los) Señor (a) **ELIECER RODRIGUEZ RODRIGUEZ** Vecino (a) de **LOS LIMONES** Corregimiento de **DIVALA** del Distrito de **ALANJE** provincia de **CHIRIQUI** Portador de la cédula de identidad personal **No 4-150-934** ha solicitado a la Autoridad Nacional de Administración de Tierras mediante solicitud **N°4-0320** según plano aprobado **N° 401-02-24540** la adjudicación del título oneroso de una parcela de Tierra Baldía Nacional adjudicable con una superficie total de **OHAS+5.264.72M2**.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 337,
+      "bottomRightX": 533,
+      "bottomRightY": 364,
+      "content": "El terreno está ubicado en la localidad de **LOS LIMONES** Corregimiento de **DIVALA** Distrito de **ALANJE** Provincia de **CHIRIQUI** comprendida dentro de los siguientes linderos:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 386,
+      "bottomRightX": 533,
+      "bottomRightY": 411,
+      "content": "**NORTE:** TERRENOS NACIONALES OCUPADOS POR: ANIBAL QUINTERO AVILES, QUEBRADA AGUA VIVA.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 416,
+      "bottomRightX": 347,
+      "bottomRightY": 431,
+      "content": "**SUR:** CARRETERA A SANTO TOMAS A DIVALA DE 30.00MTS.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 435,
+      "bottomRightX": 205,
+      "bottomRightY": 448,
+      "content": "**ESTE:** QUEBRADA AGUA VIVA.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 453,
+      "bottomRightX": 533,
+      "bottomRightY": 492,
+      "content": "**OESTE:** TERRENOS NACIONALES OCUPADOS POR: ANIBAL QUINTERO AVILES, TERRENOS NACIONALES OCUPADOS POR: FERMIN RODRIGUEZ, CARRETERA A SANTO TOMAS A DIVALA DE 30.00MTS.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 496,
+      "bottomRightX": 533,
+      "bottomRightY": 560,
+      "content": "Para los efectos legales se fija el presente Edicto en lugar visible de este Despacho, en la Alcaldía del Distrito de **ALANJE** o en la Corregiduria de **DIVALA** copias del mismo se le entregará al interesado para que los haga publicar en los órganos de publicidad correspondientes, tal como lo ordena la ley 37 de 1962. Este Edicto tendrá una vigencia de quince (15) días a partir de la última publicación.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 582,
+      "bottomRightX": 469,
+      "bottomRightY": 597,
+      "content": "Dado en **DAVID** a los **21** días del mes de **MARZO** de **2016**",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 652,
+      "bottomRightX": 201,
+      "bottomRightY": 690,
+      "content": "Firma:\nNombre: **YAMILETH BEITIA**\nSecretaria Ad - Hoc.",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 280,
+      "topLeftY": 652,
+      "bottomRightX": 512,
+      "bottomRightY": 690,
+      "content": "Firma:\nNombre: **INDIRA HERRERA DE GUERRA**\nFuncionaria Sustanciadora",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 226,
+      "topLeftY": 674,
+      "bottomRightX": 338,
+      "bottomRightY": 790,
+      "content": "![img-37.jpeg](img-37.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-37.jpeg"
+    },
+    {
+      "topLeftX": 372,
+      "topLeftY": 726,
+      "bottomRightX": 488,
+      "bottomRightY": 743,
+      "content": "**GACETA OFICIAL**",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 360,
+      "topLeftY": 749,
+      "bottomRightX": 499,
+      "bottomRightY": 774,
+      "content": "Liquidación 201-438906",
+      "confidenceScores": null,
+      "type": "text"
+    }
+  ]
+}

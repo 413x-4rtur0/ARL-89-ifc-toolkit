@@ -1,0 +1,111 @@
+{
+  "index": 57,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 551,
+      "topLeftY": 14,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "58",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 476,
+      "topLeftY": 31,
+      "bottomRightX": 551,
+      "bottomRightY": 108,
+      "content": "![img-39.jpeg](img-39.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-39.jpeg"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 101,
+      "bottomRightX": 505,
+      "bottomRightY": 226,
+      "content": "El programa de investigación geotécnico deberá ser definido una vez se haya analizado la información existente y los resultados de los estudios geofísicos. La investigación geotécnica debe incluir tanto muestreo de suelo para su clasificación y determinación de propiedades ingenieriles (incluyendo composición química del agua y el nivel freático en el sitio) como pruebas de resistencia in-situ.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 241,
+      "bottomRightX": 505,
+      "bottomRightY": 389,
+      "content": "Las pruebas in-situ son de particular importancia para obtener parámetros que puedan ser incorporados de manera confiable y directa en el proceso de diseño. Serán de preferencia aquellos métodos que permitan obtener un registro continuo del perfil de resistencia del suelo. Dichos registros permiten obtener un claro indicador de la variabilidad del terreno, lo cual es difícil de obtener mediante muestreo y pruebas, debido a la alteración inevitable de las muestras.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 405,
+      "bottomRightX": 505,
+      "bottomRightY": 532,
+      "content": "En cuanto a las perforaciones y barrenos, se deberá considerar la utilización de equipamiento adecuado, el cual permita la realización de perforaciones tanto en tierra firme como en el suelo marino. Los equipos convencionales se montan sobre camiones o vehículos todo terreno. En el caso de sondeos en suelo marino, deberá considerarse la utilización de barcazas, embarcaciones o plataformas auto-elevantes (jack-up).",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 547,
+      "bottomRightX": 505,
+      "bottomRightY": 630,
+      "content": "Las pruebas de laboratorio y de campo dependerán de la viabilidad del suelo, las condiciones ambientales, el tipo de estructura y su geometría y la presencia de riesgos geológicos (pendientes y/o inestabilidad en el suelo).",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 647,
+      "bottomRightX": 505,
+      "bottomRightY": 685,
+      "content": "No resulta del todo recomendable emitir recomendaciones genéricas respecto al alcance del estudio de suelos. Sin embargo, los siguientes",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 695,
+      "bottomRightX": 219,
+      "bottomRightY": 707,
+      "content": "CAPÍTULO 6 - GEOTECNIA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 480,
+      "topLeftY": 695,
+      "bottomRightX": 496,
+      "bottomRightY": 706,
+      "content": "44",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

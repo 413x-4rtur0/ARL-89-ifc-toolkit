@@ -1,0 +1,101 @@
+{
+  "index": 46,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 407,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 551,
+      "topLeftY": 14,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "47",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 101,
+      "bottomRightX": 504,
+      "bottomRightY": 139,
+      "content": "adversas previstas, o lo que el diseñador considere que sea factible utilizar.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 155,
+      "bottomRightX": 505,
+      "bottomRightY": 238,
+      "content": "En proyectos que involucran la estabilidad de un talud, el ingeniero evaluador o diseñador debe especificar el alcance apropiado de la campaña de exploración del sitio. Los objetivos principales de la estabilización de taludes son los siguientes:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 256,
+      "bottomRightX": 413,
+      "bottomRightY": 294,
+      "content": "- Reducir las fuerzas actuantes (desestabilizantes)\n- Incrementar las fuerzas resistentes",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 299,
+      "bottomRightX": 505,
+      "bottomRightY": 403,
+      "content": "La reducción de fuerzas actuantes se puede lograr tanto mediante métodos mecánicos (reducción de carga, abatimiento de la pendiente, conformación del talud, etc.), como también mediante la inclusión de sistemas de drenaje adecuados que permitan aliviar las presiones hidrostáticas.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 418,
+      "bottomRightX": 505,
+      "bottomRightY": 502,
+      "content": "El incremento de fuerzas resistentes se puede lograr mediante la instalación de drenajes adecuados; la eliminación de estratos débiles o zonas de falla potenciales; la construcción de estructuras de retención, contrapesos o bermas; y/o la estabilización mecánica del suelo.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 695,
+      "bottomRightX": 221,
+      "bottomRightY": 709,
+      "content": "CAPÍTULO 6 - GEOTECNIA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 480,
+      "topLeftY": 695,
+      "bottomRightX": 497,
+      "bottomRightY": 707,
+      "content": "33",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+AVISO DE DISOLUCIÓN. Por medio de la Escritura Pública No. 4,834 de 16 de marzo de 2016, de la Notaría Octava del Circuito de Panamá, registrada el 22 de marzo de 2016, al Folio 761393, Asiento 2, de la Sección de (Mercantil) del Registro Público de Panamá, con número de RUC 2127706-1-761393, ha sido disuelta la sociedad **“PARWELL S.A.”**. L. 201-438879. Única publicación.

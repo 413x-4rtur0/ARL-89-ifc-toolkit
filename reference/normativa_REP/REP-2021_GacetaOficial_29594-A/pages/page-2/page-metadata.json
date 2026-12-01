@@ -1,0 +1,155 @@
+{
+  "index": 1,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 39,
+      "topLeftY": 13,
+      "bottomRightX": 89,
+      "bottomRightY": 24,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 13,
+      "bottomRightX": 404,
+      "bottomRightY": 25,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 559,
+      "bottomRightY": 24,
+      "content": "2",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 69,
+      "bottomRightX": 467,
+      "bottomRightY": 98,
+      "content": "Resolución No. JTIA-020-2022 de 22 de junio de 2022.\nPor medio de la cual se adopta el REGLAMENTO PARA EL DISEÑO ESTRUCTURAL PANAMEÑO (REP-2021).\nPágina 2.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 118,
+      "bottomRightX": 505,
+      "bottomRightY": 158,
+      "content": "**SEGUNDO: ADVERTIR** que el Reglamento para el Diseño Estructural en la República de Panamá 2021 (REP-2021) entrará en vigencia a partir del 30 de abril de 2023.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 169,
+      "bottomRightX": 505,
+      "bottomRightY": 195,
+      "content": "**TERCERO:** Esta Resolución comenzará a regir a partir de su promulgación en Gaceta Oficial",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 209,
+      "bottomRightX": 505,
+      "bottomRightY": 236,
+      "content": "**FUNDAMENTO DE DERECHO:** Ley 15 de 1959 y sus modificaciones, Decretos Ejecutivos reglamentarios y Resoluciones complementarias.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 247,
+      "bottomRightX": 252,
+      "bottomRightY": 261,
+      "content": "**COMUNIQUESE Y CÚMPLASE**",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 216,
+      "topLeftY": 247,
+      "bottomRightX": 492,
+      "bottomRightY": 357,
+      "content": "Ing. Rutilio Villarreal  \nPresidente",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 353,
+      "bottomRightX": 288,
+      "bottomRightY": 443,
+      "content": "Arq. Alfonso Pinzón L.  \nRepresentante Principal del Colegio de  \nArquitectos y Secretario del Pleno",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 302,
+      "topLeftY": 373,
+      "bottomRightX": 505,
+      "bottomRightY": 455,
+      "content": "Ing. Guillermo E. Lasso S.  \nRepresentante Principal del Colegio de  \nIngenieros Electricistas, Mecánicos y de  \nla Industria",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 501,
+      "bottomRightX": 288,
+      "bottomRightY": 560,
+      "content": "Ing. Humberto E. Arce S.  \nRepresentante Principal del Colegio de  \nIngenieros Civiles",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 321,
+      "topLeftY": 486,
+      "bottomRightX": 492,
+      "bottomRightY": 560,
+      "content": "Arq. Genaro Flores  \nRepresentante Suplente de la  \nUniversidad de Panamá",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 611,
+      "bottomRightX": 282,
+      "bottomRightY": 670,
+      "content": "Ing. Amador Hassell  \nRepresentante Principal de la  \nUniversidad Tecnológica de Panamá",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 299,
+      "topLeftY": 584,
+      "bottomRightX": 507,
+      "bottomRightY": 669,
+      "content": "Ing. Rolando Lay De Gracia  \nRepresentante Principal del Ministerio de  \nObras Públicas",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 301,
+      "topLeftY": 705,
+      "bottomRightX": 481,
+      "bottomRightY": 810,
+      "content": "Junta Técnica de Ingeniería y Arquitectura  \nEste documento es fiel copia de su original  \nemitido por la JTIA  \nPanamá, 29/07/2022  \nSecretario del Pleno de la JTIA",
+      "confidenceScores": null,
+      "type": "signature"
+    }
+  ]
+}

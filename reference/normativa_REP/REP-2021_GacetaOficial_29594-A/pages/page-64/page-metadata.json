@@ -1,0 +1,74 @@
+{
+  "index": 63,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "64",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 162,
+      "topLeftY": 100,
+      "bottomRightX": 505,
+      "bottomRightY": 270,
+      "content": "Reglamento. Esto involucra capacidades de soporte admisibles de los materiales sobre los cuales descansarán los cimientos. Dichas capacidades deben garantizar un desempeño apropiado de los cimientos: tener capacidad de carga adecuada y verificación de que los asentamientos no excedan los valores tolerables. En casos en que el ingeniero estructural lo solicite, el informe deberá proporcionar los coeficientes de reacción del grado.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 148,
+      "topLeftY": 275,
+      "bottomRightX": 507,
+      "bottomRightY": 664,
+      "content": "- ○ Para proyectos que requieran estructuras de retén, el informe de exploración del sitio deberá proporcionar las distribuciones de presiones laterales de tierra y agua a usarse en el diseño de estas estructuras.\n- ○ Para proyectos que involucran taludes, el informe de exploración del sitio deberá proporcionar los todos los parámetros de los materiales que sean solicitados por el profesional que llevará a cabo los análisis de estabilidad o diseño correspondiente.\n- ○ Para proyectos que involucren drenajes subterráneos, el informe de exploración debe proporcionar los coeficientes de permeabilidad de los estratos por los cuales transite el flujo correspondiente.\n- ○ Para proyectos que involucren estructuras con categorías de diseño sísmico C a F, el informe de exploración de sitios deberá proporcionar todos los parámetros de los materiales que sean requeridos para realizar los análisis o evaluaciones descritos en el artículo 6.7.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 695,
+      "bottomRightX": 220,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 6 - GEOTECNIA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 480,
+      "topLeftY": 695,
+      "bottomRightX": 497,
+      "bottomRightY": 707,
+      "content": "50",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

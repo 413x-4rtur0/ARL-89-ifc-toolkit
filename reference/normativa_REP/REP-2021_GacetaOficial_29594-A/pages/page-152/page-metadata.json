@@ -1,0 +1,210 @@
+{
+  "index": 151,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "152",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 195,
+      "topLeftY": 69,
+      "bottomRightX": 418,
+      "bottomRightY": 81,
+      "content": "Manual de Diseño de Puentes de la República de Panamá",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 504,
+      "topLeftY": 46,
+      "bottomRightX": 581,
+      "bottomRightY": 125,
+      "content": "[LOGO]",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 206,
+      "bottomRightX": 196,
+      "bottomRightY": 271,
+      "content": "![img-107.jpeg](img-107.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-107.jpeg"
+    },
+    {
+      "topLeftX": 339,
+      "topLeftY": 216,
+      "bottomRightX": 527,
+      "bottomRightY": 270,
+      "content": "# 1.\nFilosofía y Objetivos",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 284,
+      "bottomRightX": 183,
+      "bottomRightY": 296,
+      "content": "### 1.1. Introducción",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 301,
+      "bottomRightX": 302,
+      "bottomRightY": 437,
+      "content": "Este reglamento ha sido desarrollado en base ala normativa AASHTO LRFD Bridge Design Specification de la Asociación Americana de Autopistas y Oficiales de Transporte de los Estados Unidos (conocida como AASHTO por sus siglas en inglés). Esta normativa utiliza la metodología de diseño por factores de carga y resistencia, conocida como LRFD. De acuerdo con esta metodología, se debe revisar que la estructura satisfaga cada uno de los estados límites (tales como resistencia, servicio, fatiga y eventos extremos) para todas las combinaciones de carga aplicables, conforme a la siguiente ecuación",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 173,
+      "topLeftY": 457,
+      "bottomRightX": 298,
+      "bottomRightY": 471,
+      "content": "$$\\eta_1 \\gamma_1 Q_1 \\leq \\varphi R_0 \\tag{1.1-1}$$",
+      "confidenceScores": null,
+      "type": "equation"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 468,
+      "bottomRightX": 123,
+      "bottomRightY": 481,
+      "content": "En donde",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 484,
+      "bottomRightX": 295,
+      "bottomRightY": 508,
+      "content": "$Q_1$ = las solicitaciones a las que está sometida una estructura",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 513,
+      "bottomRightX": 295,
+      "bottomRightY": 537,
+      "content": "$R_0$ = la resistencia nominal de los elementos que componen la estructura.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 541,
+      "bottomRightX": 295,
+      "bottomRightY": 586,
+      "content": "$\\eta_1$ = el factor de modificación de las cargas, el cual está relacionado con la ductilidad, la redundancia y la importancia operativa de la estructura.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 591,
+      "bottomRightX": 295,
+      "bottomRightY": 627,
+      "content": "$\\gamma_1$ = es el factor de carga, el cual es un multiplicador de base estadística que se aplica a las solicitaciones.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 631,
+      "bottomRightX": 295,
+      "bottomRightY": 666,
+      "content": "$\\varphi_1$ = el factor de resistencia, el cual es un multiplicador de base estadística que se aplica a la resistencia nominal.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 670,
+      "bottomRightX": 300,
+      "bottomRightY": 694,
+      "content": "Se deberá comprobar que no se exceda ninguno de los estados límites aplicables para cada situación",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 313,
+      "topLeftY": 284,
+      "bottomRightX": 335,
+      "bottomRightY": 296,
+      "content": "### C1.1",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 311,
+      "topLeftY": 301,
+      "bottomRightX": 533,
+      "bottomRightY": 404,
+      "content": "El método LRFD que promueve el AASHTO LRFD Bridge Design Specification suplanta al método de esfuerzos permisibles (conocido como ASD por sus siglas en inglés) que era utilizado por las Standard Specification for Highway Bridges. El método LRFD fue concebido en base a principios estadísticos y se considera matemáticamente superior, ya que este contempla tanto la distribución en la magnitud probable de las cargas como en la distribución de la resistencia probable de los materiales.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 311,
+      "topLeftY": 408,
+      "bottomRightX": 532,
+      "bottomRightY": 554,
+      "content": "Los coeficientes del LRFD fueron seleccionados por el AASHTO de tal forma que el índice de confiabilidad de las estructuras sea superior a 3.50, lo cual equivale a una probabilidad de excedencia de $2.0 \\times 10^{-4}$ durante la vida útil de una estructura. La magnitud de la carga viva, específicamente la transición del HS-20 al HL-93, fue realizada para obtener dicho índice, en base a mediciones de carga realizadas en el estado de Ontario por Nowak. Actualmente se desconoce si estas cargas vivas representan de forma precisa la magnitud de las cargas vivas de nuestro tráfico vehicular; dicho esto, se requerirá el uso de las carga norteamericana HL-93 a falta de una investigación nacional provea datos nacionales.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 311,
+      "topLeftY": 559,
+      "bottomRightX": 532,
+      "bottomRightY": 650,
+      "content": "Es importante notar que el diseño de cimentaciones para puentes y otros proyectos de infraestructura debería realizarse según la metodología LRFD, tal como lo establece el capítulo 10 de la norma AASHTO. Esto es distinto método requerido para el diseño de cimentaciones para edificaciones, la cual debe realizarse utilizando la metodología ASD según lo establece el Reglamento Estructural de Panamá.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 298,
+      "topLeftY": 709,
+      "bottomRightX": 312,
+      "bottomRightY": 720,
+      "content": "1-1",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

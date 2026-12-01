@@ -1,0 +1,112 @@
+{
+  "index": 38,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "39",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 466,
+      "topLeftY": 41,
+      "bottomRightX": 544,
+      "bottomRightY": 122,
+      "content": "![img-26.jpeg](img-26.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-26.jpeg"
+    },
+    {
+      "topLeftX": 122,
+      "topLeftY": 102,
+      "bottomRightX": 480,
+      "bottomRightY": 119,
+      "content": "Tabla 6.2-4: Valores de P en edificios con 20 plantas o más",
+      "confidenceScores": null,
+      "type": "caption"
+    },
+    {
+      "topLeftX": 150,
+      "topLeftY": 133,
+      "bottomRightX": 454,
+      "bottomRightY": 197,
+      "content": "|  Área de la huella de la estructura (m²) | P  |\n| --- | --- |\n|  menos de 1,000 | 1  |\n|  1,000 a 3,000 | 2  |\n|  más de 3,000 | 3  |",
+      "confidenceScores": null,
+      "type": "table",
+      "tableId": null
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 228,
+      "bottomRightX": 507,
+      "bottomRightY": 442,
+      "content": "La profundidad de las perforaciones convencionales tiene que extenderse hasta la zona de influencia de la estructura, con la finalidad de poder caracterizar confiablemente todos los materiales que pueden influir sobre el desempeño y la seguridad de la estructura contemplada. Las perforaciones correspondientes al factor P buscan ampliar la caracterización de la masa de roca para estructuras que imponen magnitudes de cargas significativas, o que están ubicadas en zonas con condiciones geológicas variables. Se recalca la necesidad de usar uno de los métodos de caracterización de la calidad de la masa de roca en estos casos.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 458,
+      "bottomRightX": 507,
+      "bottomRightY": 584,
+      "content": "Para proyectos de urbanizaciones con múltiples unidades de pequeñas viviendas, la campaña de exploración geológica debe consistir en al menos 1 perforación, por cada 2,000 metros cuadrado de terreno. La profundidad mínima de la perforación deberá ser de 6.0 m. Sin embargo, esta profundidad podrá aumentar dependiendo de las condiciones geológicas locales y los resultados iniciales de la exploración.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 599,
+      "bottomRightX": 507,
+      "bottomRightY": 683,
+      "content": "Necesidad de perforaciones adicionales. En cualquiera de los casos anteriormente mencionados (edificios de 1 a 20 plantas, edificios de más de 20 plantas o proyectos de urbanización), si se detecta algún problema específico en el sitio (que no fue encontrado durante la",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 694,
+      "bottomRightX": 221,
+      "bottomRightY": 707,
+      "content": "CAPÍTULO 6 - GEOTECNIA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 482,
+      "topLeftY": 694,
+      "bottomRightX": 496,
+      "bottomRightY": 705,
+      "content": "25",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

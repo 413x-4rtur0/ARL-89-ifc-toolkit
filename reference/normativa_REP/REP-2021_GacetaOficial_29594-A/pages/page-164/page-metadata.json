@@ -1,0 +1,121 @@
+{
+  "index": 163,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "164",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 193,
+      "topLeftY": 68,
+      "bottomRightX": 418,
+      "bottomRightY": 81,
+      "content": "Manual de Diseño de Puentes de la República de Panamá",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 485,
+      "topLeftY": 52,
+      "bottomRightX": 561,
+      "bottomRightY": 129,
+      "content": "![img-116.jpeg](img-116.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-116.jpeg"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 98,
+      "bottomRightX": 532,
+      "bottomRightY": 134,
+      "content": "El procedimiento indicado para la evaluación general de puentes se describe esquemáticamente en el diagnóstico de flujo de la Figura 3.4.1-1, donde se presenta de manera ordenada y en secuencia los pasos a seguir y los niveles de mantenimiento correspondientes.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 189,
+      "topLeftY": 145,
+      "bottomRightX": 449,
+      "bottomRightY": 373,
+      "content": "![img-117.jpeg](img-117.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-117.jpeg"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 398,
+      "bottomRightX": 416,
+      "bottomRightY": 412,
+      "content": "Figura 3.4.1-1 Proceso de Evaluación de un Puente",
+      "confidenceScores": null,
+      "type": "caption"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 431,
+      "bottomRightX": 303,
+      "bottomRightY": 445,
+      "content": "### 3.4.2. Mantenimiento Rutinario o Preventivo",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 448,
+      "bottomRightX": 532,
+      "bottomRightY": 485,
+      "content": "El mantenimiento rutinario o preventivo consiste en la labor que debe aplicarse para evitar que crezca el número de puentes con daños, corresponde al estado de un puente en buenas condiciones. Se indican a continuación algunas labores frecuentes de mantenimiento preventivo",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 123,
+      "topLeftY": 505,
+      "bottomRightX": 517,
+      "bottomRightY": 656,
+      "content": "- Señalización, pintura, alumbrado de la superestructura y la subestructura\n- Limpieza general de drenes, cabeceros, vigas, apoyos, estribos, pilas, asientos, parapetos.\n- Limpieza y rehabilitación de terraplenes de acceso, incluida su protección o enrocamiento u otra técnica existente que permita protegerlos.\n- Limpieza y rehabilitación del cauce a lo largo del río.\n- Repavimentación del puente con remoción de la carpeta asfáltica existente deteriorada.\n- Protecciones contra socavación en las cimentaciones.\n- Reparación de barandas afectadas por impactos de autos\n- Rehabilitación de todas las juntas de dilatación del puente.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 297,
+      "topLeftY": 709,
+      "bottomRightX": 313,
+      "bottomRightY": 721,
+      "content": "3-7",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

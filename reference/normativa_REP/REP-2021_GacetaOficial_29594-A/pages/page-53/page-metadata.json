@@ -1,0 +1,102 @@
+{
+  "index": 52,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "53",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 480,
+      "topLeftY": 49,
+      "bottomRightX": 557,
+      "bottomRightY": 127,
+      "content": "![img-35.jpeg](img-35.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-35.jpeg"
+    },
+    {
+      "topLeftX": 115,
+      "topLeftY": 102,
+      "bottomRightX": 504,
+      "bottomRightY": 227,
+      "content": "(b)Infiltración a través de la fundación, contrafuertes y el cuerpo de la presa.\n(c)Licuación de los materiales de la presa o de su fundación.\n(d)Inestabilidad de los taludes de la presa, particularmente ante una bajada abrupta del nivel de agua en el talud aguas arriba de la presa.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 266,
+      "bottomRightX": 504,
+      "bottomRightY": 347,
+      "content": "Generalmente, las represas de hormigón son apoyadas sobre materiales firmes. Por lo tanto, la exploración del sitio debe proporcionar información suficiente para verificar los siguientes posibles mecanismos de falla:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 363,
+      "bottomRightX": 506,
+      "bottomRightY": 598,
+      "content": "(a)Deslizamiento de la represa en la zona de interacción entre la represa y el material de fundación, o en un plano de debilidad que esté presente en la fundación.\n(b)Volteo de la represa.\n(c)Falla de la capacidad de soporte de la fundación, debido a esfuerzos de compresión excesivos transmitidos por la represa a su fundación. La falla de la fundación puede ocurrir por rotura del material de la fundación, o por asentamientos excesivos. Es necesario caracterizar la rigidez del material firme de fundación y sus posibles variaciones en su extensión horizontal, para permitir el cálculo de asentamientos diferenciales.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 635,
+      "bottomRightX": 506,
+      "bottomRightY": 676,
+      "content": "Además, el ingeniero del proyecto es responsable de verificar los estudios hidrológicos correspondientes al sitio para confirmar que la",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 695,
+      "bottomRightX": 219,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 6 - GEOTECNIA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 480,
+      "topLeftY": 695,
+      "bottomRightX": 496,
+      "bottomRightY": 707,
+      "content": "39",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

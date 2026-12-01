@@ -1,0 +1,137 @@
+{
+  "index": 16,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 82,
+      "bottomRightY": 26,
+      "content": "No. 28002",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 223,
+      "topLeftY": 15,
+      "bottomRightX": 397,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, lunes 04 de abril de 2016",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "17",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 66,
+      "bottomRightX": 487,
+      "bottomRightY": 104,
+      "content": "# REPÚBLICA DE PANAMÁ\nSISTEMA DE AHORRO Y CAPITALIZACIÓN DE PENSIONES DE LOS SERVIDORES\nPÚBLICOS (SIACAP)",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 208,
+      "topLeftY": 114,
+      "bottomRightX": 395,
+      "bottomRightY": 128,
+      "content": "CONSEJO DE ADMINISTRACIÓN (CODA)",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 186,
+      "topLeftY": 137,
+      "bottomRightX": 417,
+      "bottomRightY": 151,
+      "content": "LICITACIÓN PÚBLICA INTERNACIONAL No.2-2016",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 161,
+      "bottomRightX": 506,
+      "bottomRightY": 187,
+      "content": "# ETAPA DE PRECALIFICACIÓN DE EMPRESAS Y/O CONSORCIOS QUE PARTICIPARÁN\nEN LA SELECCIÓN DE LA ENTIDAD REGISTRADORA PAGADORA",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 282,
+      "topLeftY": 196,
+      "bottomRightX": 321,
+      "bottomRightY": 211,
+      "content": "# AVISO",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 222,
+      "bottomRightX": 512,
+      "bottomRightY": 337,
+      "content": "El Consejo de Administración del SIACAP (en adelante CODA) de la República de\nPanamá, debidamente facultado por la Ley 8 de 6 de febrero de 1997, invita a las\nempresas y/o consorcios interesados en participar en la Licitación Pública\nInternacional No.02-2016, para seleccionar a la Entidad Registradora Pagadora\ndel SIACAP (ERP), que tendrá a su cargo la apertura, registro y pago de las\ncuentas individuales, así como todos los servicios que se establezcan en los\npliegos y en el contrato de servicios a ser suscrito por un período de cinco (5)\naños, a que presenten la documentación de precalificación correspondiente.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 342,
+      "bottomRightX": 512,
+      "bottomRightY": 413,
+      "content": "Los interesados podrán descargar desde la página www.siacap.gob.pa el\nDocumento de Precalificación y/o solicitarlo mediante correo electrónico a\nerp@siacap.gob.pa a partir del 25 de abril de 2016. Este documento contiene\ntodos los requisitos legales, técnicos, administrativos y financieros que deberán\ncumplir los participantes en el Acto de Precalificación.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 418,
+      "bottomRightX": 512,
+      "bottomRightY": 517,
+      "content": "Desde la publicación del anuncio de convocatoria, hasta la fecha de la\nhomologación, los interesados podrán realizar consultas y formular observaciones\npor escrito a la Secretaría Ejecutiva del SIACAP, en el local 7 del Edificio Plaza\nAmérica, Calle Jorge Zarak (frente a Tandor), entre Vía España y Vía Fernández\nde Córdoba; teléfonos (507) 500-2600 y (507) 500-2601 o mediante correo\nelectrónico a las siguientes direcciones: fpadilla@siacap.gob.pa y\nmguillen@siacap.gob.pa",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 521,
+      "bottomRightX": 512,
+      "bottomRightY": 591,
+      "content": "El día 16 de mayo de 2016 en el local 15 de la Secretaría Ejecutiva del SIACAP se\nrealizará una reunión de homologación para todos los interesados en participar en\nel Acto de Precalificación, con el propósito de absolver consultas y formular\nobservaciones, así como aclarar cualquier aspecto del Documento de\nPrecalificación.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 606,
+      "bottomRightX": 512,
+      "bottomRightY": 663,
+      "content": "La entrega y recepción de las solicitudes de los proponentes será el día 6 de\njunio de 2016 desde las 9:00 a.m. hasta las 9:59 a.m., y el Acto de\nPrecalificación iniciará a las 10:00 a.m. en el Salón de Capacitación local 15\nde la Secretaría Ejecutiva del SIACAP.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 140,
+      "topLeftY": 705,
+      "bottomRightX": 460,
+      "bottomRightY": 722,
+      "content": "Presidente del Consejo de Administración del SIACAP",
+      "confidenceScores": null,
+      "type": "text"
+    }
+  ]
+}

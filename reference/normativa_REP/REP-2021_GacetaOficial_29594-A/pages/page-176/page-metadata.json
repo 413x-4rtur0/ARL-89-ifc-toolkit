@@ -1,0 +1,112 @@
+{
+  "index": 175,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "176",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 194,
+      "topLeftY": 68,
+      "bottomRightX": 419,
+      "bottomRightY": 81,
+      "content": "# Manual de Diseño de Puentes de la República de Panamá",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 495,
+      "topLeftY": 44,
+      "bottomRightX": 571,
+      "bottomRightY": 122,
+      "content": "![img-128.jpeg](img-128.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-128.jpeg"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 96,
+      "bottomRightX": 517,
+      "bottomRightY": 304,
+      "content": "|  ID | Criterio de Evaluación | Requisitos | Otros | Esencial | Crítico  |\n| --- | --- | --- | --- | --- | --- |\n|   |  | se almacenen o utilicen químicos peligrosos o tóxicos, explosivos, material radiactivo, etc. |  |  |   |\n|  B.3 | Daños a Instalaciones de Servicios Básicos | Instalaciones básicas de las poblaciones como plantas potabilizadoras, depósitos de agua, gas, combustibles, estaciones de bombeo, redes de distribución, centrales eléctricas, centros de transformación y centros de comunicación |  |  | X  |\n|  B.4 | Daños a una Carretera o Línea de Distribución de Producto | N/A |  | Ver Criterio A |   |\n|  B.5 | Daños a un Ferrocarril de Carga | N/A |  |  | X  |\n|  B.5 | Daños a un Ferrocarril de Pasajeros | N/A |  | X |   |\n|  C | Se clasificaran como \"otros\" todos aquellos puentes y estructuras que no son ni esenciales ni críticos |  | X |  |   |",
+      "confidenceScores": null,
+      "type": "table",
+      "tableId": null
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 304,
+      "bottomRightX": 384,
+      "bottomRightY": 317,
+      "content": "Se podrá reducir un escalón la categoría del puente en los siguientes casos",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 319,
+      "bottomRightX": 515,
+      "bottomRightY": 402,
+      "content": "- Para puentes cuya longitud entre centros de apoyo es inferior a los 30 metros\n- Para casos en los cuales existan rutas alternas para el transporte de personas que no tengan puentes y cuyo tiempo de recorrido adicional sea inferior a 1 hora\n- Para puentes que soporten infraestructura de distribución de agua, gas, derivados del petróleo y en general, cualquier producto, en el caso particular de que exista una ruta alterna para dicho suministro\n- Para puentes peatonales",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 433,
+      "bottomRightX": 134,
+      "bottomRightY": 445,
+      "content": "# Referencias",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 449,
+      "bottomRightX": 500,
+      "bottomRightY": 500,
+      "content": "1 AASHTO. AASHTO LRFD Bridge Design Specification. 8a ed. American Association of Highway and Transportation Officials. 2017. ISBN 978-1-56051-654-2.\n2 AASHTO. Guide Specifications or Wind Loads on Bridges During Construction. 2017. ISBN 978-1-56051-651-1.",
+      "confidenceScores": null,
+      "type": "references"
+    },
+    {
+      "topLeftX": 295,
+      "topLeftY": 708,
+      "bottomRightX": 316,
+      "bottomRightY": 720,
+      "content": "4-19",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

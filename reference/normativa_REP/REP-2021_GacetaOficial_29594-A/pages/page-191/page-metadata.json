@@ -1,0 +1,85 @@
+{
+  "index": 190,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 405,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 567,
+      "bottomRightY": 26,
+      "content": "191",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 698,
+      "bottomRightX": 131,
+      "bottomRightY": 771,
+      "content": "![img-149.jpeg](img-149.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-149.jpeg"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 261,
+      "bottomRightX": 119,
+      "bottomRightY": 666,
+      "content": "REGLAMENTO ESTRUCTURAL DE PANAMÁ\nMapas de Aceleración del Máximo Sismo Considerado\nAceleración Espectral de 1.0 seg. (S1) / 5% de Amortiguamiento Crítico",
+      "confidenceScores": null,
+      "type": "caption"
+    },
+    {
+      "topLeftX": 128,
+      "topLeftY": 440,
+      "bottomRightX": 143,
+      "bottomRightY": 567,
+      "content": "SA (1.0 sec) - 2500 yr",
+      "confidenceScores": null,
+      "type": "caption"
+    },
+    {
+      "topLeftX": 145,
+      "topLeftY": 146,
+      "bottomRightX": 563,
+      "bottomRightY": 771,
+      "content": "![img-150.jpeg](img-150.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-150.jpeg"
+    },
+    {
+      "topLeftX": 563,
+      "topLeftY": 175,
+      "bottomRightX": 572,
+      "bottomRightY": 266,
+      "content": "1. Colora apply to onshore areas",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "index": 48,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 551,
+      "topLeftY": 14,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "49",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 131,
+      "topLeftY": 101,
+      "bottomRightX": 505,
+      "bottomRightY": 184,
+      "content": "asentamientos diferenciales, movimientos laterales, cargas laterales sobre los cimientos, reducción de la capacidad de soporte, aumento de las presiones laterales sobre estructuras de retén y el potencial de flotación de estructuras soterradas.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 190,
+      "bottomRightX": 505,
+      "bottomRightY": 316,
+      "content": "- Discusión de medidas de mitigación, tales como: estabilización del suelo, selección de tipo de cimientos y sus profundidades, selección de sistemas estructurales apropiados para acomodar las fuerzas y desplazamientos anticipados y cualquier otra condición o combinación de condiciones que se puedan presentar en el sitio.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 331,
+      "bottomRightX": 322,
+      "bottomRightY": 349,
+      "content": "### 6.8 Obras civiles de infraestructura",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 363,
+      "bottomRightX": 505,
+      "bottomRightY": 425,
+      "content": "En esta sección se brindan recomendaciones para el alcance de investigaciones geológicas para proyectos de puentes y estructuras, pavimentos, represas, muelles, tanques y obras de tierra en general.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 440,
+      "bottomRightX": 505,
+      "bottomRightY": 480,
+      "content": "Para cada caso, el ingeniero responsable de la caracterización geológica del sitio tiene que realizar las siguientes funciones:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 494,
+      "bottomRightX": 507,
+      "bottomRightY": 622,
+      "content": "(a) Determinar las posibles modalidades de falla de la estructura en estudio.\n(b) Determinar las características de los materiales en el sitio que pueden contribuir a estas modalidades de falla.\n(c) Definir una campaña de exploración geológica para determinar si el sitio presenta las características identificadas en (b).",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 695,
+      "bottomRightX": 220,
+      "bottomRightY": 709,
+      "content": "CAPÍTULO 6 - GEOTECNIA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 479,
+      "topLeftY": 695,
+      "bottomRightX": 497,
+      "bottomRightY": 707,
+      "content": "35",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

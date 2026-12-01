@@ -1,0 +1,255 @@
+{
+  "index": 0,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 39,
+      "topLeftY": 15,
+      "bottomRightX": 82,
+      "bottomRightY": 26,
+      "content": "No. 28002",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 223,
+      "topLeftY": 15,
+      "bottomRightX": 398,
+      "bottomRightY": 26,
+      "content": "Gaceta Oficial Digital, lunes 04 de abril de 2016",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 552,
+      "topLeftY": 16,
+      "bottomRightX": 560,
+      "bottomRightY": 26,
+      "content": "1",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 64,
+      "bottomRightX": 199,
+      "bottomRightY": 130,
+      "content": "![img-0.jpeg](img-0.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-0.jpeg"
+    },
+    {
+      "topLeftX": 183,
+      "topLeftY": 65,
+      "bottomRightX": 501,
+      "bottomRightY": 101,
+      "content": "# GACETA OFICIAL",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 479,
+      "topLeftY": 109,
+      "bottomRightX": 541,
+      "bottomRightY": 129,
+      "content": "DIGITAL",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 148,
+      "bottomRightX": 87,
+      "bottomRightY": 161,
+      "content": "Año CXV",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 148,
+      "bottomRightX": 418,
+      "bottomRightY": 161,
+      "content": "Panamá, R. de Panamá lunes 04 de abril de 2016",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 535,
+      "topLeftY": 148,
+      "bottomRightX": 579,
+      "bottomRightY": 161,
+      "content": "N° 28002",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 278,
+      "topLeftY": 186,
+      "bottomRightX": 343,
+      "bottomRightY": 198,
+      "content": "## CONTENIDO",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 205,
+      "topLeftY": 224,
+      "bottomRightX": 415,
+      "bottomRightY": 237,
+      "content": "### MINISTERIO DE ECONOMÍA Y FINANZAS",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 249,
+      "bottomRightX": 387,
+      "bottomRightY": 275,
+      "content": "Resolución Ministerial N° 013-2016\n(De miércoles 30 de marzo de 2016)",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 286,
+      "bottomRightX": 579,
+      "bottomRightY": 313,
+      "content": "POR LA CUAL SE ESTABLECEN LAS CONDICIONES DEL DÉCIMO TRAMO DE NOTAS DEL TESORO CON VENCIMIENTO EN JUNIO 2019.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 351,
+      "bottomRightX": 530,
+      "bottomRightY": 364,
+      "content": "### MINISTERIO DE OBRAS PUBLICAS/JUNTA TECNICA DE INGENIERIA Y ARQUITECTURA",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 376,
+      "bottomRightX": 387,
+      "bottomRightY": 403,
+      "content": "Resolución N° 020\n(De miércoles 23 de marzo de 2016)",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 414,
+      "bottomRightX": 579,
+      "bottomRightY": 441,
+      "content": "POR MEDIO DE LA CUAL SE ACLARA LA RESOLUCIÓN 187 DE 1 DE JULIO DE 2015, POR MEDIO DE LA CUAL SE ADOPTA EL REGLAMENTO PARA EL DISEÑO ESTRUCTURAL PANAMEÑO (REP-2014).",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 142,
+      "topLeftY": 477,
+      "bottomRightX": 477,
+      "bottomRightY": 490,
+      "content": "### MINISTERIO PÚBLICO/ PROCURADURÍA GENERAL DE LA NACIÓN",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 239,
+      "topLeftY": 503,
+      "bottomRightX": 382,
+      "bottomRightY": 529,
+      "content": "Resolución N° 12\n(De jueves 11 de febrero de 2016)",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 541,
+      "bottomRightX": 579,
+      "bottomRightY": 579,
+      "content": "QUE MODIFICA LA RESOLUCIÓN NO. 39 DE 3 DE OCTUBRE DE 2012 Y CAMBIA LAS NOMENCLATURAS DE LA UNIDAD LEGAL Y DE LA SECCIÓN DE BIENESTAR SOCIAL Y DEL EMPLEADO DE LA DIRECCIÓN DE RECURSOS HUMANOS DEL MINISTERIO PÚBLICO.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 185,
+      "topLeftY": 617,
+      "bottomRightX": 435,
+      "bottomRightY": 630,
+      "content": "### AUTORIDAD DE ASEO URBANO Y DOMICILIARIO",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 642,
+      "bottomRightX": 387,
+      "bottomRightY": 669,
+      "content": "Resolución N° AG-48-2016\n(De miércoles 30 de marzo de 2016)",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 680,
+      "bottomRightX": 579,
+      "bottomRightY": 745,
+      "content": "POR LA CUAL SE DESIGNA A LA LCDA. ANGELA HEALY WATKINS DE WEINSTEIN, EMPLEADA NO. 13 DE LA AUTORIDAD DE ASEO URBANO Y DOMICILIARIO COMO SECRETARIA GENERAL ENCARGADA DE LA AUTORIDAD DE ASEO URBANO Y DOMICILIARIO DESDE EL 31 DE MARZO DE 2016 HASTA EL 4 DE ABRIL DE 2016 Y DELEGAR EN SU PERSONA TODAS LAS FUNCIONES Y FACULTADES INHERENTES A ESTE CARGO DURANTE ESTE TIEMPO.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 783,
+      "bottomRightX": 456,
+      "bottomRightY": 795,
+      "content": "### AUTORIDAD DEL TRÁNSITO Y TRANSPORTE TERRESTRE",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 241,
+      "topLeftY": 807,
+      "bottomRightX": 380,
+      "bottomRightY": 833,
+      "content": "Resolución N° 01 RUVM\n(De jueves 31 de marzo de 2016)",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 845,
+      "bottomRightX": 579,
+      "bottomRightY": 871,
+      "content": "POR LA CUAL SE ESTABLECEN LAS DIMENSIONES, COLOR, NOMENCLATURA Y CALIDAD DE LAS PLACAS ÚNICAS Y DEFINITIVAS Y CALCOMANÍAS PARA EL PERÍODO 2017.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 908,
+      "bottomRightX": 562,
+      "bottomRightY": 922,
+      "content": "### SISTEMA DE AHORRO Y CAPITALIZACIÓN DE PENSIONES DE LOS SERVIDORES PÚBLICOS (SIACAP)",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 248,
+      "topLeftY": 933,
+      "bottomRightX": 372,
+      "bottomRightY": 946,
+      "content": "Licitación Pública N° 2-2016",
+      "confidenceScores": null,
+      "type": "text"
+    }
+  ]
+}

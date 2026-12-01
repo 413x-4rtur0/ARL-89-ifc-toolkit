@@ -1,0 +1,110 @@
+{
+  "index": 129,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 407,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "130",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 109,
+      "topLeftY": 69,
+      "bottomRightX": 499,
+      "bottomRightY": 86,
+      "content": "# **Procedimiento para el Diseño Sísmico de Edificios Basado en Desempeño**",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 102,
+      "bottomRightX": 209,
+      "bottomRightY": 118,
+      "content": "# **1. Antecedentes**",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 128,
+      "bottomRightX": 507,
+      "bottomRightY": 157,
+      "content": "El Reglamento de Diseño Estructural de la República de Panamá, REP-2014, en su sección 1.10 expresa lo siguiente:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 165,
+      "bottomRightX": 300,
+      "bottomRightY": 181,
+      "content": "# **'1.10 Diseño Basado en Desempeño**",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 190,
+      "bottomRightX": 508,
+      "bottomRightY": 232,
+      "content": "1.10.1 Se permitirá el diseño basado en desempeño: la aplicación de procedimientos de fuerza lateral alternativos utilizando análisis racional basado en los principios de mecánica.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 240,
+      "bottomRightX": 507,
+      "bottomRightY": 283,
+      "content": "El Comité Permanente del Reglamento Estructural Panameño, ha conformado la subcomisión de Diseño Basado en Desempeño para la elaboración del procedimiento para la implementación de esta metodología de diseño.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 697,
+      "bottomRightX": 186,
+      "bottomRightY": 710,
+      "content": "REP-2021: Anexo 1",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 485,
+      "topLeftY": 698,
+      "bottomRightX": 498,
+      "bottomRightY": 710,
+      "content": "2",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

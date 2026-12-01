@@ -1,0 +1,256 @@
+{
+  "index": 36,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 13,
+      "bottomRightX": 80,
+      "bottomRightY": 24,
+      "content": "No. 28002",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 221,
+      "topLeftY": 13,
+      "bottomRightX": 397,
+      "bottomRightY": 25,
+      "content": "Gaceta Oficial Digital, lunes 04 de abril de 2016",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 13,
+      "bottomRightX": 563,
+      "bottomRightY": 24,
+      "content": "37",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 212,
+      "topLeftY": 41,
+      "bottomRightX": 384,
+      "bottomRightY": 92,
+      "content": "![img-40.jpeg](img-40.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-40.jpeg"
+    },
+    {
+      "topLeftX": 218,
+      "topLeftY": 118,
+      "bottomRightX": 377,
+      "bottomRightY": 133,
+      "content": "# **EDICTO N°040 - ANATI-2016**",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 143,
+      "bottomRightX": 500,
+      "bottomRightY": 174,
+      "content": "El Suscrito Funcionario Sustanciador de la autoridad Nacional de Administración de Tierras en la provincia de Panamá al público.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 247,
+      "topLeftY": 186,
+      "bottomRightX": 347,
+      "bottomRightY": 199,
+      "content": "# **HACE CONSTAR:**",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 211,
+      "bottomRightX": 303,
+      "bottomRightY": 228,
+      "content": "Que el (los) Señor (a) **EVA SOLIS VALDEZ**",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 228,
+      "bottomRightX": 522,
+      "bottomRightY": 345,
+      "content": "Vecino (a) de **LAS MARGARITAS** Corregimiento: **LOS LLANITOS** del Distrito de **SAN CARLOS** Provincia de **PANAMA** Portador de la cédula de identidad personal N° 9-99-1939 ha solicitado a la Autoridad Nacional de Administración de Tierras mediante solicitud N° 8-5-648-06 del **29 de NOVIEMBRE** De **2006** según plano aprobado N° 809-08-22963 la adjudicación del título oneroso de una parcela de tierra estatal patrimonial adjudicable con una superficie de **6 HAS + 5052.96 MTS** propiedad del Ministerio de Desarrollo Agropecuario.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 356,
+      "bottomRightX": 521,
+      "bottomRightY": 398,
+      "content": "El terreno esta ubicado en la localidad **LAS MARGARITAS** de Corregimiento **LOS LLANITOS** Distrito de **SAN CARLOS** Provincia de **PANAMA** comprendida dentro de los siguientes linderos:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 402,
+      "bottomRightX": 255,
+      "bottomRightY": 417,
+      "content": "**GLOBO A: 0 HAS + 9633.65 MTS.**",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 420,
+      "bottomRightX": 484,
+      "bottomRightY": 439,
+      "content": "**NORTE:** ROBULO RODRIGUEZ, QUEBRADA SIN NOMBRE DE POR MEDIO.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 441,
+      "bottomRightX": 520,
+      "bottomRightY": 469,
+      "content": "**SUR:** SERVIDUMBRE DE 5.00 MTS. A OTRAS FINCAS, HACIA CARRETERA DE LOS YERBOS",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 473,
+      "bottomRightX": 236,
+      "bottomRightY": 488,
+      "content": "**ESTE:** ROBULO RODRIGUEZ.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 492,
+      "bottomRightX": 476,
+      "bottomRightY": 512,
+      "content": "**OESTE:** ROBULO RODRIGUEZ, QUEBRADA SIN NOMBRE DE POR MEDIO.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 512,
+      "bottomRightX": 255,
+      "bottomRightY": 528,
+      "content": "**GLOBO B: 5 HAS +5,419.31 MTS.**",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 531,
+      "bottomRightX": 398,
+      "bottomRightY": 548,
+      "content": "**NORTE:** QUEBRADA GRANADILLA Y APARICIO FIGUEROA .",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 550,
+      "bottomRightX": 305,
+      "bottomRightY": 567,
+      "content": "**SUR:** ANA JUSTINA PEREZ DE HIDALGO.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 570,
+      "bottomRightX": 304,
+      "bottomRightY": 586,
+      "content": "**ESTE:** ANA JUSTINA PEREZ DE HIDALGO.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 589,
+      "bottomRightX": 520,
+      "bottomRightY": 619,
+      "content": "**OESTE:** SABINO VALDEZ SERVIDUMBRE DE 5.00 MTS. HACIA CARRETERA DE LOS YERBOS Y A OTRAS FINCAS.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 642,
+      "bottomRightX": 520,
+      "bottomRightY": 715,
+      "content": "Para los efectos legales se fija el presente Edicto en lugar visible de este Despacho, en la Alcaldía del Distrito de **SAN CARLOS** o en la corregiduría de **LOS LLANITOS** copia del mismo se le entregará al interesado para que los haga publicar en los órganos de publicidad correspondientes, tal como lo ordena el artículo 108 del Código Agrario. Este Edicto tendrá una vigencia de quince (15) días a partir de la última publicación.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 736,
+      "bottomRightX": 432,
+      "bottomRightY": 754,
+      "content": "Dado en **CAPIRA** a los **16** días del mes de **FEBRERO** de **2016**.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 792,
+      "bottomRightX": 208,
+      "bottomRightY": 837,
+      "content": "Firma: **Elba de Jaén**  \n Nombre: ELBA DE JAÉN  \n Secretario Ad - Hoc",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 249,
+      "topLeftY": 746,
+      "bottomRightX": 351,
+      "bottomRightY": 848,
+      "content": "![img-41.jpeg](img-41.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-41.jpeg"
+    },
+    {
+      "topLeftX": 314,
+      "topLeftY": 792,
+      "bottomRightX": 482,
+      "bottomRightY": 853,
+      "content": "Firma: **MAGISTER ABDEL A. RIVERA**  \n Jefe Sustanciador  \n ANATI-Panamá Oeste",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 376,
+      "topLeftY": 885,
+      "bottomRightX": 492,
+      "bottomRightY": 900,
+      "content": "GACETA OFICIAL",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 364,
+      "topLeftY": 909,
+      "bottomRightX": 503,
+      "bottomRightY": 932,
+      "content": "Liquidación 201-438 911",
+      "confidenceScores": null,
+      "type": "text"
+    }
+  ]
+}

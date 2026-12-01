@@ -1,0 +1,138 @@
+{
+  "index": 29,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "30",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 471,
+      "topLeftY": 65,
+      "bottomRightX": 548,
+      "bottomRightY": 143,
+      "content": "![img-20.jpeg](img-20.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-20.jpeg"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 134,
+      "bottomRightX": 454,
+      "bottomRightY": 150,
+      "content": "## **5.6 Procedimientos para el historial de respuesta sísmica**",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 167,
+      "bottomRightX": 506,
+      "bottomRightY": 249,
+      "content": "Los procedimientos para el historial de respuesta sísmica se determinarán según el Capítulo 16 de *Cargas de Diseño Mínimas para Edificios y Otras Estructuras* (Minimum Design Loads for Buildings and Other Structures) ASCE/SEI 7-05.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 266,
+      "bottomRightX": 506,
+      "bottomRightY": 303,
+      "content": "## **5.7 Requisitos de diseño sísmico para estructuras sísmicamente aisladas**",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 319,
+      "bottomRightX": 506,
+      "bottomRightY": 424,
+      "content": "Los requisitos de diseño sísmico para estructuras sísmicamente aisladas se determinarán según el Capítulo 17 de *Cargas de Diseño Mínimas para Edificios y Otras Estructuras* (Minimum Design Loads for Buildings and Other Structures) ASCE/SEI 7-05, y los requerimientos de la sección 1.11 del REP-21.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 441,
+      "bottomRightX": 506,
+      "bottomRightY": 479,
+      "content": "## **5.8 Requisitos de diseño sísmico para estructuras con sistemas de amortiguamiento**",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 494,
+      "bottomRightX": 507,
+      "bottomRightY": 599,
+      "content": "Los requisitos de diseño sísmico para estructuras con sistemas de amortiguamiento se determinarán según el Capítulo 18 de *Cargas de Diseño Mínimas para Edificios y Otras Estructuras* (Minimum Design Loads for Buildings and Other Structures) ASCE/SEI 7-05, y los requerimientos de la sección 1.11 del REP-21.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 616,
+      "bottomRightX": 427,
+      "bottomRightY": 632,
+      "content": "## **5.9 Interacción suelo estructura para diseño sísmico**",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 649,
+      "bottomRightX": 508,
+      "bottomRightY": 687,
+      "content": "La Interacción suelo estructura para diseño sísmico se determinará según el Capítulo 19 de *Cargas de Diseño Mínimas para Edificios y*",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 697,
+      "bottomRightX": 315,
+      "bottomRightY": 710,
+      "content": "CAPÍTULO 5 - REQUISITOS DE DISEÑO SÍSMICO",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 481,
+      "topLeftY": 697,
+      "bottomRightX": 497,
+      "bottomRightY": 708,
+      "content": "16",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

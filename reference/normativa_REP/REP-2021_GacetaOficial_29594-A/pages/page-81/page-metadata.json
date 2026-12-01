@@ -1,0 +1,94 @@
+{
+  "index": 80,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 564,
+      "bottomRightY": 26,
+      "content": "81",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 483,
+      "topLeftY": 44,
+      "bottomRightX": 561,
+      "bottomRightY": 124,
+      "content": "![img-61.jpeg](img-61.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-61.jpeg"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 106,
+      "bottomRightX": 495,
+      "bottomRightY": 454,
+      "content": "![img-62.jpeg](img-62.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-62.jpeg"
+    },
+    {
+      "topLeftX": 185,
+      "topLeftY": 474,
+      "bottomRightX": 420,
+      "bottomRightY": 489,
+      "content": "FIG. 7 – Refuerzo alrededor de ventanas",
+      "confidenceScores": null,
+      "type": "caption"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 506,
+      "bottomRightX": 507,
+      "bottomRightY": 611,
+      "content": "Las figuras son ilustrativas únicamente. Por ejemplo, no se muestran puertas y ventanas en paredes con altura de más de 3500 mm. Los detalles de construcción dibujados en los planos deben llenar los requisitos de las secciones 7.3.1, 7.3.2, 7.3.3, 7.3.5, 7.3.6, 7.3.7, 7.3.8, 7.3.9, 7.3.10 y 7.3.12.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 696,
+      "bottomRightX": 283,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 7 - LA VIVIENDA UNIFAMILIAR",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 483,
+      "topLeftY": 696,
+      "bottomRightX": 497,
+      "bottomRightY": 706,
+      "content": "67",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

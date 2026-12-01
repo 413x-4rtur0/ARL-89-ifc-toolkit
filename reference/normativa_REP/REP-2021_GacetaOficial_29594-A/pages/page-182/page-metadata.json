@@ -1,0 +1,201 @@
+{
+  "index": 181,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "182",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 191,
+      "topLeftY": 68,
+      "bottomRightX": 417,
+      "bottomRightY": 81,
+      "content": "Manual de Diseño de Puentes de la República de Panamá",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 481,
+      "topLeftY": 52,
+      "bottomRightX": 557,
+      "bottomRightY": 130,
+      "content": "![img-136.jpeg](img-136.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-136.jpeg"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 97,
+      "bottomRightX": 254,
+      "bottomRightY": 110,
+      "content": "## 12.3. Profundidad de Socavación",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 114,
+      "bottomRightX": 154,
+      "bottomRightY": 127,
+      "content": "### 12.3.1. General",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 131,
+      "bottomRightX": 300,
+      "bottomRightY": 155,
+      "content": "La profundidad de socavación a utilizar en el diseño de los cimientos de una estructura se tomará como",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 136,
+      "topLeftY": 160,
+      "bottomRightX": 295,
+      "bottomRightY": 174,
+      "content": "$$y_t = y_{LT} + y_s + y_l \\quad (12.3.1-1)$$",
+      "confidenceScores": null,
+      "type": "equation"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 189,
+      "bottomRightX": 129,
+      "bottomRightY": 203,
+      "content": "En donde",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 208,
+      "bottomRightX": 284,
+      "bottomRightY": 233,
+      "content": "$y_{LT}$ = la degradación/agradación del cauce durante la vida útil del puente, en m.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 236,
+      "bottomRightX": 273,
+      "bottomRightY": 262,
+      "content": "$y_s$ = la socavación por contracción del flujo de agua, en m.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 267,
+      "bottomRightX": 241,
+      "bottomRightY": 280,
+      "content": "$y_l$ = la socavación local, en m.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 310,
+      "bottomRightX": 292,
+      "bottomRightY": 325,
+      "content": "### 12.3.2. Agradación/Degradación del Cauce",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 327,
+      "bottomRightX": 300,
+      "bottomRightY": 375,
+      "content": "Solamente se requerirá contemplar la agradación o degradación del fondo del cauce para estructuras ubicadas en ríos que hayan experimentado cambios morfológicos importantes recientemente.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 379,
+      "bottomRightX": 300,
+      "bottomRightY": 426,
+      "content": "En aquellos casos en los cuales se requiera realizar un análisis de agradación/degradación del cauce, el mismo deberá realizarse utilizando un análisis de transporte de sedimentos.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 310,
+      "bottomRightX": 343,
+      "bottomRightY": 323,
+      "content": "### C12.3.2",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 327,
+      "bottomRightX": 530,
+      "bottomRightY": 420,
+      "content": "La agradación o degradación de un cauce es significativa en aquellos casos en los que se ha dado un cambio importante del flujo de agua o del balance de sedimentos. Estos posibles factores consisten en cambios en el uso de la cuenca (urbanización o deforestación masiva), canalizaciones extensas, construcción de represas, construcción de reservorios, eliminación de merendros y desvíos extensos de ríos.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 423,
+      "bottomRightX": 530,
+      "bottomRightY": 549,
+      "content": "Para la gran mayoría de las estructuras en las cuales estas situaciones no sean aplicables, se ha optado por no requerir el cálculo de este componente de la socavación por dos motivos. El primero radica en que la socavación local es generalmente un orden de magnitud mayor que la degradación a largo plazo (Richardson, Simons y Lagasse). El segundo consiste en que, para la mayoría de los cauces pequeños de nuestro país, no se cuenta ni con registros de caudal a largo plazo ni con las mediciones del volumen de transporte de sedimentos requeridos para la elaboración de un modelo preciso.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 551,
+      "bottomRightX": 530,
+      "bottomRightY": 666,
+      "content": "No se ha especificado una ecuación específica para el transporte de sedimentos, ya que muchas de las ecuaciones disponibles poseen componentes empíricos, razón por la cual las distintas ecuaciones poseen rangos de aplicabilidad limitados. La selección exacta de la ecuación a utilizar dependerá de las condiciones locales del río. El proceso recomendado se puede observar en *Hydraulic Design Series No.6 - River Engineering of Highway a Encroachments* y en el *HEC-RAS River Analysis System User's Manual*.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 295,
+      "topLeftY": 709,
+      "bottomRightX": 315,
+      "bottomRightY": 721,
+      "content": "12-4",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

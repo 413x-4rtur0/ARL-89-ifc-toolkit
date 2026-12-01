@@ -1,0 +1,256 @@
+{
+  "index": 33,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 13,
+      "bottomRightX": 80,
+      "bottomRightY": 24,
+      "content": "No. 28002",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 221,
+      "topLeftY": 13,
+      "bottomRightX": 397,
+      "bottomRightY": 24,
+      "content": "Gaceta Oficial Digital, lunes 04 de abril de 2016",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 13,
+      "bottomRightX": 563,
+      "bottomRightY": 24,
+      "content": "34",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 222,
+      "topLeftY": 45,
+      "bottomRightX": 366,
+      "bottomRightY": 65,
+      "content": "![img-34.jpeg](img-34.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-34.jpeg"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 71,
+      "bottomRightX": 421,
+      "bottomRightY": 113,
+      "content": "REPUBLICA DE PANAMÁ\nAUTORIDAD NACIONAL DE ADMINISTRACION DE TIERRAS\nDIRECCION NACIONAL DE TITULACION Y REGULARIZACION\nANATI, CHIRIQUI",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 219,
+      "topLeftY": 127,
+      "bottomRightX": 360,
+      "bottomRightY": 141,
+      "content": "# **EDICTO N°.014-2016**",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 155,
+      "bottomRightX": 507,
+      "bottomRightY": 181,
+      "content": "El Suscrito Funcionario Sustanciador de la Autoridad Nacional de Administración de Tierras,\nen la provincia de Chiriquí al público.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 247,
+      "topLeftY": 194,
+      "bottomRightX": 337,
+      "bottomRightY": 207,
+      "content": "# **HACE CONSTAR:**",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 222,
+      "bottomRightX": 372,
+      "bottomRightY": 236,
+      "content": "# **Que el señor (a) OFELINA APARICIO DE GUERNA**",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 234,
+      "bottomRightX": 515,
+      "bottomRightY": 335,
+      "content": "Vecino (a) de **BARRIO EL CARMEN** Corregimiento **CABECERA** del Distrito de **DAVID**\nProvincia de **CHIRIQUI** Portador de la Cédula de identidad personal No. **4-64-362** ha\nsolicitado a la Autoridad Nacional de Administración de Tierras mediante solicitud N°**4-**\n**10180** del **12** de **MARZO** de **1970**, según plano aprobado N° **41-5281**, la\nadjudicación del título oneroso de dos parcelas de tierra patrimonial adjudicables con una\nsuperficie total de GLOBO A: **4 HÁS. + 5339.72 M2** que forman parte de la Finca N°\n**5527**, inscrita al Tomo **554** Folio. **278** Propiedad del Ministerio de Desarrollo\nAgropecuario.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 346,
+      "bottomRightX": 515,
+      "bottomRightY": 372,
+      "content": "El terreno está ubicado en la localidad de **EL CEDRO** Corregimiento **PROGRESO** Distrito de\n**BARU** Provincia de **CHIRIQUI**, comprendida dentro de los siguientes linderos:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 375,
+      "bottomRightX": 376,
+      "bottomRightY": 390,
+      "content": "**NORTE: OFELINA APARICIO DE GUERNA, JUAN ANDRADE**",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 395,
+      "bottomRightX": 515,
+      "bottomRightY": 420,
+      "content": "**SUR: CARRETERA A PROGRESO - C.I.A. A LA ESPERANZA - PUERTO ARMUELLES**\n**(25,00), CAMINO AL RIO CHIRIQUI VIEJO (15,00)**",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 425,
+      "bottomRightX": 339,
+      "bottomRightY": 439,
+      "content": "**ESTE: CAMINO AL RIO CHIRIQUI VIEJO (15,00)**",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 444,
+      "bottomRightX": 199,
+      "bottomRightY": 456,
+      "content": "**OESTE: JUAN ANDRADE**",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 461,
+      "bottomRightX": 515,
+      "bottomRightY": 488,
+      "content": "Finca N° **5528**, inscrita al Tomo **554** Folio **284** Propiedad del Ministerio de Desarrollo\nAgropecuario de una superficie de GLOBO B: **6 hás. + 3561,42 M2**",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 499,
+      "bottomRightX": 515,
+      "bottomRightY": 526,
+      "content": "El terreno está ubicado en la localidad de **EL CEDRO** Corregimiento **PROGRESO** Distrito de\n**BARU** Provincia de **CHIRIQUI**, comprendida dentro de los siguientes linderos:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 530,
+      "bottomRightX": 310,
+      "bottomRightY": 543,
+      "content": "**NORTE: JUAN ANDRADE, GENOVEVA VALDES**",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 548,
+      "bottomRightX": 511,
+      "bottomRightY": 563,
+      "content": "**SUR: OFELINA APARICIO DE GUERNA, CAMINO AL RIO CHIRIQUI VIEJO (15,00)**",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 567,
+      "bottomRightX": 513,
+      "bottomRightY": 580,
+      "content": "**ESTE: CAMINO AL RIO CHIRIQUI VIEJO (15,00), OFELINA APARICIO DE GUERNA**",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 584,
+      "bottomRightX": 375,
+      "bottomRightY": 598,
+      "content": "**OESTE: OFELINA APARICIO DE GUERNA, JUAN ANDRADE**",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 603,
+      "bottomRightX": 515,
+      "bottomRightY": 667,
+      "content": "Para los efectos legales se fija el presente Edicto en lugar visible de este Despacho, en la\nAlcaldía del Distrito de **BARU** o en la Corregiduría **POGRESO** copia del mismo se le\nentregará al interesado para que los haga publicar en los órganos de publicidad\ncorrespondientes, tal como lo ordena la Ley 37 de 1962. Este Edicto tendrá una vigencia de\nquince (15) días a partir de la última publicación.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 692,
+      "bottomRightX": 482,
+      "bottomRightY": 705,
+      "content": "Dado en **DAVID** a los **02** días del mes de **FEBRERO** de **2016**",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 718,
+      "bottomRightX": 276,
+      "bottomRightY": 772,
+      "content": "Firma: Elvia Elizondo\nNombre: ELVIA ELIZONDO\nSecretaría Ad - Hce.",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 290,
+      "topLeftY": 708,
+      "bottomRightX": 510,
+      "bottomRightY": 772,
+      "content": "Firma: Camilo E. Candanedo\nNombre: LICDO. CAMILO E. CANDANEDO\nFUNCIONARIO SUSTANCIADOR ENCARGADO",
+      "confidenceScores": null,
+      "type": "signature"
+    },
+    {
+      "topLeftX": 245,
+      "topLeftY": 788,
+      "bottomRightX": 350,
+      "bottomRightY": 906,
+      "content": "![img-35.jpeg](img-35.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-35.jpeg"
+    },
+    {
+      "topLeftX": 388,
+      "topLeftY": 802,
+      "bottomRightX": 534,
+      "bottomRightY": 875,
+      "content": "**GACETA OFICIAL**\nLiquidación **201-427618**",
+      "confidenceScores": null,
+      "type": "text"
+    }
+  ]
+}

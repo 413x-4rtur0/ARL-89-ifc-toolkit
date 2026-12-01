@@ -1,0 +1,138 @@
+{
+  "index": 91,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "92",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 472,
+      "topLeftY": 32,
+      "bottomRightX": 550,
+      "bottomRightY": 110,
+      "content": "![img-73.jpeg](img-73.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-73.jpeg"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 102,
+      "bottomRightX": 353,
+      "bottomRightY": 120,
+      "content": "### 7.5.2.2 Requisitos para la Aprobación",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 134,
+      "bottomRightX": 507,
+      "bottomRightY": 173,
+      "content": "Para la evaluación de un sistema alternativo, el proponente deberá presentar los siguientes documentos a la JTIA:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 190,
+      "bottomRightX": 500,
+      "bottomRightY": 227,
+      "content": "DOCUMENTO 1: INFORME DE PRUEBAS EXPERIMENTALES\nDOCUMENTO 2: MANUAL DE DISEÑO DEL SISTEMA",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 246,
+      "bottomRightX": 460,
+      "bottomRightY": 262,
+      "content": "### 7.5.2.3 Requerimientos de las Pruebas Experimentales",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 279,
+      "bottomRightX": 300,
+      "bottomRightY": 296,
+      "content": "# a. Requerimientos Generales",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 311,
+      "bottomRightX": 508,
+      "bottomRightY": 503,
+      "content": "El laboratorio de ensayo de materiales encargado de las pruebas presentará la metodología y los resultados de las pruebas experimentales de elementos y conexiones del sistema alternativo, según lo especificado en esta sección. Las pruebas serán realizadas por laboratorios estatales, o bien, por laboratorios nacionales acreditados bajo la norma ISO 17025, que tengan las normas de ensayo utilizadas incluidas dentro del alcance de su acreditación. El laboratorio deberá contar con representación técnica de un ingeniero civil idóneo en la República de Panamá ante la JTIA.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 546,
+      "bottomRightX": 508,
+      "bottomRightY": 607,
+      "content": "Si la solicitud de aprobación del sistema alternativo incluye resultados de pruebas experimentales realizadas en laboratorios fuera de la República de Panamá, se deberá cumplir con lo siguiente:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 623,
+      "bottomRightX": 508,
+      "bottomRightY": 683,
+      "content": "- El laboratorio extranjero deberá estar acreditado bajo la norma ISO 17025, y contar con las normas de ensayo utilizadas incluidas dentro del alcance de su acreditación.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 697,
+      "bottomRightX": 284,
+      "bottomRightY": 709,
+      "content": "CAPÍTULO 7 - LA VIVIENDA UNIFAMILIAR",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 484,
+      "topLeftY": 697,
+      "bottomRightX": 498,
+      "bottomRightY": 707,
+      "content": "78",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

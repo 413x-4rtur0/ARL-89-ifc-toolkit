@@ -1,0 +1,120 @@
+{
+  "index": 109,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "110",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 474,
+      "topLeftY": 52,
+      "bottomRightX": 550,
+      "bottomRightY": 131,
+      "content": "![img-83.jpeg](img-83.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-83.jpeg"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 101,
+      "bottomRightX": 341,
+      "bottomRightY": 118,
+      "content": "### 13.3 Sistemas externamente adheridos",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 133,
+      "bottomRightX": 508,
+      "bottomRightY": 171,
+      "content": "El diseño de sistemas externamente adheridos para reforzar estructuras de concreto se llevará a cabo según la siguiente documentación:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 182,
+      "bottomRightX": 505,
+      "bottomRightY": 330,
+      "content": "1. Guía para diseño y construcción de sistemas externamente adheridos de polímeros reforzados con fibras, (Guide for Design and Construction of Externally Bonded FRP Systems for Strengthening Concrete Structures), ACI 440.2R-15, ACI Committee 440.\n2. Requisitos de Reglamento para Concreto Estructural, ACI 318-19, Instituto Americano del Concreto.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 360,
+      "bottomRightX": 374,
+      "bottomRightY": 376,
+      "content": "### 13.4 Materiales no cubiertos por este código",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 393,
+      "bottomRightX": 508,
+      "bottomRightY": 497,
+      "content": "El diseño de todo componente formado por materiales no cubiertos por este código estará basado en la aplicación del estado del arte y de la aplicación de métodos racionales cumpliendo con verificar la aplicación de las normas existentes de acuerdo con el siguiente orden de importancia:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 514,
+      "bottomRightX": 508,
+      "bottomRightY": 665,
+      "content": "- Reglamento Estructural Panameño 2021\n- Cargas de Diseño Mínimas para Edificios y otras Estructuras (Minimum Design Loads for Buildings and Other Structures) ASCE/SEI 7-05, excepto que la velocidad del viento y la aceleración sísmica serán las que se definen en los Capítulos 4 y 5 del REP-2021.\n- NFPA 101 – Código de Seguridad Humana",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 694,
+      "bottomRightX": 298,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 13 - MATERIALES COMPUESTOS",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 482,
+      "topLeftY": 694,
+      "bottomRightX": 499,
+      "bottomRightY": 707,
+      "content": "96",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

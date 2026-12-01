@@ -1,0 +1,74 @@
+{
+  "index": 34,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "35",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 101,
+      "bottomRightX": 505,
+      "bottomRightY": 139,
+      "content": "sitio e interpretar sus resultados. Con estos estudios, se presenta la siguiente información:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 155,
+      "bottomRightX": 507,
+      "bottomRightY": 675,
+      "content": "(a) Parámetros índices: son utilizados para para describir y clasificar los materiales. Para los suelos, los más comunes incluyen aquellos de densidad, de granulometría y de plasticidad. Para las rocas, el análisis de secciones delgadas proporciona la mejor forma de clasificarlas apropiadamente.\n(b) Parámetros de rigidez: son utilizados para comprender el comportamiento no-lineal de los materiales (esfuerzo-deformación) y su influencia en la selección de recomendaciones de diseño. Los más comunes son el módulo de rigidez y el módulo de rigidez cortante. Queda a discreción del ingeniero idóneo responsable, determinar si la rigidez de los materiales es un factor de importancia en el proyecto en evaluación y, de ser así, determinar la forma más apropiada de cuantificarlo.\n(c) Parámetros de resistencia: son utilizados para estimar el desempeño último de los materiales ante una variedad de demanda y condiciones ambientales. Para los suelos, los más comunes incluyen aquellos relacionados con la resistencia no-drenada (suelos predominantemente cohesivos) y drenada (suelos predominantemente friccionantes). Para las rocas, los más comunes incluyen la resistencia a la compresión no-confinada, resistencia a tensión y el ángulo de fricción interna.\n(d) Parámetros de permeabilidad: son utilizados para determinar la velocidad con que las aguas subterráneas pueden fluir por el suelo y/o masas de roca. Son de importancia para diseñar",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 695,
+      "bottomRightX": 220,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 6 - GEOTECNIA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 481,
+      "topLeftY": 695,
+      "bottomRightX": 497,
+      "bottomRightY": 707,
+      "content": "21",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

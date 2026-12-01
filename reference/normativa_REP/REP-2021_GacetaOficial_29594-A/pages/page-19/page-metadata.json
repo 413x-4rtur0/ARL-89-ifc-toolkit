@@ -1,0 +1,129 @@
+{
+  "index": 18,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "19",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 464,
+      "topLeftY": 60,
+      "bottomRightX": 541,
+      "bottomRightY": 138,
+      "content": "![img-11.jpeg](img-11.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-11.jpeg"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 102,
+      "bottomRightX": 257,
+      "bottomRightY": 119,
+      "content": "# 1.6.4 Paredes y Fachadas",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 135,
+      "bottomRightX": 507,
+      "bottomRightY": 262,
+      "content": "Todas las paredes o particiones internas, ya sea de bloques, placas de yeso laminado (gypsum board), o cualquier otro material, deberán diseñarse para las cargas de sismo especificadas en el ASCE 7 05, Capítulo 13, Elementos No Estructurales. Estas paredes, no estructurales, no deberán considerarse como parte del sistema de resistencia y rigidez lateral.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 277,
+      "bottomRightX": 507,
+      "bottomRightY": 338,
+      "content": "Todos los sistemas de fachada deberán ser capaces de resistir las demandas impuestas por las cargas de viento y sismo especificadas en el REP 2021.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 355,
+      "bottomRightX": 301,
+      "bottomRightY": 370,
+      "content": "# 1.6.5 Elementos no estructurales",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 388,
+      "bottomRightX": 507,
+      "bottomRightY": 493,
+      "content": "Todos los elementos no estructurales tales como elementos arquitectónicos grandes, componentes mecánicos y eléctricos, líneas de servicio, ductos, tuberías, calderas, elevadores, equipos de aire acondicionado y cualquier otro elemento importante, deberá revisarse para que cumpla con el capítulo 13 del ASCE/SEI 7 05.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 508,
+      "bottomRightX": 293,
+      "bottomRightY": 524,
+      "content": "# 1.7 Aseguramiento de calidad",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 540,
+      "bottomRightX": 507,
+      "bottomRightY": 622,
+      "content": "Los sistemas de resistencia sísmica cumplirán con los requisitos del Apéndice 11A de Cargas de Diseño Mínimas para Edificios y otras Estructuras (Minimum Design Loads for Buildings and Other Structures) ASCE/SEI 7-05.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 697,
+      "bottomRightX": 282,
+      "bottomRightY": 710,
+      "content": "CAPÍTULO 1 - REQUISITOS GENERALES",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 489,
+      "topLeftY": 698,
+      "bottomRightX": 497,
+      "bottomRightY": 707,
+      "content": "5",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

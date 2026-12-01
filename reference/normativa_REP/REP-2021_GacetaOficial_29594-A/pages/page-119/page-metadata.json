@@ -1,0 +1,111 @@
+{
+  "index": 118,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 407,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 551,
+      "topLeftY": 14,
+      "bottomRightX": 570,
+      "bottomRightY": 26,
+      "content": "119",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 467,
+      "topLeftY": 58,
+      "bottomRightX": 545,
+      "bottomRightY": 136,
+      "content": "![img-91.jpeg](img-91.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-91.jpeg"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 101,
+      "bottomRightX": 377,
+      "bottomRightY": 117,
+      "content": "## 15.3 Procedimiento de evaluación estructural",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 134,
+      "bottomRightX": 283,
+      "bottomRightY": 149,
+      "content": "### 15.3.1 Modelo Estructural",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 166,
+      "bottomRightX": 507,
+      "bottomRightY": 337,
+      "content": "El modelo estructural que se utilizará en la evaluación estructural deberá basarse en la estructura real, por consiguiente, tanto las dimensiones de los elementos, dimensiones de la estructura, secciones de acero estructural, cantidad de acero en elementos de hormigón armado, cargas vivas, cargas muertas impuestas y la resistencia de los materiales, deberán tomarse del edificio o la estructura construida existente. Para este fin, deberá desarrollarse un estudio de campo que obtenga esta información.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 352,
+      "bottomRightX": 507,
+      "bottomRightY": 544,
+      "content": "En el caso de existir planos estructurales, planos arquitectónicos, especificaciones y memoria de construcción, las mismas podrán utilizarse como referencia preliminar para la evaluación estructural. En todos los casos deberán realizarse las verificaciones de campo necesarias para la evaluación de la estructura o edificio tal como se encuentra construido, considerando las condiciones actuales que presente. Estas verificaciones de campo incluyen tanto mediciones como extracción y ensayos de testigos de los materiales, de ser requeridos, y un levantamiento de los daños si existiesen.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 561,
+      "bottomRightX": 507,
+      "bottomRightY": 641,
+      "content": "El procedimiento para el levantamiento de campo de la estructura existente, verificación de las dimensiones de los elementos, resistencia de los materiales y las cargas muertas, deberá basarse en el ASCE 41-13.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 695,
+      "bottomRightX": 390,
+      "bottomRightY": 709,
+      "content": "CAPÍTULO 15 - REMODELACIÓN DE ESTRUCTURAS EXISTENTES",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 476,
+      "topLeftY": 695,
+      "bottomRightX": 497,
+      "bottomRightY": 709,
+      "content": "105",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "index": 15,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 407,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 551,
+      "topLeftY": 14,
+      "bottomRightX": 566,
+      "bottomRightY": 26,
+      "content": "16",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 101,
+      "bottomRightX": 242,
+      "bottomRightY": 118,
+      "content": "## 1.4 Cargas de Diseño",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 134,
+      "bottomRightX": 283,
+      "bottomRightY": 150,
+      "content": "### 1.4.1 Combinaciones de carga",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 167,
+      "bottomRightX": 505,
+      "bottomRightY": 249,
+      "content": "Las estructuras se diseñarán para resistir las combinaciones de carga del Capítulo 2 de *Cargas de Diseño Mínimas para Edificios y otras Estructuras* (Minimum Design Loads for Buildings and Other Structures) ASCE/SEI 7-05.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 266,
+      "bottomRightX": 194,
+      "bottomRightY": 281,
+      "content": "### 1.4.2 Gravedad",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 298,
+      "bottomRightX": 505,
+      "bottomRightY": 337,
+      "content": "Los efectos de gravedad se evaluarán utilizando las cargas muertas y las cargas vivas del Capítulo 2 del REP 2021.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 352,
+      "bottomRightX": 169,
+      "bottomRightY": 369,
+      "content": "### 1.4.3 Agua",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 385,
+      "bottomRightX": 505,
+      "bottomRightY": 425,
+      "content": "Los efectos de presión hidrostática, inundación y lluvia se evaluarán utilizando las cargas derivadas del Capítulo 3 del REP 2021.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 440,
+      "bottomRightX": 175,
+      "bottomRightY": 456,
+      "content": "### 1.4.4 Viento",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 473,
+      "bottomRightX": 505,
+      "bottomRightY": 513,
+      "content": "Los efectos de viento se evaluarán utilizando las cargas derivadas del Capítulo 4 del REP 2021.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 528,
+      "bottomRightX": 175,
+      "bottomRightY": 544,
+      "content": "### 1.4.5 Sismo",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 561,
+      "bottomRightX": 505,
+      "bottomRightY": 601,
+      "content": "Los efectos de sismo en las estructuras se evaluarán utilizando las cargas derivadas del Capítulo 5 del REP 2021.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 695,
+      "bottomRightX": 280,
+      "bottomRightY": 710,
+      "content": "---^{}[] CAPÍTULO 1 - REQUISITOS GENERALES",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 484,
+      "topLeftY": 697,
+      "bottomRightX": 497,
+      "bottomRightY": 710,
+      "content": "2",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

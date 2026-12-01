@@ -1,0 +1,102 @@
+{
+  "index": 100,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 568,
+      "bottomRightY": 26,
+      "content": "101",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 480,
+      "topLeftY": 44,
+      "bottomRightX": 558,
+      "bottomRightY": 123,
+      "content": "![img-76.jpeg](img-76.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-76.jpeg"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 102,
+      "bottomRightX": 243,
+      "bottomRightY": 119,
+      "content": "# 8.4 Cargas de Viento.",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 135,
+      "bottomRightX": 507,
+      "bottomRightY": 218,
+      "content": "La carga de viento W, definida y calculada con el REP2021, es a nivel de servicio. Para utilizarla con las combinaciones de carga de diseño definidas en 5.3 del ACI 318-19, la misma deben multiplicarse por 1.6. Ver ACI 318-19 §5.3.5.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 233,
+      "bottomRightX": 507,
+      "bottomRightY": 249,
+      "content": "# 8.5 Diseño por desempeño de estructuras de concreto estructural",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 266,
+      "bottomRightX": 507,
+      "bottomRightY": 348,
+      "content": "El diseño por desempeño de estructuras de concreto estructural, debe hacerse cumpliendo con el anexo 2 de esta norma:\" Procedimiento para diseño sísmico de edificios basado en desempeño\". El apéndice A del ACI 318-19, no debe aplicarse al diseño por desempeño.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 696,
+      "bottomRightX": 290,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 8 - CONCRETO ESTRUCTURAL",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 485,
+      "topLeftY": 696,
+      "bottomRightX": 497,
+      "bottomRightY": 705,
+      "content": "87",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

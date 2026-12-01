@@ -1,0 +1,92 @@
+{
+  "index": 140,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 568,
+      "bottomRightY": 26,
+      "content": "141",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 69,
+      "bottomRightX": 497,
+      "bottomRightY": 86,
+      "content": "# Procedimiento para el Diseño Sísmico de Edificios Basado en Desempeño",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 129,
+      "bottomRightX": 505,
+      "bottomRightY": 307,
+      "content": "1. El análisis debe basarse, de acuerdo con el apartado 1.4, en el documento LATBSDC 2017(2).\n2. Las acciones sísmicas deben definirse de acuerdo con el apartado 2.\n3. La verificación de la resistencia estructural de los elementos debe basarse en los códigos de diseño de los elementos estructurales del REP2021, tales como el ACI 318-19, AISC 360-16 y AISC 341-16, según corresponda de acuerdo con el tipo de estructura en cuestión.\n4. La capacidad de respuesta inelástica deberá basarse en las recomendaciones del documento LATBSDC (2017).",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 321,
+      "bottomRightX": 505,
+      "bottomRightY": 352,
+      "content": "Toda revisión externa deberá tener el alcance necesario para verificar los objetivos antes descritos. Como mínimo, debe incluir:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 362,
+      "bottomRightX": 505,
+      "bottomRightY": 677,
+      "content": "1. Documentación y certificaciones de que los miembros del Comité Revisor cumplan con los requisitos establecidos en el apartado 3.2.\n2. Resumen del procedimiento seguido por el comité revisión para lograr sus objetivos.\n3. Documento con las bases de diseño incluyendo los objetivos de desempeño sísmico, metodología de diseño sísmico y los criterios de aceptación.\n4. Propuesta del sistema estructural y las características de los materiales utilizados.\n5. Determinación de la amenaza sísmica con la selección y modificación de los sismos que se aplicarán al modelo estructural.\n6. Estrategia para modelar los materiales estructurales y los componentes.\n7. Modelo para el análisis estructural, incluyendo la interacción suelo estructura y la verificación de que el modelo estructural representa adecuadamente las propiedades del sistema estructural, de acuerdo con las normas para el diseño de edificios altos.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 698,
+      "bottomRightX": 183,
+      "bottomRightY": 710,
+      "content": "REP-2021: Anexo 1",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 479,
+      "topLeftY": 698,
+      "bottomRightX": 496,
+      "bottomRightY": 710,
+      "content": "13",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

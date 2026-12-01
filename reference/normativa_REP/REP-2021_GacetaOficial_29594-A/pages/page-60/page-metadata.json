@@ -1,0 +1,102 @@
+{
+  "index": 59,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "60",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 133,
+      "bottomRightX": 505,
+      "bottomRightY": 236,
+      "content": "El espaciado y profundidad de las perforaciones dependen de la variabilidad de las condiciones del suelo existente, tanto vertical como horizontalmente, y del tipo de pavimento que tendrá el proyecto. Sin embargo, las recomendaciones mínimas deberán ser de acuerdo con lo indicado en la sección 6.8.6.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 254,
+      "bottomRightX": 224,
+      "bottomRightY": 269,
+      "content": "#### 6.8.6 Obras de tierra",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 284,
+      "bottomRightX": 506,
+      "bottomRightY": 456,
+      "content": "Esta sección incluye las siguientes estructuras de obra civil: rellenos de cualquier tipo (terraplén, pedraplén, etc.), áreas de corte, áreas de préstamo, áreas de vertido, otras. El alcance de exploración geológica mínima para este tipo de estructuras será de acuerdo con las recomendaciones de la Federal Highway Administration (FHWA), según se indica en el documento FHWA NHI-06-088. En todo caso, el cuadro 6.8.3 resume las recomendaciones mínimas de frecuencia y profundidad de las exploraciones geotécnicas en obras de tierra.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 503,
+      "bottomRightX": 497,
+      "bottomRightY": 542,
+      "content": "**Tabla 6.8-3: Frecuencia y profundidad mínima de exploraciones en obras de tierras.**",
+      "confidenceScores": null,
+      "type": "caption"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 558,
+      "bottomRightX": 492,
+      "bottomRightY": 687,
+      "content": "|  Descripción | Valor mínimo (m)  |\n| --- | --- |\n|  Separación máxima entre calicatas en corte y relleno | ≤ 200.0  |\n|  Separación máxima entre sondeos en corte | ≤ 200.0  |\n|  Separación máxima entre sondeos en relleno: ausencia de suelos blandos. | ≤ 200.0  |",
+      "confidenceScores": null,
+      "type": "table",
+      "tableId": null
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 695,
+      "bottomRightX": 220,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 6 - GEOTECNIA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 479,
+      "topLeftY": 694,
+      "bottomRightX": 497,
+      "bottomRightY": 706,
+      "content": "46",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

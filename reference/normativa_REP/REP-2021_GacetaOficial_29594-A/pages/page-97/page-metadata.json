@@ -1,0 +1,110 @@
+{
+  "index": 96,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "97",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 101,
+      "bottomRightX": 506,
+      "bottomRightY": 183,
+      "content": "El Manual deberá ser preparado y refrendado por un ingeniero civil idóneo en la República de Panamá. El Manual deberá basarse en los resultados de pruebas contenidos en el INFORME DE PRUEBAS EXPERIMENTALES (DOCUMENTO 1).",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 198,
+      "bottomRightX": 506,
+      "bottomRightY": 260,
+      "content": "El propósito del manual de diseño es el de establecer los criterios de diseño a partir de la data y sus resultados experimentales. El manual debe presentar lo siguiente (DOCUMENTO 2):",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 275,
+      "bottomRightX": 506,
+      "bottomRightY": 313,
+      "content": "La resistencia nominal de los elementos a flexión, cortante y carga axial",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 328,
+      "bottomRightX": 425,
+      "bottomRightY": 446,
+      "content": "2. La resistencia y detalles de las conexiones\n3. El procedimiento de diseño\n4. Los códigos estructurales utilizados como referencia\n5. Un ejemplo completo de diseño",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 459,
+      "bottomRightX": 508,
+      "bottomRightY": 631,
+      "content": "El manual de diseño incluirá por lo menos un ejemplo de diseño estructural del sistema alternativo aplicado a una vivienda unifamiliar. La vivienda se diseñará para resistir fuerzas de gravedad, viento y sismo según el Reglamento para el Diseño Estructural en la República de Panamá. Se tomará en cuenta la ubicación geográfica del proyecto. El ejemplo deberá incluir el método de análisis, la determinación de las fuerzas de diseño y la verificación de los esfuerzos en elementos y conexiones.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 648,
+      "bottomRightX": 506,
+      "bottomRightY": 687,
+      "content": "En el cálculo de la carga sísmica para el diseño de viviendas hechas con sistemas alternativos se deberá utilizar un valor de R = 1.0.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 696,
+      "bottomRightX": 283,
+      "bottomRightY": 709,
+      "content": "CAPÍTULO 7 - LA VIVIENDA UNIFAMILIAR",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 481,
+      "topLeftY": 696,
+      "bottomRightX": 498,
+      "bottomRightY": 708,
+      "content": "83",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

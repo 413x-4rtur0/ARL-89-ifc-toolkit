@@ -1,0 +1,110 @@
+{
+  "index": 135,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "136",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 109,
+      "topLeftY": 68,
+      "bottomRightX": 498,
+      "bottomRightY": 84,
+      "content": "# Procedimiento para el Diseño Sísmico de Edificios Basado en Desempeño",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 101,
+      "bottomRightX": 506,
+      "bottomRightY": 127,
+      "content": "que exceden el reto tradicional del diseñador en la aplicación de códigos prescriptivos.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 137,
+      "bottomRightX": 506,
+      "bottomRightY": 190,
+      "content": "Aún en países como Estados Unidos, Japón o China se exige que la aplicación de estas metodologías sea sometida a paneles de expertos, para que avalen la toma de decisiones en una variedad de temas multidisciplinarios (sismología, geotecnia, comportamiento dinámico no lineal, entre otros) y los productos finales del diseño.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 197,
+      "bottomRightX": 506,
+      "bottomRightY": 227,
+      "content": "Algunos de los retos más importantes que le corresponden a Panamá para el desarrollo e implementación adecuada de las metodologías DBD son los siguientes:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 235,
+      "bottomRightX": 506,
+      "bottomRightY": 560,
+      "content": "- Incorporar el tema de Diseño por Desempeño en el currículo de la enseñanza de la ingeniería civil, especialmente tanto en programas académicos formales a nivel de maestría, como en capacitaciones de educación continua, para permitir al ingeniero estructural su actualización formal en la implementación de estas metodologías.\n- Desarrollar proyectos de investigación orientados a proveer información confiable acerca de temas pertinentes a la aplicación de metodologías DBD, como identificación de parámetros de caracterización dinámica de suelos, escalamiento o generación de sismos representativos de la amenaza sísmica local, entre otros.\n- Fortalecer las oficinas gubernamentales dedicadas a la aprobación de proyectos y fiscalización de obras, para que puedan realizar un adecuado manejo y seguimiento de los proyectos diseñados con metodologías DBD.\n- Actualizar los laboratorios oficiales y particulares mediante la inversión en equipos, normas, capacitaciones al personal para el adecuado control de calidad requerido en los proyectos diseñados con metodologías DBD. De igual forma, es importante que los profesionales y las empresas dedicadas a la inspección de obras (públicas y privadas) se actualicen en el uso de normas relacionadas con la supervisión de proyectos diseñados con metodologías DBD.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 570,
+      "bottomRightX": 504,
+      "bottomRightY": 625,
+      "content": "Se espera que la metodología de Diseño Basado en Desempeño sea llevada a cabo en estricto cumplimiento del protocolo de aseguramiento de calidad, y cumpliendo con los requerimientos explícitos en este procedimiento para su adecuada implementación en la República de Panamá.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 695,
+      "bottomRightX": 183,
+      "bottomRightY": 709,
+      "content": "REP-2021: Anexo 1",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 482,
+      "topLeftY": 698,
+      "bottomRightX": 494,
+      "bottomRightY": 709,
+      "content": "8",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

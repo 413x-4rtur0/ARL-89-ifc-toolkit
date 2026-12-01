@@ -1,0 +1,345 @@
+{
+  "index": 184,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 569,
+      "bottomRightY": 26,
+      "content": "185",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 475,
+      "topLeftY": 55,
+      "bottomRightX": 552,
+      "bottomRightY": 133,
+      "content": "![img-140.jpeg](img-140.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-140.jpeg"
+    },
+    {
+      "topLeftX": 191,
+      "topLeftY": 69,
+      "bottomRightX": 415,
+      "bottomRightY": 81,
+      "content": "Manual de Diseño de Puentes de la República de Panamá",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 106,
+      "bottomRightX": 216,
+      "bottomRightY": 119,
+      "content": "por contracción se calculará como",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 128,
+      "bottomRightX": 298,
+      "bottomRightY": 153,
+      "content": "$$y_5 = \\left( \\frac{0.025 \\cdot Q^2}{(1.25 D_{50})^{3/5} \\cdot W^2} \\right)^{3/7} - y_0 \\tag{12.3.3.3-1}$$",
+      "confidenceScores": null,
+      "type": "equation"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 163,
+      "bottomRightX": 121,
+      "bottomRightY": 174,
+      "content": "En donde:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 185,
+      "bottomRightX": 288,
+      "bottomRightY": 219,
+      "content": "$y_5$ = la profundidad de socavación, en m.\n$Q$ = la descarga (caudal) a través del puente, en m³/s.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 220,
+      "bottomRightX": 292,
+      "bottomRightY": 275,
+      "content": "$D_{50}$ = el tamaño de las partículas de sedimento para las cuales el 50 % de las partículas son más pequeñas, en m. o es necesario tomarse valor como menor de 0.2 mm",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 278,
+      "bottomRightX": 295,
+      "bottomRightY": 299,
+      "content": "$W$ = el ancho del fondo del cauce menos el ancho de las pilas del puente, en m.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 302,
+      "bottomRightX": 295,
+      "bottomRightY": 337,
+      "content": "$y_0$ = la profundidad promedio del flujo en la región con contracción antes de la socavación, en m.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 351,
+      "bottomRightX": 198,
+      "bottomRightY": 363,
+      "content": "# 12.3.4. Socavación Local",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 379,
+      "bottomRightX": 255,
+      "bottomRightY": 392,
+      "content": "# 12.3.4.1 Socavación Local de las Pilas",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 407,
+      "bottomRightX": 251,
+      "bottomRightY": 421,
+      "content": "La socavación local de las pilas es igual a",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 430,
+      "bottomRightX": 287,
+      "bottomRightY": 446,
+      "content": "$$y_1 = 2.2 K_1 \\cdot K_2 \\cdot a^{0.65} y_1^{0.35} \\cdot F r_1^{0.43} \\tag{12.3.4.1-1}$$",
+      "confidenceScores": null,
+      "type": "equation"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 454,
+      "bottomRightX": 121,
+      "bottomRightY": 465,
+      "content": "En donde:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 466,
+      "bottomRightX": 276,
+      "bottomRightY": 478,
+      "content": "$y_1$ la profundidad de socavación local, en m.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 479,
+      "bottomRightX": 291,
+      "bottomRightY": 500,
+      "content": "$y_1$ la profundidad del flujo directamente aguas arriba de la pila, en m.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 500,
+      "bottomRightX": 292,
+      "bottomRightY": 522,
+      "content": "$K_1$ el factor de corrección de la geometría de la pila.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 526,
+      "bottomRightX": 292,
+      "bottomRightY": 550,
+      "content": "$K_2$ el factor de corrección de ángulo de ataque de la pila.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 554,
+      "bottomRightX": 212,
+      "bottomRightY": 567,
+      "content": "$a$ el ancho de la pila, en m.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 567,
+      "bottomRightX": 209,
+      "bottomRightY": 578,
+      "content": "$L$ el largo de la pila, en m.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 578,
+      "bottomRightX": 287,
+      "bottomRightY": 602,
+      "content": "$F r_1$ el número de Froude inmediatamente aguas arriba de la pila",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 615,
+      "bottomRightX": 167,
+      "bottomRightY": 628,
+      "content": "El factor $K_1$ es igual a:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 106,
+      "bottomRightX": 447,
+      "bottomRightY": 120,
+      "content": "No 18 Evaluating Scour at Bridges.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 306,
+      "topLeftY": 129,
+      "bottomRightX": 528,
+      "bottomRightY": 216,
+      "content": "El factor de 1.25 que multiplica $D_{50}$ en la ecuación 12.3.3.3-1 se utiliza para simular el efecto protector que poseen las partículas más grandes de sedimento sobre las partículas de tamaños más pequeños. Para suelos estratificados, se puede iterar el valor $D_{50}$ para representar las distintas capas de material hasta que se obtenga la profundidad final de socavación por contracción.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 381,
+      "bottomRightX": 352,
+      "bottomRightY": 392,
+      "content": "# C12.3.4.1",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 306,
+      "topLeftY": 397,
+      "bottomRightX": 528,
+      "bottomRightY": 478,
+      "content": "La ecuación para el cálculo de socavación local de las pilas es la propuesta por la Hydraulic Engineering Circular No 18. Evaluating Scour at Bridges. Se ha eliminado el factor de corrección por la condición del lecho $K_3$ de la formulación original, ya que este factor solamente varía cuando el lecho del río posee dunas de más de 3.00 m de altura",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 341,
+      "topLeftY": 496,
+      "bottomRightX": 494,
+      "bottomRightY": 508,
+      "content": "Figura 12.3.4.1-1 Sección de Escollera",
+      "confidenceScores": null,
+      "type": "caption"
+    },
+    {
+      "topLeftX": 321,
+      "topLeftY": 561,
+      "bottomRightX": 374,
+      "bottomRightY": 573,
+      "content": "(a) Cuadrada",
+      "confidenceScores": null,
+      "type": "caption"
+    },
+    {
+      "topLeftX": 400,
+      "topLeftY": 562,
+      "bottomRightX": 458,
+      "bottomRightY": 573,
+      "content": "(b) Redondeada",
+      "confidenceScores": null,
+      "type": "caption"
+    },
+    {
+      "topLeftX": 472,
+      "topLeftY": 562,
+      "bottomRightX": 518,
+      "bottomRightY": 573,
+      "content": "(c) Cilíndrica",
+      "confidenceScores": null,
+      "type": "caption"
+    },
+    {
+      "topLeftX": 334,
+      "topLeftY": 641,
+      "bottomRightX": 387,
+      "bottomRightY": 654,
+      "content": "(d) Puntiaguda",
+      "confidenceScores": null,
+      "type": "caption"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 593,
+      "bottomRightX": 523,
+      "bottomRightY": 606,
+      "content": "L = (# de Pilas) x a",
+      "confidenceScores": null,
+      "type": "caption"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 640,
+      "bottomRightX": 520,
+      "bottomRightY": 663,
+      "content": "(e) Grupo de Cilindros\nVer Múltiples Columnas",
+      "confidenceScores": null,
+      "type": "caption"
+    },
+    {
+      "topLeftX": 292,
+      "topLeftY": 709,
+      "bottomRightX": 311,
+      "bottomRightY": 720,
+      "content": "12-7",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

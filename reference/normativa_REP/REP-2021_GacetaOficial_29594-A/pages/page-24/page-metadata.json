@@ -1,0 +1,120 @@
+{
+  "index": 23,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "24",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 470,
+      "topLeftY": 93,
+      "bottomRightX": 548,
+      "bottomRightY": 172,
+      "content": "![img-15.jpeg](img-15.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-15.jpeg"
+    },
+    {
+      "topLeftX": 129,
+      "topLeftY": 101,
+      "bottomRightX": 472,
+      "bottomRightY": 146,
+      "content": "# CAPÍTULO 3 - PRESIÓN HIDROSTÁTICA, CARGAS DE INUNDACIÓN Y CARGAS DE LLUVIA",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 164,
+      "bottomRightX": 277,
+      "bottomRightY": 179,
+      "content": "# 3.1 Presiones Hidrostáticas",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 196,
+      "bottomRightX": 507,
+      "bottomRightY": 279,
+      "content": "Las presiones hidrostáticas se determinarán según el Capítulo 3 de Cargas de Diseño Mínimas para Edificios y otras Estructuras (Minimum Design Loads for Buildings and Other Structures) ASCE/SEI 7-05. Se usará como referencia el Capítulo C3 de ASCE/SEI 7-05.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 296,
+      "bottomRightX": 267,
+      "bottomRightY": 312,
+      "content": "# 3.2 Cargas de Inundación",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 327,
+      "bottomRightX": 505,
+      "bottomRightY": 411,
+      "content": "Las cargas de inundación se determinarán según el Capítulo 5 de Cargas de Diseño Mínimas para Edificios y otras Estructuras (Minimum Design Loads for Buildings and Other Structures) ASCE/SEI 7-05. Se usará como referencia el Capítulo C5 de ASCE/SEI 7-05.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 428,
+      "bottomRightX": 237,
+      "bottomRightY": 443,
+      "content": "# 3.3 Cargas de Lluvia",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 459,
+      "bottomRightX": 507,
+      "bottomRightY": 542,
+      "content": "Las cargas de lluvia se determinarán según el Capítulo 8 de Cargas de Diseño Mínimas para Edificios y otras Estructuras (Minimum Design Loads for Buildings and Other Structures) ASCE/SEI 7-05. Se usará como referencia el Capítulo C8 de ASCE/SEI 7-05.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 696,
+      "bottomRightX": 507,
+      "bottomRightY": 710,
+      "content": "CAPÍTULO 3 - PRESIÓN HIDROSTÁTICA, CARGAS DE INUNDACIÓN Y CARGAS DE LLUVIA10",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

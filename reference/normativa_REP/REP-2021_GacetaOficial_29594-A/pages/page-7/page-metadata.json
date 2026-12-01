@@ -1,0 +1,66 @@
+{
+  "index": 6,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 551,
+      "topLeftY": 15,
+      "bottomRightX": 560,
+      "bottomRightY": 26,
+      "content": "7",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 279,
+      "topLeftY": 101,
+      "bottomRightX": 325,
+      "bottomRightY": 119,
+      "content": "# Índice",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 137,
+      "bottomRightX": 504,
+      "bottomRightY": 683,
+      "content": "|  **CAPÍTULO 1 - REQUISITOS GENERALES** | **1**  |\n| --- | --- |\n|  1.1 Alcance | 1  |\n|  1.2 Propósito | 1  |\n|  1.3 General | 1  |\n|  1.4 Cargas de Diseño | 2  |\n|  1.4.1 Combinaciones de carga | 2  |\n|  1.4.2 Gravedad | 2  |\n|  1.4.3 Agua | 2  |\n|  1.4.4 Viento | 2  |\n|  1.4.5 Sismo | 2  |\n|  1.4.6 Suelo | 3  |\n|  1.4.7 Durante la construcción | 3  |\n|  1.5 Diseño Estructural | 3  |\n|  1.5.1 Concreto estructural | 3  |\n|  1.5.2 Acero | 3  |\n|  1.5.3 Madera | 3  |\n|  1.5.4 Mampostería | 3  |\n|  1.5.5 Aluminio | 4  |\n|  1.5.6 Materiales compuestos | 4  |\n|  1.5.7 Resistencia de los suelos | 4  |\n|  1.6 Consideraciones especiales | 4  |\n|  1.6.1 La vivienda unifamiliar | 4  |\n|  1.6.2 Infraestructuras y vialidad terrestre | 4  |\n|  1.6.3 Remodelaciones y rehabilitaciones de estructuras | 4  |\n|  1.6.4 Paredes y Fachadas | 5  |\n|  1.6.5 Elementos no estructurales | 5  |\n|  1.7 Aseguramiento de calidad | 5  |\n|  1.8 Análisis y Diseño Mediante Computadoras | 6  |\n|  1.8.1 General | 6  |\n|  1.8.2 Consideraciones Generales | 6  |\n|  1.8.3 Presentación de los Cálculos Estructurales | 7  |",
+      "confidenceScores": null,
+      "type": "table",
+      "tableId": null
+    },
+    {
+      "topLeftX": 487,
+      "topLeftY": 700,
+      "bottomRightX": 497,
+      "bottomRightY": 709,
+      "content": "v",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

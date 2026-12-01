@@ -1,0 +1,74 @@
+{
+  "index": 138,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 27,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 407,
+      "bottomRightY": 28,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 14,
+      "bottomRightX": 575,
+      "bottomRightY": 27,
+      "content": "139",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 69,
+      "bottomRightX": 499,
+      "bottomRightY": 86,
+      "content": "# **Procedimiento para el Diseño Sísmico de Edificios Basado en Desempeño**",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 102,
+      "bottomRightX": 507,
+      "bottomRightY": 147,
+      "content": "En el caso de requerir registros de aceleraciones para hacer la verificación en estado de servicio, se aplicará el mismo procedimiento descrito anteriormente, pero aplicado al espectro de respuesta a nivel de servicio definido en la sección 2.2.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 694,
+      "bottomRightX": 185,
+      "bottomRightY": 709,
+      "content": "REP-2021: Anexo 1",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 479,
+      "topLeftY": 694,
+      "bottomRightX": 497,
+      "bottomRightY": 709,
+      "content": "11",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

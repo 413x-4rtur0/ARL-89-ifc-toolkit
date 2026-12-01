@@ -1,0 +1,94 @@
+{
+  "index": 147,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 39,
+      "topLeftY": 13,
+      "bottomRightX": 90,
+      "bottomRightY": 25,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 213,
+      "topLeftY": 13,
+      "bottomRightX": 405,
+      "bottomRightY": 26,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 552,
+      "topLeftY": 13,
+      "bottomRightX": 574,
+      "bottomRightY": 25,
+      "content": "148",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 192,
+      "topLeftY": 68,
+      "bottomRightX": 418,
+      "bottomRightY": 82,
+      "content": "# Manual de Diseño de Puentes de la República de Panamá",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 466,
+      "topLeftY": 50,
+      "bottomRightX": 546,
+      "bottomRightY": 128,
+      "content": "![img-104.jpeg](img-104.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-104.jpeg"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 97,
+      "bottomRightX": 518,
+      "bottomRightY": 144,
+      "content": "3 y 4 incluyen los criterios básicos para el diseño tanto general como sísmico, con criterios espectrosos presentados hacia las obras de infraestructura. El capítulo 5 orienta al diseñador en aspectos específicos de puentes peatonales y finalmente el capítulo 6 cubre el diseño contra la socavación de estructuras en el lecho de cursos de agua.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 146,
+      "bottomRightX": 518,
+      "bottomRightY": 181,
+      "content": "El contenido de este manual se presenta en dos columnas. La columna izquierda contiene los elementos de carácter regulatorio de la normativa, los cuales son de obligatorio cumplimiento. La columna derecha consiste en el comentario del manual, siendo este de carácter orientativo.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 354,
+      "topLeftY": 302,
+      "bottomRightX": 534,
+      "bottomRightY": 403,
+      "content": "|  **Junta Técnica de Ingeniería y Arquitectura**  |   |\n| --- | --- |\n|  **Este documento es fiel copia de su original emitido por la JTIA**  |   |\n|  Parismál | 9/08/2022  |\n|  Secretario del Pleno de la JTIA  |   |",
+      "confidenceScores": null,
+      "type": "table",
+      "tableId": null
+    },
+    {
+      "topLeftX": 295,
+      "topLeftY": 710,
+      "bottomRightX": 308,
+      "bottomRightY": 723,
+      "content": "III",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

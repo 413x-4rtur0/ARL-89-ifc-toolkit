@@ -1,0 +1,93 @@
+{
+  "index": 33,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 551,
+      "topLeftY": 14,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "34",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 64,
+      "bottomRightX": 545,
+      "bottomRightY": 141,
+      "content": "![img-23.jpeg](img-23.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-23.jpeg"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 133,
+      "bottomRightX": 505,
+      "bottomRightY": 347,
+      "content": "Las exploraciones en sitio tienen por objeto obtener información confiable para producir diseños seguros, evaluar cualquier riesgo asociado al sitio de construcción y cumplir con los requisitos y especificaciones de la construcción. El proceso de exploración debe resultar en una caracterización integral del sitio. Esto incluye una evaluación de la distribución de materiales en el suelo, sus propiedades y su comportamiento bajo diversas condiciones y demandas externas. Además, brinda las bases para interpretar cualquier problema o discrepancia encontrada durante el periodo de construcción y durante la vida útil de la estructura.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 362,
+      "bottomRightX": 507,
+      "bottomRightY": 556,
+      "content": "Como primer paso de una exploración, se debe recopilar la información geológica existente del área. Esto permitirá definir el origen de los materiales, lo cual es fundamental para determinar el alcance y metodología a utilizarse en la campaña de exploración. Con dicha campaña, se definen los tipos de suelos o rocas presentes en el sitio. Los suelos pueden ser sedimentarios (fluviales, marinos, terrestres) o residuales (producto de la descomposición de la roca en el sitio). Las rocas pueden ser ígneas (flujos de lava o depósitos de cenizas volcánicas), sedimentarias o metamórficas.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 571,
+      "bottomRightX": 507,
+      "bottomRightY": 655,
+      "content": "Los procesos de exploración normalmente caracterizan las propiedades de una proporción muy pequeña de los materiales en sitio. Es por esto, que el entendimiento de los orígenes de los materiales y su geología ofrecen el mejor marco conceptual para planificar la exploración de un",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 697,
+      "bottomRightX": 221,
+      "bottomRightY": 709,
+      "content": "CAPÍTULO 6 - GEOTECNIA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 481,
+      "topLeftY": 697,
+      "bottomRightX": 498,
+      "bottomRightY": 708,
+      "content": "20",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

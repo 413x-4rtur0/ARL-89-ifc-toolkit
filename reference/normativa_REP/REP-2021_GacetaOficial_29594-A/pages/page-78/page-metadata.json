@@ -1,0 +1,85 @@
+{
+  "index": 77,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 405,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 564,
+      "bottomRightY": 26,
+      "content": "78",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 485,
+      "topLeftY": 46,
+      "bottomRightX": 563,
+      "bottomRightY": 124,
+      "content": "![img-55.jpeg](img-55.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-55.jpeg"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 98,
+      "bottomRightX": 489,
+      "bottomRightY": 526,
+      "content": "![img-56.jpeg](img-56.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-56.jpeg"
+    },
+    {
+      "topLeftX": 178,
+      "topLeftY": 551,
+      "bottomRightX": 430,
+      "bottomRightY": 568,
+      "content": "FIG. 4 – Detalles típicos de vigas de amarre",
+      "confidenceScores": null,
+      "type": "caption"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 696,
+      "bottomRightX": 284,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 7 - LA VIVIENDA UNIFAMILIAR",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 485,
+      "topLeftY": 696,
+      "bottomRightX": 497,
+      "bottomRightY": 705,
+      "content": "64",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

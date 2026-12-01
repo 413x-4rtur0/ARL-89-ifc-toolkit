@@ -1,0 +1,111 @@
+{
+  "index": 31,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 16,
+      "bottomRightX": 564,
+      "bottomRightY": 26,
+      "content": "32",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 485,
+      "topLeftY": 29,
+      "bottomRightX": 563,
+      "bottomRightY": 106,
+      "content": "![img-21.jpeg](img-21.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-21.jpeg"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 104,
+      "bottomRightX": 505,
+      "bottomRightY": 284,
+      "content": "- Respuesta Espectral para Sismo Máximo Considerado para periodos cortos, S₁ de 1.0 segundos (5% de amortiguamiento crítico), Clase de Sitio B.\n- La aceleración pico del terreno, PGA, para la República de Panamá, Clase de Sitio B, para todo el país se tomará de los mapas PGA-1 al PGA-36. Estos mapas muestran las aceleraciones pico del terreno, PGA, para un periodo de retorno de 2500 años.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 302,
+      "bottomRightX": 221,
+      "bottomRightY": 318,
+      "content": "### 5.13 Periodo Largo",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 334,
+      "bottomRightX": 505,
+      "bottomRightY": 372,
+      "content": "El Periodo de transición de periodo largo, Tₗ, para la República de Panamá se tomará igual a 10 segundos.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 390,
+      "bottomRightX": 297,
+      "bottomRightY": 405,
+      "content": "### 5.14 Documentos de Referencia",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 423,
+      "bottomRightX": 507,
+      "bottomRightY": 504,
+      "content": "Los Documentos de referencia para diseño sísmico se presentan en el Capítulo 23 de Cargas de Diseño Mínimas para Edificios y otras Estructuras (Minimum Design Loads for Buildings and Other Structures) ASCE/SEI 7-05.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 697,
+      "bottomRightX": 315,
+      "bottomRightY": 710,
+      "content": "CAPÍTULO 5 - REQUISITOS DE DISEÑO SÍSMICO",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 484,
+      "topLeftY": 697,
+      "bottomRightX": 497,
+      "bottomRightY": 707,
+      "content": "18",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "index": 21,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 27,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 407,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 14,
+      "bottomRightX": 571,
+      "bottomRightY": 27,
+      "content": "22",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 103,
+      "bottomRightX": 316,
+      "bottomRightY": 120,
+      "content": "### 1.10 Diseño basado en desempeño",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 135,
+      "bottomRightX": 506,
+      "bottomRightY": 196,
+      "content": "Se permitirá el diseño sísmico basado en desempeño (DSBD): la aplicación de procedimientos de fuerza lateral alternativos utilizando análisis racional basado en los principios de mecánica.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 212,
+      "bottomRightX": 507,
+      "bottomRightY": 295,
+      "content": "El diseño sísmico basado en desempeño, deberá cumplir con lo requerido en el documento **REP DSBD 2021: Procedimiento para el Diseño por Desempeño**, del Comité de Reglamento Estructural de la República de Panamá, que se adjunta a este reglamento.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 695,
+      "bottomRightX": 281,
+      "bottomRightY": 710,
+      "content": "---^{}[] CAPÍTULO 1 - REQUISITOS GENERALES",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 485,
+      "topLeftY": 695,
+      "bottomRightX": 498,
+      "bottomRightY": 709,
+      "content": "8",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

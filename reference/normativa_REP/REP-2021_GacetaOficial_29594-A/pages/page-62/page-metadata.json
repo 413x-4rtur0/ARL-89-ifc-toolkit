@@ -1,0 +1,110 @@
+{
+  "index": 61,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 14,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "62",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 101,
+      "bottomRightX": 504,
+      "bottomRightY": 140,
+      "content": "especiales (por ejemplo, depósitos de suelos blandos, variabilidad en las condiciones geológicas del área, otras).",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 174,
+      "bottomRightX": 505,
+      "bottomRightY": 322,
+      "content": "Estudios adicionales que incluyan métodos avanzados no destructivos de investigación de sitio (ejemplo: métodos geofísicos, otros) u otros métodos de perforación (ejemplo: SPT, DCP, otros) pueden ser utilizados para obtener directamente la respuesta de los geo-materiales en diversas situaciones de carga y condiciones de drenaje. La selección y uso de estos métodos dependerá de la complejidad geológica del área, magnitud y condiciones de diseño de la obra.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 337,
+      "bottomRightX": 505,
+      "bottomRightY": 443,
+      "content": "En el caso de materiales procedentes de cortes, cuyo propósito es el uso en la formación de rellenos (terraplenes, pedraplenes o rellenos homogéneos), deberán ser clasificados y caracterizados de acuerdo con las recomendaciones de la FHWA NHI-06-088, Soils and Foundations, Reference Manual – volume I (2006).",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 457,
+      "bottomRightX": 505,
+      "bottomRightY": 541,
+      "content": "En general, los asentamientos tolerables para aquellas obras de tierras donde éstos deban limitarse por motivos de seguridad, funcionalidad o diseño, dependerán de los requisitos impuestos por el tipo de infraestructura de que se trate.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 588,
+      "bottomRightX": 487,
+      "bottomRightY": 607,
+      "content": "### 6.9 Contenido del Informe Geotécnico de Exploración de Sitios",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 621,
+      "bottomRightX": 505,
+      "bottomRightY": 683,
+      "content": "El informe geotécnico de exploración de suelos es un documento que deberá presentar la caracterización completa de condiciones geológicas de un sitio, tales como: características físicas y mecánicas del suelo,",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 695,
+      "bottomRightX": 221,
+      "bottomRightY": 709,
+      "content": "CAPÍTULO 6 - GEOTECNIA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 479,
+      "topLeftY": 695,
+      "bottomRightX": 497,
+      "bottomRightY": 707,
+      "content": "48",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

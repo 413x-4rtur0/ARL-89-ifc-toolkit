@@ -1,0 +1,111 @@
+{
+  "index": 54,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 551,
+      "topLeftY": 14,
+      "bottomRightX": 565,
+      "bottomRightY": 26,
+      "content": "55",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 473,
+      "topLeftY": 52,
+      "bottomRightX": 550,
+      "bottomRightY": 129,
+      "content": "![img-36.jpeg](img-36.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-36.jpeg"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 101,
+      "bottomRightX": 504,
+      "bottomRightY": 227,
+      "content": "de fundación. En caso de usar un cimiento tipo “anillo” en el perímetro del tanque, el informe geotécnico debe proporcionar una capacidad de soporte admisible para diseñar dicho cimiento anular. El propósito de este anillo es distribuir el peso tributario de la estructura del tanque con miras a igualar la presión vertical bajo el anillo a la presión vertical bajo el centro del tanque.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 242,
+      "bottomRightX": 505,
+      "bottomRightY": 391,
+      "content": "Para tanques de dimensiones horizontales grandes, el informe geotécnico debe proporcionar coeficientes de reacción para las diferentes zonas en la que se cimentará la estructura. Esto permitirá al ingeniero estructural realizar un diseño más eficiente y de menor costo que aquel que resultaría de asumir una estructura rígida. Además, esto permite mediante la compatibilidad de deformaciones, considerar la interacción entre la rigidez del suelo y la rigidez de la estructura.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 406,
+      "bottomRightX": 505,
+      "bottomRightY": 466,
+      "content": "Si los tanques están apoyados sobre pilotes, la exploración tiene que reportar los requerimientos para el diseño de pilotes presentado en el artículo 6.4.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 484,
+      "bottomRightX": 505,
+      "bottomRightY": 631,
+      "content": "El número de perforaciones a realizarse dependerá de las dimensiones del tanque, los niveles de cargas verticales y horizontales que serán aplicados y la variabilidad de las condiciones geológicas del sitio. La exploración debe describir todas las características de los materiales geológicos que puedan tener impacto sobre mecanismos de falla potenciales. Sin embargo, el número mínimo de perforaciones recomendable para estas estructuras será de:",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 647,
+      "bottomRightX": 506,
+      "bottomRightY": 686,
+      "content": "(a) Una perforación en la huella de un tanque con área de base igual o menor a 60 metros cuadrados.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 697,
+      "bottomRightX": 219,
+      "bottomRightY": 708,
+      "content": "CAPÍTULO 6 - GEOTECNIA",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 480,
+      "topLeftY": 697,
+      "bottomRightX": 496,
+      "bottomRightY": 707,
+      "content": "41",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

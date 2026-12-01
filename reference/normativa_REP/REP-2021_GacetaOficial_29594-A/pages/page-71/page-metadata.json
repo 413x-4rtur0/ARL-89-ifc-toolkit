@@ -1,0 +1,120 @@
+{
+  "index": 70,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 15,
+      "bottomRightX": 90,
+      "bottomRightY": 26,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 15,
+      "bottomRightX": 406,
+      "bottomRightY": 27,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 553,
+      "topLeftY": 15,
+      "bottomRightX": 564,
+      "bottomRightY": 26,
+      "content": "71",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 483,
+      "topLeftY": 64,
+      "bottomRightX": 561,
+      "bottomRightY": 144,
+      "content": "![img-46.jpeg](img-46.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-46.jpeg"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 103,
+      "bottomRightX": 504,
+      "bottomRightY": 141,
+      "content": "separación, con ganchos de 135 grados. Esta viga de fundación deberá integrarse con el piso sobre tierra y vaciarse monolíticamente con él.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 159,
+      "bottomRightX": 385,
+      "bottomRightY": 173,
+      "content": "# 7.3.1.5 Fundaciones sobre suelo expansivo",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 190,
+      "bottomRightX": 505,
+      "bottomRightY": 427,
+      "content": "El término suelo expansivo hace referencia a cualquier suelo que tiene el potencial de contraerse y expandirse, según varíen las condiciones de humedad. La presencia de suelos expansivos debe ser diagnosticada con base en la caracterización geotécnica anteriormente mencionada y las recomendaciones del Capítulo 6 de este reglamento. Se deberá determinar si es recomendable realizar mejoras al suelo antes de la construcción. Estos pueden incluir: remoción o reemplazo del suelo, remoldeo o compactación, precarga, estabilización química de suelo con aditivos o control de la humedad. Los cimientos deberán ser diseñados para evitar daños a la estructura debido a las expansiones y contracciones del suelo.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 443,
+      "bottomRightX": 271,
+      "bottomRightY": 458,
+      "content": "# 7.3.2 Estabilidad de paredes",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 475,
+      "bottomRightX": 507,
+      "bottomRightY": 599,
+      "content": "La resistencia al volteo, en el sentido perpendicular al plano de la pared, se logrará mediante arriostramiento en la dirección perpendicular a su plano. El arriostramiento se logrará preferiblemente mediante la intersección con paredes ortogonales al plano de la pared. Según sea posible, la resistencia al volteo se complementará con la unión de la pared con el cimiento y el techo.",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 125,
+      "topLeftY": 617,
+      "bottomRightX": 507,
+      "bottomRightY": 677,
+      "content": "- En paredes perpendiculares a la dirección de las carriolas de techo, y que sirven de apoyo a las mismas, la longitud máxima sin apoyo transversal no excederá 3500 mm.",
+      "confidenceScores": null,
+      "type": "list"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 696,
+      "bottomRightX": 283,
+      "bottomRightY": 709,
+      "content": "CAPÍTULO 7 - LA VIVIENDA UNIFAMILIAR",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 483,
+      "topLeftY": 696,
+      "bottomRightX": 496,
+      "bottomRightY": 706,
+      "content": "57",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "index": 125,
+  "dimensions": {
+    "dpi": 73,
+    "height": 1022,
+    "width": 621
+  },
+  "confidenceScores": null,
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 14,
+      "bottomRightX": 91,
+      "bottomRightY": 27,
+      "content": "No. 29594-A",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 14,
+      "bottomRightX": 407,
+      "bottomRightY": 28,
+      "content": "Gaceta Oficial Digital, viernes 05 de agosto de 2022",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 554,
+      "topLeftY": 14,
+      "bottomRightX": 575,
+      "bottomRightY": 27,
+      "content": "126",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 484,
+      "topLeftY": 55,
+      "bottomRightX": 566,
+      "bottomRightY": 133,
+      "content": "![img-96.jpeg](img-96.jpeg)",
+      "confidenceScores": null,
+      "type": "image",
+      "imageId": "img-96.jpeg"
+    },
+    {
+      "topLeftX": 264,
+      "topLeftY": 179,
+      "bottomRightX": 341,
+      "bottomRightY": 201,
+      "content": "## Anexo 1",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 124,
+      "topLeftY": 236,
+      "bottomRightX": 485,
+      "bottomRightY": 284,
+      "content": "### Procedimiento para el Diseño Sísmico de Edificios Basado en Desempeño",
+      "confidenceScores": null,
+      "type": "title"
+    },
+    {
+      "topLeftX": 228,
+      "topLeftY": 294,
+      "bottomRightX": 377,
+      "bottomRightY": 314,
+      "content": "REP - DSBD –2021",
+      "confidenceScores": null,
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 695,
+      "bottomRightX": 185,
+      "bottomRightY": 710,
+      "content": "---^{}[] REP-2021: Anexo 1",
+      "confidenceScores": null,
+      "type": "footer"
+    },
+    {
+      "topLeftX": 490,
+      "topLeftY": 699,
+      "bottomRightX": 496,
+      "bottomRightY": 709,
+      "content": "i",
+      "confidenceScores": null,
+      "type": "footer"
+    }
+  ]
+}

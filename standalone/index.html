@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>ARL-89 IFC Toolkit — Standalone (open review)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../portal-theme/arl89-portal/assets/_ds/hp-23-design-system-129dfa45-b6a5-4a0d-a9d6-52696bac9dde/tokens/colors.css">
+<link rel="stylesheet" href="../portal-theme/arl89-portal/assets/_ds/hp-23-design-system-129dfa45-b6a5-4a0d-a9d6-52696bac9dde/tokens/typography.css">
+<link rel="stylesheet" href="../portal-theme/arl89-portal/assets/_ds/hp-23-design-system-129dfa45-b6a5-4a0d-a9d6-52696bac9dde/tokens/spacing.css">
+<link rel="stylesheet" href="../portal-theme/arl89-portal/assets/_ds/hp-23-design-system-129dfa45-b6a5-4a0d-a9d6-52696bac9dde/tokens/motion.css">
+<link rel="stylesheet" href="../portal-theme/arl89-portal/assets/_ds/hp-23-design-system-129dfa45-b6a5-4a0d-a9d6-52696bac9dde/tokens/base.css">
+<link rel="stylesheet" href="../portal-theme/arl89-portal/assets/_ds/hp-23-design-system-129dfa45-b6a5-4a0d-a9d6-52696bac9dde/styles.css">
+<style>
+  html,body{margin:0;padding:0;background:var(--bg-page,#0f1419);}
+  body{font-family:var(--font-sans,system-ui,sans-serif);-webkit-font-smoothing:antialiased;}
+  *{box-sizing:border-box;}
+  #arl89-open-banner{background:#1a2129;color:#e6edf3;border-bottom:1px solid #2d3a47;padding:8px 16px;font:500 12px/1.4 var(--font-mono,monospace);display:flex;gap:10px;align-items:center;flex-wrap:wrap;}
+  #arl89-open-banner b{color:#3fb950;}
+  #arl89-open-banner span{color:#9aa7b4;}
+  #root{max-width:1280px;margin:0 auto;padding:20px 16px 60px;}
+  #arl89-boot-error{display:none;margin:16px;padding:14px;border:1px solid #f85149;border-radius:8px;color:#f85149;background:#1a2129;font:500 13px/1.5 monospace;white-space:pre-wrap;}
+  .boot-loading{color:#9aa7b4;font:500 14px/1.6 system-ui;padding:40px 16px;}
+</style>
+</head>
+<body>
+<div id="arl89-open-banner">
+  <b>OPEN ACCESS</b>
+  <span>ARL-89 IFC Toolkit — standalone demo for review. No login, no WordPress. Data is browser-local (seed model + your uploads). Conceptual tool; not a substitute for sealed drawings or engineer release.</span>
+</div>
+<div id="arl89-boot-error"></div>
+<div id="root"><div class="boot-loading">Cargando visor IFC standalone… (React + Babel + three.js/web-ifc desde CDN; requiere internet)</div></div>
+
+<script>
+  window.ARL89_REST = '/mock-api';
+  window.ARL89_URLS = {};
+  window.ARL89_HOSTS = {};
+  window.ARL89_SERVICE_TYPES = [];
+  window.addEventListener('error', function (e) {
+    var box = document.getElementById('arl89-boot-error');
+    if (box) { box.style.display = 'block'; box.textContent += (e.message || 'Error') + '\n' + (e.filename || '') + ':' + (e.lineno || '') + '\n'; }
+  });
+</script>
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.185.1/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.185.1/examples/jsm/",
+    "web-ifc": "https://cdn.jsdelivr.net/npm/web-ifc@0.0.77/web-ifc-api.js"
+  }
+}
+</script>
+
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" crossorigin="anonymous"></script>
+
+<script src="../portal-theme/arl89-portal/assets/_ds/hp-23-design-system-129dfa45-b6a5-4a0d-a9d6-52696bac9dde/_ds_bundle.js"></script>
+<script src="mock-api.js"></script>
+
+<script type="text/babel" src="../assets/app/staff-util.jsx"></script>
+<script type="text/babel" src="../assets/app/ifc-purchase-report.jsx"></script>
+<script type="text/babel" src="../assets/app/ifc-client-purchase-report.jsx"></script>
+<script type="text/babel" src="../assets/app/ifc-documentation.jsx"></script>
+<script type="text/babel" src="../assets/app/ifc-layout.jsx"></script>
+<script type="text/babel" src="../assets/app/ifc-viewer.jsx"></script>
+<script type="text/babel" src="../assets/app/ifc-tool.jsx"></script>
+<script type="module" src="../assets/ifc-bridge.js"></script>
+
+<script type="text/babel" data-presets="react">
+  (function () {
+    function mount() {
+      if (!window.IfcToolDashboard) { setTimeout(mount, 150); return; }
+      try {
+        ReactDOM.createRoot(document.getElementById('root')).render(<window.IfcToolDashboard lang="es" />);
+      } catch (err) {
+        var box = document.getElementById('arl89-boot-error');
+        if (box) { box.style.display = 'block'; box.textContent = 'Mount error: ' + (err && err.message || err); }
+      }
+    }
+    mount();
+  })();
+</script>
+</body>
+</html>

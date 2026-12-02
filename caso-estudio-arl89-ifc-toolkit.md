@@ -104,9 +104,33 @@ Este pipeline es, en la práctica, un flujo de Monitoreo & Evaluación aplicado 
 
 Esa es la práctica transferible que llevo a roles de coordinación M&E / data-quality: indicadores claros, dato confiable en la entrada, métricas reproducibles y evidencia trazable de cada decisión.
 
-### 8. Enlaces
+### 8. Tesis de disrupción y métricas alineadas
+
+Este proyecto es una **disrupción de nuevo mercado** (Christensen), no una mejora sostenida del BIM enterprise:
+
+- **No-consumidores primero.** Sirve a técnicos, maestros y pequeños profesionales de la construcción tradicional en bloques (CMU) que **hoy no consumen BIM** (caro, complejo, no localizado). Los incumbentes (Autodesk, Bentley, Solibri) optimizan para firmas enterprise que pagan; no pueden servir este nicho con una herramienta abierta, gratis y localizada sin canibalizar su negocio. Esa asimetría es la apertura.
+- **El foso es la localización verificada.** REP-2021 (OCR Gaceta 29594-A), COPANIT/DGNTI (RT 48-2001 bloques, RT 90 cemento) y detalles de campo de bloques/concreto, curados contra fuentes primarias. Un vendor global no va a curar la regla del bloque estructural de 16" del RT 48-2001 ni el error de cita de agregados del REP §7.6.1.3. Ese trabajo oscuro y localizado es la ventaja que las métricas de escala no ven (`reference/`, `config/rep-clauses.json`, `config/cmu-details.json`).
+- **Democratizar conocimiento, no liability.** El límite honesto navega el dilema del innovador: acceso abierto al conocimiento verificable, sin entrar al turf de planos sellados / release del ingeniero (donde viven la responsabilidad legal y los incumbentes).
+- **Medir la disrupción, no el juego sostenido.** El éxito es que un técnico verifique una mezcla o una cláusula en obra — no descargas npm, dependents ni stars. Los programas calibrados para escala (p. ej. Claude for Open Source) leen la disrupción temprana como "pequeña"; ese es el dilema, no un defecto. La adopción real viene de abajo.
+
+**Métricas de éxito (definición, no cifras actuales):**
+
+| Métrica de escala (juego sostenido) | Métrica de disrupción (este proyecto) |
+| --- | --- |
+| Descargas npm/PyPI | Técnicos que verifican una mezcla en obra |
+| Repos dependientes | Cláusulas REP/COPANIT consultadas |
+| Stars / forks | Detalles CMU usados en proyectos reales |
+| Contribuidores externos | Profesionales que mantienen sus prácticas actualizadas |
+
+**Acceso abierto para el no-consumidor:** visor 3D standalone (sin login) y **modo campo** ligero (móvil, español, baja banda: calculadora de mezclas + buscador de cláusulas REP + detalles CMU) en `standalone/campo.html`.
+
+### 9. Enlaces
 
 - Repo: <https://github.com/413x-4rtur0/ARL-89-ifc-toolkit>
+- Demo standalone (sin login): <https://413x-4rtur0.github.io/ARL-89-ifc-toolkit/standalone/>
+- Modo campo (móvil, ligero): <https://413x-4rtur0.github.io/ARL-89-ifc-toolkit/standalone/campo.html>
 - Código de extracción (Fase C): [`scripts/ifc_extract.py`](https://github.com/413x-4rtur0/ARL-89-ifc-toolkit/blob/main/scripts/ifc_extract.py)
+- Índice REP-2021: `config/rep-clauses.json` (generado por `scripts/rep_index.py`)
+- Catálogo de detalles CMU: `config/cmu-details.json`
 - Base de mano de obra: `config/capac-labor.json`
 - Motor REST: `inc/ifc-visor.php`, `inc/ifc-labor.php`

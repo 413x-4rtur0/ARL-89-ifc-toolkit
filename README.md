@@ -11,6 +11,42 @@ kept separate from the WordPress portal that hosts it.
 
 ---
 
+## Positioning — a new-market disruption thesis
+
+This project is deliberately a **new-market disruption** (Christensen), not a
+sustaining upgrade to enterprise BIM:
+
+- **Non-consumers first.** It serves technicians, master builders and small
+  professionals doing traditional block (CMU) construction — people who do *not*
+  consume BIM today because it is costly, complex and not localized. Incumbents
+  (Autodesk, Bentley, Solibri) optimize for paying enterprise firms and cannot
+  serve this niche with a free, open, localized tool without cannibalizing their
+  core business. That asymmetry is the opening.
+- **The moat is verified localization.** Panama's REP-2021 seismic code (OCR of
+  Gaceta 29594-A), COPANIT/DGNTI material standards (RT 48-2001 blocks, RT 90
+  cement), and field-level block/concrete details — curated against primary
+  sources. A global vendor will not curate the RT 48-2001 16" structural block
+  rule or the REP §7.6.1.3 aggregate citation error. That dark, local work is the
+  advantage scale metrics do not see. See `reference/` and `config/rep-clauses.json`
+  + `config/cmu-details.json`.
+- **Democratize knowledge, not liability.** The honest limit is the navigation of
+  the innovator's dilemma: open access to verifiable construction knowledge, while
+  staying out of the sealed-drawing / engineer-release turf (where the liability
+  and the incumbents live).
+- **Measure the disruption, not the sustaining game.** Success is technicians
+  verifying a mix or a clause on site — not npm downloads, dependents or stars.
+  Programs calibrated for scale (e.g. Claude for Open Source) read early disruption
+  as "small"; that is the dilemma, not a defect. Real adoption comes from below.
+
+**Open access for the non-consumer:**
+- Standalone 3D viewer (no login, no WordPress): `standalone/index.html` →
+  <https://413x-4rtur0.github.io/ARL-89-ifc-toolkit/standalone/>
+- Lightweight field mode (mobile, Spanish, low-bandwidth: mix calculator + REP
+  clause search + CMU details): `standalone/campo.html` →
+  <https://413x-4rtur0.github.io/ARL-89-ifc-toolkit/standalone/campo.html>
+
+---
+
 ## What this module is
 
 | Capability | File | Notes |

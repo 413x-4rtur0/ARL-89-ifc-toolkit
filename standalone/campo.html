@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ARL-89 · Modo campo — bloques, mezclas y REP</title>
+<style>
+  :root{--bg:#0f1419;--panel:#1a2129;--panel2:#222c37;--ink:#e6edf3;--muted:#9aa7b4;--line:#2d3a47;--accent:#4ea1ff;--ok:#3fb950;--warn:#d29922;--chip:#243040;}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;}
+  .wrap{max-width:760px;margin:0 auto;padding:14px 14px 60px;}
+  header h1{font-size:1.25rem;margin:0 0 2px;}
+  header .sub{color:var(--muted);font-size:.85rem;margin:0 0 10px;}
+  .limit{font-size:.78rem;color:var(--muted);background:var(--panel2);border-left:3px solid var(--warn);padding:8px 10px;border-radius:0 6px 6px 0;margin:0 0 12px;}
+  .tabs{display:flex;gap:6px;position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:5;}
+  .tab{flex:1;padding:10px 6px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--muted);font-size:.85rem;font-weight:600;cursor:pointer;text-align:center;}
+  .tab.active{background:var(--accent);color:#04121f;border-color:var(--accent);}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;margin:10px 0;}
+  label{display:block;font-size:.78rem;color:var(--muted);margin:0 0 3px;}
+  input,select{width:100%;padding:11px 10px;border-radius:8px;border:1px solid var(--line);background:var(--panel2);color:var(--ink);font-size:1rem;}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+  .field{margin:0 0 10px;}
+  table{width:100%;border-collapse:collapse;font-size:.85rem;margin:6px 0;}
+  th,td{text-align:left;padding:7px 6px;border-bottom:1px solid var(--line);}
+  th{color:var(--muted);font-size:.75rem;}
+  td.num{font-variant-numeric:tabular-nums;color:var(--accent);}
+  .scroll{overflow-x:auto;}
+  .note{font-size:.75rem;color:var(--muted);margin:8px 0;}
+  .clause{border:1px solid var(--line);border-radius:8px;margin:7px 0;background:var(--panel2);overflow:hidden;}
+  .clause .head{padding:11px 12px;cursor:pointer;display:flex;gap:8px;align-items:baseline;}
+  .clause .num{color:var(--accent);font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;}
+  .clause .ttl{font-size:.9rem;}
+  .clause .body{display:none;padding:0 12px 12px;font-size:.85rem;color:var(--ink);}
+  .clause.open .body{display:block;}
+  .clause .src{color:var(--muted);font-size:.72rem;margin-top:6px;word-break:break-all;}
+  .chip{display:inline-block;background:var(--chip);border:1px solid var(--line);border-radius:14px;padding:2px 9px;font-size:.72rem;color:var(--muted);margin:2px 2px 0 0;cursor:pointer;}
+  .chip.rep{color:var(--accent);}
+  .detail{border:1px solid var(--line);border-radius:10px;background:var(--panel);padding:13px;margin:9px 0;}
+  .detail h3{margin:0 0 4px;font-size:.98rem;}
+  .detail .cat{font-size:.72rem;color:var(--accent);text-transform:uppercase;letter-spacing:.04em;}
+  .detail .sum{font-size:.86rem;margin:6px 0;}
+  .detail .status{font-size:.76rem;color:var(--warn);margin-top:6px;}
+  .hidden{display:none;}
+  .count{color:var(--muted);font-size:.78rem;margin:4px 0;}
+  a{color:var(--accent);}
+  footer{margin-top:24px;font-size:.75rem;color:var(--muted);border-top:1px solid var(--line);padding-top:12px;}
+  .empty{color:var(--muted);padding:20px;text-align:center;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>ARL-89 · Modo campo</h1>
+    <p class="sub">Bloques (CMU), mezclas de concreto y código REP-2021 — para el técnico en obra. Ligero, móvil, sin login.</p>
+  </header>
+  <div class="limit">Referencia educativa y de revisión conceptual. NO sustituye planos sellados, revisión geotécnica ni el release del ingeniero estructural. Proporciones nominales de campo aproximadas; concreto estructural requiere diseño aprobado + ensayo de cilindros (REP-2021 f'c ≥ 21 MPa).</div>
+
+  <div class="tabs">
+    <div class="tab active" data-tab="mezclas">Mezclas</div>
+    <div class="tab" data-tab="clausulas">Cláusulas REP</div>
+    <div class="tab" data-tab="detalles">Detalles CMU</div>
+  </div>
+
+  <!-- MEZCLAS -->
+  <section id="tab-mezclas">
+    <div class="card">
+      <div class="row">
+        <div class="field"><label>Entrada</label><select id="mode"><option value="sacos">Sacos de cemento</option><option value="m3">m³ de concreto</option></select></div>
+        <div class="field"><label id="qtyLabel">N.º de sacos (42.5 kg)</label><input id="qty" type="number" min="0" step="0.5" value="12" inputmode="decimal"></div>
+      </div>
+      <div class="row">
+        <div class="field"><label>Proporción (cem:arena:piedra)</label><select id="ratio"><option value="1,2,3" selected>1:2:3 (~3000 psi)</option><option value="1,2,4">1:2:4</option><option value="1,3,6">1:3:6 (pobre)</option></select></div>
+        <div class="field"><label>Agua/cemento (w/c)</label><input id="wc" type="number" min="0.3" max="0.8" step="0.01" value="0.50" inputmode="decimal"></div>
+      </div>
+      <div class="scroll"><table id="out"><thead><tr><th>Material</th><th>Cantidad</th><th>Carret.</th><th>Paladas</th><th>Tanques 5gal</th></tr></thead><tbody></tbody></table></div>
+      <p class="note" id="yieldNote"></p>
+      <div class="note">Saco 42.5 kg ≈ 29.5 L · carretilla 5 ft³ = 141.6 L · tanque 5 gal = 18.93 L · palada ≈ 4 L (calibrar). Factor seco 1.6. Valores nominales; verificar en obra.</div>
+    </div>
+  </section>
+
+  <!-- CLAUSULAS -->
+  <section id="tab-clausulas" class="hidden">
+    <div class="card">
+      <div class="field"><label>Buscar por número o palabra (ej. 7.3.3, confinamiento, cimentación)</label><input id="clauseSearch" type="search" placeholder="Buscar cláusula…"></div>
+      <div class="field"><label>Capítulo</label><select id="chapterFilter"><option value="">Todos</option></select></div>
+      <div class="count" id="clauseCount"></div>
+    </div>
+    <div id="clauseList"></div>
+  </section>
+
+  <!-- DETALLES -->
+  <section id="tab-detalles" class="hidden">
+    <div class="card">
+      <div class="field"><label>Categoría</label><select id="catFilter"><option value="">Todas</option></select></div>
+      <div class="count" id="detailCount"></div>
+    </div>
+    <div id="detailList"></div>
+  </section>
+
+  <footer>
+    Fuentes: OCR REP-2021 (Gaceta 29594-A), COPANIT/MICI, modelo semilla CMU. Datos machine-readable: <code>config/rep-clauses.json</code> + <code>config/cmu-details.json</code>.
+    · <a href="./">Visor 3D completo</a> · <a href="https://github.com/413x-4rtur0/ARL-89-ifc-toolkit">Repo</a>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id);};
+  function fmt(n,d){return Number(n).toLocaleString('es-PA',{maximumFractionDigits:d===undefined?2:d});}
+  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+
+  /* ---- mix calculator ---- */
+  var SACO=42.5,RHO=1440,CAR=141.6,TAN=18.93,PAL=4,DRY=1.6;
+  function calc(){
+    var mode=$('mode').value,qty=parseFloat($('qty').value)||0;
+    var r=$('ratio').value.split(',').map(Number),rs=r[1],rp=r[2],sum=1+rs+rp,wc=parseFloat($('wc').value)||0.5;
+    $('qtyLabel').textContent=mode==='sacos'?'N.º de sacos (42.5 kg)':'m³ de concreto húmedo';
+    var ck,cv,wet;
+    if(mode==='sacos'){ck=qty*SACO;cv=ck/RHO;wet=(cv*sum)/DRY;}else{wet=qty;cv=(wet*DRY)/sum;ck=cv*RHO;}
+    var sv=cv*rs,pv=cv*rp,wl=ck*wc,sacos=ck/SACO;
+    function row(n,q,v,w){var c=v!=null?fmt(v*1000/CAR,2):'—',p=v!=null?fmt(v*1000/PAL,0):'—',t=w!=null?fmt(w/TAN,2):'—';
+      return '<tr><td>'+n+'</td><td class="num">'+q+'</td><td class="num">'+c+'</td><td class="num">'+p+'</td><td class="num">'+t+'</td></tr>';}
+    $('out').querySelector('tbody').innerHTML=
+      row('Cemento',fmt(sacos,1)+' sacos ('+fmt(ck,0)+' kg)',null,null)+
+      row('Arena',fmt(sv,3)+' m³',sv,null)+
+      row('Piedra',fmt(pv,3)+' m³',pv,null)+
+      row('Agua (w/c '+fmt(wc,2)+')',fmt(wl,1)+' L',null,wl);
+    $('yieldNote').textContent='Rendimiento nominal ≈ '+fmt(wet,2)+' m³ húmedo (factor seco '+DRY+'). Proporción 1:'+rs+':'+rp+' por volumen suelto.';
+  }
+  ['mode','qty','ratio','wc'].forEach(function(id){$(id).addEventListener('input',calc);});
+  calc();
+
+  /* ---- tabs ---- */
+  var tabs=document.querySelectorAll('.tab');
+  tabs.forEach(function(t){t.addEventListener('click',function(){
+    tabs.forEach(function(x){x.classList.remove('active');});t.classList.add('active');
+    ['mezclas','clausulas','detalles'].forEach(function(k){$('tab-'+k).classList.add('hidden');});
+    $('tab-'+t.dataset.tab).classList.remove('hidden');
+  });});
+
+  /* ---- data ---- */
+  var clauses=[],details=[];
+  Promise.all([
+    fetch('../config/rep-clauses.json').then(function(r){return r.json();}),
+    fetch('../config/cmu-details.json').then(function(r){return r.json();})
+  ]).then(function(res){
+    clauses=res[0].clauses||[];details=res[1].details||[];
+    initClauses();initDetails();
+  }).catch(function(e){
+    $('clauseList').innerHTML='<div class="empty">No se pudieron cargar los datos: '+esc(e.message)+'</div>';
+  });
+
+  /* ---- clauses ---- */
+  function initClauses(){
+    var chs=[];clauses.forEach(function(c){if(c.kind==='chapter'&&chs.indexOf(c.chapter)<0)chs.push(c.chapter);});
+    var sel=$('chapterFilter');chs.forEach(function(ch){var o=document.createElement('option');o.value=ch;o.textContent=ch;sel.appendChild(o);});
+    renderClauses();
+    $('clauseSearch').addEventListener('input',renderClauses);
+    sel.addEventListener('change',renderClauses);
+  }
+  function renderClauses(){
+    var q=$('clauseSearch').value.trim().toLowerCase(),ch=$('chapterFilter').value;
+    var list=clauses.filter(function(c){
+      if(ch&&c.chapter!==ch)return false;
+      if(!q)return true;
+      return (c.number+' '+c.title+' '+c.text).toLowerCase().indexOf(q)>=0;
+    });
+    $('clauseCount').textContent=list.length+' de '+clauses.length+' cláusulas';
+    var html=list.slice(0,300).map(function(c,i){
+      return '<div class="clause" data-i="'+i+'"><div class="head"><span class="num">'+esc(c.number)+'</span><span class="ttl">'+esc(c.title||'(sin título)')+'</span></div>'+
+        '<div class="body">'+(c.text?esc(c.text).replace(/\n/g,'<br>'):'<em>Sin texto en esta página; ver fuente.</em>')+
+        '<div class="src">'+esc(c.chapter)+' · pág. OCR '+c.page+(c.gacetaPage?' / Gaceta '+c.gacetaPage:'')+' · '+esc(c.source)+'</div></div></div>';
+    }).join('');
+    $('clauseList').innerHTML=html||'<div class="empty">Sin resultados.</div>';
+    $('clauseList').querySelectorAll('.clause .head').forEach(function(h){
+      h.addEventListener('click',function(){h.parentElement.classList.toggle('open');});
+    });
+  }
+
+  /* ---- details ---- */
+  function initDetails(){
+    var cats=[];details.forEach(function(d){if(cats.indexOf(d.category)<0)cats.push(d.category);});
+    var sel=$('catFilter');cats.forEach(function(c){var o=document.createElement('option');o.value=c;o.textContent=c;sel.appendChild(o);});
+    renderDetails();sel.addEventListener('change',renderDetails);
+  }
+  function renderDetails(){
+    var cat=$('catFilter').value;
+    var list=details.filter(function(d){return !cat||d.category===cat;});
+    $('detailCount').textContent=list.length+' de '+details.length+' detalles';
+    $('detailList').innerHTML=list.map(function(d){
+      var rep=(d.repClauses||[]).map(function(n){return '<span class="chip rep" data-clause="'+esc(n)+'">REP '+esc(n)+'</span>';}).join('');
+      var cop=(d.copanit||[]).map(function(n){return '<span class="chip">'+esc(n)+'</span>';}).join('');
+      return '<div class="detail"><div class="cat">'+esc(d.category)+(d.seedKeynote?' · '+esc(d.seedKeynote):'')+'</div><h3>'+esc(d.id)+' · '+esc(d.title)+'</h3>'+
+        '<div class="sum">'+esc(d.summary)+'</div><div>'+rep+cop+'</div><div class="status">'+esc(d.status)+'</div></div>';
+    }).join('')||'<div class="empty">Sin detalles.</div>';
+    $('detailList').querySelectorAll('.chip.rep').forEach(function(ch){
+      ch.addEventListener('click',function(){
+        document.querySelector('.tab[data-tab="clausulas"]').click();
+        $('clauseSearch').value=ch.dataset.clause;$('chapterFilter').value='';renderClauses();
+        var first=$('clauseList').querySelector('.clause');if(first)first.classList.add('open');
+      });
+    });
+  }
+})();
+</script>
+</body>
+</html>

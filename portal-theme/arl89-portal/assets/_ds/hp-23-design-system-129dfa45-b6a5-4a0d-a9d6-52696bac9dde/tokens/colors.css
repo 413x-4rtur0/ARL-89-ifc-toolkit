@@ -1,0 +1,85 @@
+/* ============================================================
+   HP-23 — Color tokens
+   Hi-vis safety amber + charcoal ink + warm concrete neutrals.
+   Base palette first, then semantic aliases.
+   ============================================================ */
+:root {
+  /* ---- Hi-vis amber (brand) ---- */
+  --amber-50:  #FFF6E0;
+  --amber-100: #FFE9B3;
+  --amber-200: #FFD773;
+  --amber-300: #FFC53D;
+  --amber-400: #FFB400;
+  --amber-500: #F5A300; /* primary brand */
+  --amber-600: #D98A00;
+  --amber-700: #B06E00;
+  --amber-800: #855200;
+
+  /* ---- Caution yellow (secondary hi-vis) ---- */
+  --hiviz-yellow: #FFE000;
+
+  /* ---- Ink / charcoal ---- */
+  --ink-900: #121417;
+  --ink-800: #1A1D21;
+  --ink-700: #23262B;
+  --ink-600: #2E3338;
+
+  /* ---- Concrete neutrals (warm gray) ---- */
+  --concrete-0:   #FFFFFF;
+  --concrete-50:  #F6F5F2;
+  --concrete-100: #ECEAE5;
+  --concrete-200: #DEDBD4;
+  --concrete-300: #C8C4BB;
+  --concrete-400: #A6A199;
+  --concrete-500: #7D7872;
+  --concrete-600: #585450;
+  --concrete-700: #3D3A37;
+
+  /* ---- Blueprint accent (info / links) ---- */
+  --blueprint-400: #3D7DFF;
+  --blueprint-500: #2D6CDF;
+  --blueprint-600: #1F54B5;
+
+  /* ---- Semantic raw ---- */
+  --green-500: #2F9E5B;
+  --green-600: #247A47;
+  --red-500:   #D63B26;
+  --red-600:   #AE2D1C;
+
+  /* ============================================================
+     Semantic aliases
+     ============================================================ */
+  --bg-page:      var(--concrete-50);
+  --bg-surface:   var(--concrete-0);
+  --bg-raised:    var(--concrete-0);
+  --bg-sunken:    var(--concrete-100);
+  --bg-inverse:   var(--ink-900);
+
+  --surface-card:  var(--concrete-0);
+  --surface-muted: var(--concrete-50);
+
+  --text-strong:  var(--ink-900);
+  --text-body:    var(--ink-700);
+  --text-muted:   var(--concrete-500);
+  --text-faint:   var(--concrete-400);
+  --text-inverse: #FFFFFF;
+  --text-on-amber: var(--ink-900);
+  --text-link:    var(--blueprint-600);
+
+  --border-subtle:  var(--concrete-200);
+  --border-default: var(--concrete-300);
+  --border-strong:  var(--ink-900);
+
+  --brand-primary:       var(--amber-500);
+  --brand-primary-hover: var(--amber-600);
+  --brand-primary-press: var(--amber-700);
+  --brand-contrast:      var(--ink-900);
+
+  --accent-info:    var(--blueprint-500);
+  --status-success: var(--green-500);
+  --status-warning: var(--amber-500);
+  --status-danger:  var(--red-500);
+  --status-neutral: var(--concrete-400);
+
+  --focus-ring: var(--blueprint-500);
+}

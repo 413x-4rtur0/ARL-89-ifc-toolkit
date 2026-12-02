@@ -1,0 +1,10 @@
+/* ============================================================
+   HP-23 Design System — global entry point
+   Consumers link THIS file. It is a list of @imports only.
+   ============================================================ */
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+@import 'tokens/colors.css';
+@import 'tokens/typography.css';
+@import 'tokens/spacing.css';
+@import 'tokens/motion.css';
+@import 'tokens/base.css';

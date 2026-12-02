@@ -1,0 +1,37 @@
+/* ============================================================
+   HP-23 — Base resets + a few primitive helpers
+   Minimal: sets page defaults using the tokens above.
+   ============================================================ */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--text-body);
+  background: var(--bg-page);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Mono "engineering label" — uppercase tracked tag used across the brand */
+.hp-label {
+  font-family: var(--font-mono);
+  font-size: var(--text-2xs);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+/* Hi-vis stripe — the brand's signature hazard accent (use sparingly) */
+.hp-hazard {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    var(--amber-500) 0 12px,
+    var(--ink-900) 12px 24px
+  );
+}
+
+a { color: var(--text-link); }
